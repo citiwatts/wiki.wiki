@@ -2,10 +2,6 @@
 title: "Training Materials"
 ---
 
-## Table of Contents
-
-**[Go To Top](#top)**
-
 ## Introduction
 
 **[Go To Top](#top)**

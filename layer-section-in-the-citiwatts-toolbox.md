@@ -2,10 +2,6 @@
 title: "Layer Section In The Citiwatts Toolbox"
 ---
 
-## Table of Contents
-
-**[Go To Top](#top)**
-
 ## Introduction
 
 **[Go To Top](#top)**

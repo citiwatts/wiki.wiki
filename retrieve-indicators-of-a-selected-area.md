@@ -2,10 +2,6 @@
 title: "Retrieve Indicators Of A Selected Area"
 ---
 
-## Table of Contents
-
-**[Go To Top](#top)**
-
 ## Introduction
 
 **[Go To Top](#top)**

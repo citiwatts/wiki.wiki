@@ -2,10 +2,6 @@
 title: "CM-5 Mobility: Electric Vehicle Density"
 ---
 
-## Table Of Contents
-
-**[Go To Top](#top)**
-
 ## In A Glance
 
 **[Go To Top](#top)**

@@ -2,10 +2,6 @@
 title: "CM-4 Industry: Add Industry Plant"
 ---
 
-## Table Of Contents
-
-**[Go To Top](#top)**
-
 ## In A Glance
 
 **[Go To Top](#top)**

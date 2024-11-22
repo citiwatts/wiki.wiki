@@ -2,10 +2,6 @@
 title: "Database Behind The Citiwatts Toolbox"
 ---
 
-## Table of Contents
-
-**[Go To Top](#top)**
-
 ## Introduction
 
 **[Go To Top](#top)**

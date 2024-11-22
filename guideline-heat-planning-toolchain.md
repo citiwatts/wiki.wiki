@@ -2,10 +2,6 @@
 title: "Guideline: Heat Planning Toolchain"
 ---
 
-## Table of Contents
-
-**[Go To Top](#top)**
-
 ## Introduction
 
 **[Go To Top](#top)**

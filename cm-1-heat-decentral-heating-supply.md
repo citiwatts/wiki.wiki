@@ -2,10 +2,6 @@
 title: "CM-1 Heat: Decentral Heating Supply"
 ---
 
-## Table Of Contents
-
-**[Go To Top](#top)**
-
 ## In A Glance
 
 **[Go To Top](#top)**

@@ -2,10 +2,6 @@
 title: "CM-1 Heat: District Heating Potential: Economic Assessment - With Temperature Levels"
 ---
 
-## Table Of Contents
-
-**[Go To Top](#top)**
-
 ## In A Glance
 
 **[Go To Top](#top)**

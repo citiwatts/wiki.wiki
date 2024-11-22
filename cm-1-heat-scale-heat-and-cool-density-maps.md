@@ -2,10 +2,6 @@
 title: "CM-1 Heat: Scale Heat And Cool Density Maps"
 ---
 
-## Table Of Contents
-
-**[Go To Top](#top)**
-
 ## In A Glance
 
 **[Go To Top](#top)**

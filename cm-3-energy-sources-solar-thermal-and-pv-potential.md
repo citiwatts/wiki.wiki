@@ -2,10 +2,6 @@
 title: "CM-3 Energy Sources: Solar Thermal And Pv Potential"
 ---
 
-## Table Of Contents
-
-**[Go To Top](#top)**
-
 ## In A Glance
 
 **[Go To Top](#top)**

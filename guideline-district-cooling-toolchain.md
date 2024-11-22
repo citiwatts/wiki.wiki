@@ -2,10 +2,6 @@
 title: "Guideline: District Cooling Toolchain"
 ---
 
-## Table of Contents
-
-**[Go To Top](#top)**
-
 ## Introduction
 
 **[Go To Top](#top)**

@@ -2,10 +2,6 @@
 title: "Methodology Of Data Collection"
 ---
 
-## Table of Contents
-
-**[Go To Top](#top)**
-
 ## Introduction
 
 **[Go To Top](#top)**

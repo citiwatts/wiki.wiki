@@ -2,10 +2,6 @@
 title: "User Account (Registration, Log-In, Personal Layer Management)"
 ---
 
-## Table of Contents
-
-**[Go To Top](#top)**
-
 ## Introduction
 
 **[Go To Top](#top)**

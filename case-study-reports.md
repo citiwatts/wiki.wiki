@@ -2,10 +2,6 @@
 title: "Case Study Reports"
 ---
 
-## Table of Contents
-
-**[Go To Top](#top)**
-
 ## Introduction
 
 **[Go To Top](#top)**

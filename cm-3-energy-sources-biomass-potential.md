@@ -2,10 +2,6 @@
 title: "CM-3 Energy Sources: Biomass Potential"
 ---
 
-## Table Of Contents
-
-**[Go To Top](#top)**
-
 ## In A Glance
 
 **[Go To Top](#top)**

@@ -2,10 +2,6 @@
 title: "CM-5 Mobility: Electric Vehicles Charging Needs"
 ---
 
-## Table Of Contents
-
-**[Go To Top](#top)**
-
 ## In A Glance
 
 **[Go To Top](#top)**

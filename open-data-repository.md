@@ -2,10 +2,6 @@
 title: "Open Data Repository"
 ---
 
-## Table of Contents
-
-**[Go To Top](#top)**
-
 ## Introduction
 
 **[Go To Top](#top)**
