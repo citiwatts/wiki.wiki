@@ -1,5 +1,5 @@
 ---
-title: "CM-1 Heat: District Heating Potential: Economic Assessment - With Temperature Levels"
+title: "Heat CM: District Heating Supply"
 ---
 
 ## In A Glance

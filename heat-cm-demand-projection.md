@@ -1,10 +1,6 @@
 ---
-title: "CM-6 Energy System - Energyplan"
+title: "Heat CM: Demand Projection"
 ---
-
-## Table Of Contents
-
-**[Go To Top](#top)**
 
 ## In A Glance
 
@@ -47,6 +43,8 @@ title: "CM-6 Energy System - Energyplan"
 **[Go To Top](#top)**
 
 ## Acknowledgement
+
+**[Go To Top](#top)**
 
 **[Go To Top](#top)**
 

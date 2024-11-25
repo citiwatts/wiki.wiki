@@ -1,5 +1,5 @@
 ---
-title: "CM-1 Heat: Scenario Assessment"
+title: "Energy Sources CM: Solar Thermal And Pv Potential"
 ---
 
 ## In A Glance

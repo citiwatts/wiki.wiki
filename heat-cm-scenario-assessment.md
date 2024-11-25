@@ -1,5 +1,5 @@
 ---
-title: "CM-3 Energy Sources: Excess Heat Transport Potential"
+title: "Heat CM: Scenario Assessment"
 ---
 
 ## In A Glance

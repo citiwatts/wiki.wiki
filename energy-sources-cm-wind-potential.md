@@ -1,5 +1,5 @@
 ---
-title: "CM-1 Heat: District Heating Supply"
+title: "Energy Sources CM: Wind Potential"
 ---
 
 ## In A Glance

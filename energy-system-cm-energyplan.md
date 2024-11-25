@@ -1,5 +1,5 @@
 ---
-title: "CM-1 Heat: Decentral Heating Supply"
+title: "Energy System CM: Energyplan"
 ---
 
 ## In A Glance

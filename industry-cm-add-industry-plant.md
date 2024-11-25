@@ -1,5 +1,5 @@
 ---
-title: "CM-3 Energy Sources: Wind Potential"
+title: "Industry CM: Add Industry Plant"
 ---
 
 ## In A Glance

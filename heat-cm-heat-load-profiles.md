@@ -1,5 +1,5 @@
 ---
-title: "CM-1 Heat: Scale Heat And Cool Density Maps"
+title: "Heat CM: Heat Load Profiles"
 ---
 
 ## In A Glance

@@ -1,10 +1,6 @@
 ---
-title: "CM-4 Industry - Add Industry Plant"
+title: "Heat CM: District Heating Potential Areas: User-Defined Thresholds"
 ---
-
-## Table Of Contents
-
-**[Go To Top](#top)**
 
 ## In A Glance
 
@@ -47,6 +43,8 @@ title: "CM-4 Industry - Add Industry Plant"
 **[Go To Top](#top)**
 
 ## Acknowledgement
+
+**[Go To Top](#top)**
 
 **[Go To Top](#top)**
 

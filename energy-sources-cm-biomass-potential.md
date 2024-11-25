@@ -1,10 +1,6 @@
 ---
-title: "CM-3 Energy Sources - Heat Source Potential"
+title: "Energy Sources CM: Biomass Potential"
 ---
-
-## Table Of Contents
-
-**[Go To Top](#top)**
 
 ## In A Glance
 
@@ -47,6 +43,8 @@ title: "CM-3 Energy Sources - Heat Source Potential"
 **[Go To Top](#top)**
 
 ## Acknowledgement
+
+**[Go To Top](#top)**
 
 **[Go To Top](#top)**
 

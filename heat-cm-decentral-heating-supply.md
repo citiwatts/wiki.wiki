@@ -1,5 +1,5 @@
 ---
-title: "CM-1 Heat: Demand Projection"
+title: "Heat CM: Decentral Heating Supply"
 ---
 
 ## In A Glance

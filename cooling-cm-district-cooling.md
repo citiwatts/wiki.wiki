@@ -1,5 +1,5 @@
 ---
-title: "CM-1 Heat: Heat Load Profiles"
+title: "Cooling CM: District Cooling"
 ---
 
 ## In A Glance

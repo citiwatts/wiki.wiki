@@ -1,5 +1,5 @@
 ---
-title: "CM-3 Energy Sources: Heat Source Potential"
+title: "Energy Sources CM: Excess Heat Transport Potential"
 ---
 
 ## In A Glance

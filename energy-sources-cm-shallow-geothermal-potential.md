@@ -1,5 +1,5 @@
 ---
-title: "CM-4 Industry: Add Industry Plant"
+title: "Energy Sources CM: Shallow Geothermal Potential"
 ---
 
 ## In A Glance

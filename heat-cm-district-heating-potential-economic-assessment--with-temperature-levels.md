@@ -1,10 +1,6 @@
 ---
-title: "CM-3 Energy Sources - Wind Potential"
+title: "Heat CM: District Heating Potential: Economic Assessment - With Temperature Levels"
 ---
-
-## Table Of Contents
-
-**[Go To Top](#top)**
 
 ## In A Glance
 
@@ -47,6 +43,8 @@ title: "CM-3 Energy Sources - Wind Potential"
 **[Go To Top](#top)**
 
 ## Acknowledgement
+
+**[Go To Top](#top)**
 
 **[Go To Top](#top)**
 
