@@ -2,8 +2,8 @@
 title: "Platform Release Notes"
 ---
 
-# Release Notes
+## Release Notes
 
 
-## Version 1
+### Version 1
 
