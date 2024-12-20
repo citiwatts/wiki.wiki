@@ -233,6 +233,8 @@ The hourly distribution for driving demand (_Filnavn_transport_V2G=_) is selecte
 
 ## Sample Run
 
+_To come_
+
 **[Go To Top](#top)**
 
 ## References
@@ -248,13 +250,19 @@ The hourly distribution for driving demand (_Filnavn_transport_V2G=_) is selecte
 
 ## How To Cite
 
+_To come_
+
 **[Go To Top](#top)**
 
 ## Authors And Reviewers
 
+Peter Sorknæs, Alisson Aparecido Vitoriano Julio and Aksel Bang, Aalborg University
+
 **[Go To Top](#top)**
 
 ## License
+
+_To come_
 
 **[Go To Top](#top)**
 
