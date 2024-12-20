@@ -1,5 +1,5 @@
 ---
-title: "Energy System CM: Energyplan"
+# Energy System CM: EnergyPLAN
 ---
 
 ## In A Glance
