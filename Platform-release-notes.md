@@ -1,3 +1,7 @@
+---
+title: "Platform release notes"
+---
+
 # Table of content
 - [Release 2.2 - 28.11.2024](#release-22---28112024)
   - [New functionalities](#new-functionalities)
