@@ -233,7 +233,11 @@ The hourly distribution for driving demand (_Filnavn_transport_V2G=_) is selecte
 
 ## Sample Run
 
-_To come_
+Here is an example for Denmark, based on a scenario for a climate neutral energy system in 2045:
+
+![output_i_06012025](https://github.com/user-attachments/assets/7a33c992-f973-4526-8a1a-c040743f4ac8)
+
+The data is based on the scenario presented in this journal publication: [https://doi.org/10.1016/j.rser.2022.112777](https://doi.org/10.1016/j.rser.2022.112777). For this publication the full offline version of EnergyPLAN were used, and as the “CM EnergyPLAN” is a limited version of EnergyPLAN, the results shown in the screenshot are not directly comparable with those presented in the journal publication.
 
 **[Go To Top](#top)**
 
@@ -245,6 +249,7 @@ _To come_
 * https://www.seenergies.eu/
 * https://heatroadmap.eu/wp-content/uploads/2018/09/STRATEGO-WP2-Background-Report-2-Hourly-Distributions-1.pdf 
 * https://energyplan.eu/case-studies/heat-roadmap-europe-4-hre4/ 
+* https://doi.org/10.1016/j.rser.2022.112777
 
 **[Go To Top](#top)**
 
