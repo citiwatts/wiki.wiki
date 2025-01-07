@@ -2,7 +2,7 @@
 title: "Platform release notes"
 ---
 
-# Table of content
+## Table of content
 - [Release 2.2 - 28.11.2024](#release-22---28112024)
   - [New functionalities](#new-functionalities)
     - [Calculation modules:](#calculation-modules)
@@ -15,9 +15,9 @@ title: "Platform release notes"
     - [New calculation modules:](#new-calculation-modules-1)
   - [Bug fixes](#bug-fixes-1)
 
-# Release 2.2 - 28.11.2024
+## Release 2.2 - 28.11.2024
 
-## New functionalities
+### New functionalities
 
 - Home page with project information
 - New login and registration system:
@@ -28,7 +28,7 @@ title: "Platform release notes"
 - Update logos of partners and cookies information
 - Snapshots working with personal layers
 
-### Calculation modules:
+#### Calculation modules:
   - Export CM inputs and results in a csv file
   - Import inputs (csv file) in CM in order to rerun with the same parameters
   - Mouse-over with information on input selection can be set by CM developers
@@ -36,32 +36,32 @@ title: "Platform release notes"
   - Layer results can directly be saved in personal layers and reuse as input layer (if the CM developers configures it)
   - CM results can be text
 
-### User experience improvements:
+#### User experience improvements:
  - Menu : auto close menu, synchronize checkbox of shared layer (if the shared layer selected is a personal layer)
 - "Files" popup window: % of usage, confirm deletion of personal layer
 - Add some tooltips
 - Better error messages for layer results
   
-### New calculation modules:
+#### New calculation modules:
   - EnergyPLAN
   - District cooling
 
-## Bug fixes
+### Bug fixes
 
 - Region in Denmark in LAU2
 - Blurred layers: increased zoom level for calculation modules and personal layers
 - CM working at hectare level selection
 
-# Release 2.1 - 05.06.2024
+## Release 2.1 - 05.06.2024
 
-## New functionalities:
+### New functionalities:
 
 - Mobility layers available 
 - Feedback form 
 - Longer CM session name (default: timestamp)
 - Export indicators of CM include input 
 
-### User experience improvements:
+#### User experience improvements:
 - Error messages were made more explicit
 - Removed all reference to "Hotmaps" 
 - Auto completion in search 
@@ -71,12 +71,12 @@ title: "Platform release notes"
 - Calculation module menu: not all CM available with explanation
 - Persist cookie choice
 
-### New calculation modules:
+#### New calculation modules:
 - Commuting distance recharge
 - District heating economic assessment (without Gurobi)
 - District Heating Supply dispatch (without Gurobi)
   
-## Bug fixes
+### Bug fixes
 - Symbology replaced by "legend", graphic replace by "chart" and cities replaced by "city"
 - Google Chrome : email address was being suggested by the autofill in the location search bar
 - Navbar was moving when changing selection tool
