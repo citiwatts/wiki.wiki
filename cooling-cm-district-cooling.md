@@ -9,6 +9,16 @@ This calculation module helps assess the potential for developing district cooli
 **[Go To Top](#top)**
 
 ## Introduction
+This calculation module is designed to provide local energy planners with a preliminary assessment and overview of the district cooling (DC) potential in their region, including cost estimates. The module takes advantage of the economies of scale offered by DC networks over individual cooling systems, making it particularly beneficial for areas with high cooling demands.
+
+DC networks typically center around high-demand zones, such as hospitals, office buildings, and grocery stores. Considering this, the module identifies specific locations within a city (LAU2 region) where such high-demand sites coincide. These points, referred to as "anchor points," are potential centers for DC networks. Areas around these anchor points, possibly high residential zones, could benefit from lower cooling costs due to the economies of scale achieved by connecting to a DC network, even when including the costs of grid construction.
+
+The feasibility of district cooling in these areas is assessed using the levelized cost of district cooling, which incorporates grid costs, pumping costs, and the costs of the cooling source. The calculation takes into account the total demand for cooling, the potential coverage of the DC network, and the costs associated with construction and operation. Comparing the levelized costs of district cooling against the levelized cost of cooling from the individual supply, the calculation module identifies feasible areas for district cooling. Additionally, it evaluates the average pipe diameters per cell and the total network length per identified region. This could also aid as a vital tool for planning the system.
+
+This module thus identifies clusters of cells where district cooling is feasible and outlines the economic and practical benefits of establishing a DC network in those areas.
+
+
+
 
 **[Go To Top](#top)**
 
