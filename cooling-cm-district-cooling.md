@@ -3,6 +3,8 @@ title: "Cooling CM: District Cooling"
 ---
 
 ## In A Glance
+This calculation module helps assess the potential for developing district cooling (DC) networks in a selected area. It evaluates the cooling needs and the distribution of building space to determine where a DC grid could be more cost-effective than conventional cooling methods. The module conducts a techno-economic comparison of connecting a 100 x 100 m raster cell to a DC grid versus using conventional cooling. Cells that are more economically viable for DC are identified and grouped to form a specific DC region within the city.
+
 
 **[Go To Top](#top)**
 
