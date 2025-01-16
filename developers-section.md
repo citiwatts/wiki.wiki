@@ -68,34 +68,9 @@ Meaning, to work on the development of a CM, the Visualization Tool is needed fo
 
 Follow the steps from the "visualization tool on development machine" section of the main [Readme](https://vlhtuleap.hevs.ch/plugins/git/git-eranet/Visualization_tool) to run it locally on your machine.
 
-After completing the VisualizationTool local installation, when running the docker compose command, make sur to add a `--profile` tag that includes the CM you are working on:
-
-```
-# Run from the root of the VisualizationTool folder
-docker compose -f ./docker-compose-local.yml --profile dev-cm --profile dev-base-cm up -d --build --force-recreate
-```
-
-You can see what profile a CM has in the file `./docker-compose-local.yml`
-
-You docker desktop application (Windows) should look similar to this:  
-![title](images/cm_docker_desktop.png)  
-The links in the `Port(s)` column will open the web application in a browser page. Click on `4200:80` to open the Visualization Tool frontend.
-
-### Relaunch the CM to see changes
-
-After modifying the code of a CM, it must be restarted, so that the changes are visible on the Visualization Tool plateform.  
-To restart a CM, and not the other dockers, use this command with the adapted `--profile` tag:
-
-```
-# Run from the root of the VisualizationTool folder
-docker compose -f ./docker-compose-local.yml --profile dev-base-cm up -d --build --force-recreate
-
-# Run from the root of the calculation_modules folder
-docker compose -f ../docker-compose-local.yml --profile dev-base-cm up -d --build --force-recreate
-```
 ## 3. Architecture
 
-![alt text][visualization_tool_archi]
+![image](https://github.com/user-attachments/assets/680bad6d-9d0c-4786-b0ff-bcb1671f096b)
 
 CMs are `Python` applications built with `Flask`. They run in a docker container and they extends the functionalities of the Visualization Tool.
 CMs are run in docker containers and they communicate with the Visualisation Tool backend via a docker network. Once a CM is started, it will automatically register itself to the Backend (API). After that, the CM wait for calls to perform their computation. Those calls start from the Frontend, go the the Backend(API) and are transmitted to the CM via the intermediary of tasks and queues manager (RabbitMQ, Redis and Flower).
@@ -275,7 +250,7 @@ SIGNATURE = {
       ]
   ```
 
-  ![alt text][inputs_layer_frontend]
+![image](https://github.com/user-attachments/assets/97930f3e-66b3-44a8-92eb-6e6c182e823d)
 
 - **type_vectors_needed**: vectors needed to run the calculation module, for example:
 
@@ -325,17 +300,17 @@ A CM inputs are defined in the `INPUTS_CALCULATION_MODULE` constant.
 
 - **input_type**: the input is the graphical control element that the user needs in order to enter data. There are five possible inputs, see https://getuikit.com/docs/form for more information about the implementation of the frontend GUI.
 
-  - input: this is a textbox in which the user can enter a value  
-    ![alt text][logoinput]
+  - input: this is a textbox in which the user can enter a value
+    ![image](https://github.com/user-attachments/assets/d0d60a67-b742-464d-9196-be1fdc17449d)
 
   - select: this is a drop down menu that allows the user to choose one value from a list  
-    ![alt text][logoselect]
+    ![image](https://github.com/user-attachments/assets/b8c263b0-99b2-4e9a-99c7-bb2422cb1998)
 
   - radio: this allows the user to select only one of the predefined choices  
-    ![alt text][logoradio]
+    ![image](https://github.com/user-attachments/assets/8bce19b9-a696-4d70-8cad-0042ee2738c2)
 
   - checkbox: this allows the user to choose between two choices mutually exclusive options <b style="color: red;">/!\ currently not available</b>  
-    ![alt text][logocheckbox]
+    ![image](https://github.com/user-attachments/assets/39937002-8d6a-4b7a-bdba-12db81f6c6e2)
 
   - range: this allows the user to set a value by moving an indicator  
     ![alt text][logorange]
@@ -383,7 +358,7 @@ INPUTS_CALCULATION_MODULE = [
 ]
 ```
 
-![alt text][inputs_frontend]
+![image](https://github.com/user-attachments/assets/0fc4294b-398f-4685-b1b1-74b3b7f6c964)
 
 ## 5. Outputs
 
@@ -415,7 +390,7 @@ All the outputs should be retunred in the form of a dictionary named `result`. F
             }
     ```
 
-![alt text][outputs_frontend]
+![image](https://github.com/user-attachments/assets/3ba83aea-f671-4bdd-9e68-a3185abddbb8)
 
 - **name**: name display at the top of the results in frontend
 
@@ -473,7 +448,7 @@ All the outputs should be retunred in the form of a dictionary named `result`. F
 
   - **options:** options available to handle the charts, learn more at https://www.chartjs.org/docs/latest/charts/line.html, /!\ chartjs example are in JavaScript and should be adapted to Python syntax
 
-  <b>All chart types and code example in [ChartsExamples.md](ChartsExamples.md)</b>  
+  <b>All chart types and code example in page [charts CMs](https://citiwatts.github.io/wiki/charts-cm/)</b>  
   Basic implementation :
 
   ```python
@@ -508,7 +483,7 @@ All the outputs should be retunred in the form of a dictionary named `result`. F
   result['graphics'] = graphics
   ```
 
-  ![alt text][outputs_graph_frontend]
+  ![image](https://github.com/user-attachments/assets/9a9f1fe5-be1c-4e35-9aa0-011b0c6ee519)
 
 - **vector_layers**:
 
