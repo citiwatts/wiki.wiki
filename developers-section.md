@@ -18,8 +18,8 @@ title: "Develop CMs"
 * [6. Logs](#6-logs)
     * [Access Logs from local machine](#access-logs-from-local-machine-1)
     * [Access Logs from development and production](#access-logs-from-development-and-production-1)
-* [7.@todo Development guidelines \& Helper functions](#7todo-development-guidelines--helper-functions)
-* [8. @todo Tests](#8-todo-tests)
+* [7. Development guidelines \& Helper functions](#7-development-guidelines--helper-functions)
+* [8. Tests](#8-tests)
 
 ## 1. Calculation Modules
 
@@ -150,7 +150,7 @@ Below is the file structure of the `base_calculation_module`:
 The SIGNATURE is an object that contains important information about the CM, like its name and the inputs it requires.  
 It can be found in `cm/app/constant.py`. Some of its fields must be completed by the CM developer.
 
-```
+```python
 INPUTS_CALCULATION_MODULE = [
     {'input_name': 'Multiplication factor',
      'input_type': 'input',
@@ -204,25 +204,27 @@ SIGNATURE = {
     * `type` : raster layers required by the CM, this will appear as a dropdown selection in the frontend. If you put a type, all layers of this tye will be in the list. The available layers and type can be found in the [Layers](#layers) section
     * `description` : The description is displayed in the frontend as a tooltip. It should help the user to choose a layer.
 
->  Example:
->   ```
->       "type_layer_needed": [
->           {"name":"Heat demand density", "type": "heat", "description": "Choose a heat demand density layer."}
->       ]
->   ```
->  ![image](https://github.com/user-attachments/assets/97930f3e-66b3-44a8-92eb-6e6c182e823d)
+  Example:
+
+   ```python
+      "type_layer_needed": [
+           {"name":"Heat demand density", "type": "heat", "description": "Choose a heat demand density layer."}
+      ]
+   ```
+ ![image](https://github.com/user-attachments/assets/97930f3e-66b3-44a8-92eb-6e6c182e823d)
 
 * **`type_vectors_needed`**: vectors needed to run the calculation module, for example:
     * `name` : The name is shown above the the input field in the frontend
     * `type` : layers required by the CM, this will appear as a dropdown selection in the frontend. If you put a type, all layers of this tye will be in the list. The available layers and type can be found in the [Layers](#layers) section
     * `description` : The description is displayed in the frontend as a tooltip. It should help the user to choose a layer
 
-    >example:
-  >```python
-  >    "type_vectors_needed": [
-  >        {"name":"Industrial emissions", "type": "industrial_database_emissions", "description": "You can choose the layer of type 'industrial_database_emissions'."}
-  >    ]
-  >```
+example:
+
+```python
+        "type_vectors_needed": [
+        {"name":"Industrial emissions", "type": "industrial_database_emissions", "description": "You can choose the layer of type 'industrial_database_emissions'."}
+        ]
+```
 
 ### Inputs
 
@@ -269,6 +271,7 @@ A CM inputs are defined in the `INPUTS_CALCULATION_MODULE` constant.
 * **`input_min` & `input_max`**: range of the input values needed, this will prevent from mistakes in the calculation
 
 Find below examples of inputs:
+
 ```python
 INPUTS_CALCULATION_MODULE = [
      {  'input_name': 'Write your input',
@@ -355,6 +358,7 @@ array of indicators, each item in the array must have:
 * **`unit` (string):** unit of the indicator
 * **`name` (string):** name of the indicator
 * **`value` (number):** value of the indicator
+
     ```python
                 "indicator":[
                     {
@@ -369,6 +373,7 @@ array of indicators, each item in the array must have:
                     }
                 ],
     ```
+
 * indicator result:
 
   ![image](https://github.com/user-attachments/assets/3ba83aea-f671-4bdd-9e68-a3185abddbb8)
@@ -614,14 +619,15 @@ To access the logs from the development and production server, you need VPN acce
 <b style="color: red;">@todo</b> how to get VPN  
 <b style="color: red;">@todo</b> how to read the logs
 
-## 7.<b style="color: red;">@todo</b> Development guidelines & Helper functions
-
+## 7. Development guidelines & Helper functions
+<b style="color: red;">@todo</b> 
 * Where to code the calculation logic of the CM?  
   -> see [signature and inputs](#signature-and-inputs)
 * How to retrieve the fields and the layers
 * Helper functions
 
-## 8. <b style="color: red;">@todo</b> Tests
+## 8. Tests
+<b style="color: red;">@todo</b> 
 
 ## References
 
