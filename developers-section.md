@@ -41,10 +41,10 @@ To acces to the logs, see chapter [logs](#6-logs)
 
 ### Adding a new CM
 1. Contact citiwatts@hevs.ch to create a new git for your CM. Please specify a name, a repo name (no space, lower case) and which [vlhtuleap](https://vlhtuleap.hevs.ch) accounts need access to it.
-1. Our team will duplicate base_calculation module, and adapt configuration to display it on [citiwatts.dev.hevs.ch](https://citiwattsdev.hevs.ch/map)
+1. HEVS team will duplicate base_calculation module, and adapt configuration to display it on [citiwatts.dev.hevs.ch](https://citiwattsdev.hevs.ch/map)
 1. Place the console in the calculation_modules folder and run:
 ```sh
-$ (sudo) git submodule add <repository-url>
+$ (sudo) git .... <b style="color: red;">todo list of command when adding a new cm on cm dev's computer</b>  
 ```
 
 ## 3. Architecture
@@ -64,7 +64,7 @@ Most of the files in a CM are there to ensure the auto-registration and the prop
 ### Important files for CM development:
 
 * **calculation_module.py:**
-  Contains the `calculation()` method. `calculation()` is called when the CM is run. It is in the body of this method that the calculation happens. You have to define the [outputs](#5-outputs) there.
+  Contains the `calculation()` method. `calculation()` is called when the CM is run. It is in the body of this method that the calculation happens. You have to define the [outputs](#5-outputs) inside.
    Path: `cm/app/api_v1/calculation_module.py`
 
 * **my_calculation_module_directory:**
@@ -79,7 +79,7 @@ Most of the files in a CM are there to ensure the auto-registration and the prop
   Contains the constants used by the CM that defines all the inputs used to call the CM. More details in the [Signature and inputs](#4-signature-and-inputs)  
   Path: `cm/app/constant.py`
 
-### base_calculation_module
+### File structure
 The `base_calculation_module` is a simple CM, used as the base for all other CMs.  
 Known as the "CM - Scale heat and cool density maps" in the Visualizatin Tool, it takes a layer of type heat and a multiplication factor and returns a new layer with its data multiplied by the multiplication factor.  
 It is available at [Base CM](https://vlhtuleap.hevs.ch/plugins/git/git-eranet/base_calculation_module?a=blob&f=README.md&hb=develop).  
@@ -186,7 +186,7 @@ SIGNATURE = {
 
 * **wiki_url:** url of the page in the wiki
 
-* **cm_url:** NOT USED ?
+* **cm_url:** <b style="color: red;">todo analyse utililty of this</b>  
 
 * **cm_description:** Description shown in the frontend, must be completed by CM developer
 
@@ -235,7 +235,6 @@ A CM inputs are defined in the `INPUTS_CALCULATION_MODULE` constant.
 
   * input: this is a textbox in which the user can enter a value
     ![image](https://github.com/user-attachments/assets/d0d60a67-b742-464d-9196-be1fdc17449d)
-    ``
 
   * select: this is a drop down menu that allows the user to choose one value from a list  
     ![image](https://github.com/user-attachments/assets/b8c263b0-99b2-4e9a-99c7-bb2422cb1998)
@@ -261,6 +260,7 @@ A CM inputs are defined in the `INPUTS_CALCULATION_MODULE` constant.
   * 1 : Basic inputs
   * 2 : Advanced inputs (level 1)
   * 3 : Advanced inputs (level 2)
+
 ![image](https://github.com/user-attachments/assets/36361640-36ae-493d-90ef-489ec1cb7c5d)
 
 
@@ -337,74 +337,61 @@ All the outputs should be retunred in the form of a dictionary named `result`. F
     ```python
     "result":{
                 "name":"CM - Scale heat and cool density maps",
-                "indicator":[
-                    {
-                        "unit":"GWh/yr",
-                        "name":"Heat density total multiplied by  1.0",
-                        "value":"398.82725"
-                    }
-                ],
-                "graphics":[],
-                "vector_layers":[
-                    {
-                       "name": "shapefile of coherent areas with their potential", 
-                       "path": output_shp1
-                    },
-                    {
-                       "name": "Potential DH areas - shapefile", 
-                       "path": output_shp2,
-                       "type": "custom",
-                       "symbology": [{"red": 221, "green": 28, "blue": 119, "opacity": 0.9, "value": "1", "label": 'DH Area'}]
-                    }
-                ],
-                "raster_layers":[
-                    {
-                        "name":"layers of heat_density 1.0",
-                        "path": output_raster1 # example: "ab6eb7d8-949e-4c6e-b96c-19f1f8d6ff8a",
-                        "type":"heat",
-                        "layer":"heat_tot_curr_density"
-                    },
-                    {
-                        "name": "district heating coherent areas", 
-                        "path": output_raster1, 
-                        "type": "custom",
-                        "symbology": [{"red": 250, "green": 159, "blue": 181, "opacity": 0.8, "value": "1", "label": "DH Areas"}]
-                    }
-                ],
-                "extra_zip_files":[],
-                "csv_files":[]
+                "indicator":[...],
+                "graphics":[...],
+                "vector_layers":[...], 
+                "raster_layers":[...], 
+                "extra_zip_files":[...],
+                "csv_files":[...]
             }
     ```
 
-![image](https://github.com/user-attachments/assets/3ba83aea-f671-4bdd-9e68-a3185abddbb8)
 
-### name
+
+### `name`
 name display at the top of the results in frontend
 
-### indicator
+### `indicator`
 array of indicators, each item in the array must have:
 
   - **unit (string):** unit of the indicator
   - **name (string):** name of the indicator
   - **value (number):** value of the indicator
+    ```python
+                "indicator":[
+                    {
+                        "unit":"GWh/yr",
+                        "name":"Heat density total multiplied by 1.0",
+                        "value":"398.82725"
+                    }, 
+                    {
+                        "unit": "", 
+                        "name": "Successful intervention strategy", 
+                        "value": 'Feedback & gamification through an App'
+                    }
+                ],
+    ```
+- indicator result:
+  ![image](https://github.com/user-attachments/assets/3ba83aea-f671-4bdd-9e68-a3185abddbb8)
+  ![image](https://github.com/user-attachments/assets/5a1f08e7-cfa2-4f2d-bc9f-48d0b03f0258)
 
-### graphics
+### `graphics`
 array of graphs, each item in the array is contains the neccessary data to produce a chartjs graph. Find below the most common item to declare for a graph, for more detail refer to chartjs documentation:
 
-  - **type (string) :** type of the graphic that will be displayed. The possible types are _bar_, _line_, _radar_, _pie_, _polarArea_, _bubble_:
+  * **type (string) :** type of the graphic that will be displayed. The possible types are _bar_, _line_, _radar_, _pie_, _polarArea_, _bubble_:
 
-    - **line:** a line chart or line graph is a type of chart which displays information as a series of data points called 'markers' connected by a straight line segment:
+    * **line:** a line chart or line graph is a type of chart which displays information as a series of data points called 'markers' connected by a straight line segment:
 
-    - **bar:** a bar chart or bar graph is a chart or graph that presents categorical data with rectangular bars with heights or lengths proportional to the values that they represent:
+    * **bar:** a bar chart or bar graph is a chart or graph that presents categorical data with rectangular bars with heights or lengths proportional to the values that they represent:
 
-    - **radar:** a radar chart is a way of showing multiple data points and the variation between them:
+    * **radar:** a radar chart is a way of showing multiple data points and the variation between them:
 
-    - **pie:** a pie chart is divided into segments, the arc of each segment shows the proportional value of each piece of data:
+    * **pie:** a pie chart is divided into segments, the arc of each segment shows the proportional value of each piece of data:
 
-    - **polarArea:** polar area charts are similar to pie charts, but each segment has the same angle - the radius of the segment differs depending on the value:
+    * **polarArea:** polar area charts are similar to pie charts, but each segment has the same angle - the radius of the segment differs depending on the value:
 
-  - <b style="color: red;">deprecated</b> **xLabel:** This attribute is not supported by chartjs anymore, to define the text displayed on x-axis, use the new syntax
-  - <b style="color: red;">deprecated</b> **yLabel:** This attribute is not supported by chartjs anymore, to define the text displayed on y-axis, use the new syntax
+  * <b style="color: red;">deprecated</b> **xLabel:** This attribute is not supported by chartjs anymore, to define the text displayed on x-axis, use the new syntax
+  * <b style="color: red;">deprecated</b> **yLabel:** This attribute is not supported by chartjs anymore, to define the text displayed on y-axis, use the new syntax
     New syntax to specify axis names. (do not add to pie diagrams or it will add axis lines):
 
     ```python
@@ -426,16 +413,16 @@ array of graphs, each item in the array is contains the neccessary data to produ
         }
     ```
 
-  - **data:** contains labels and datasets
+  * **data:** contains labels and datasets
 
-    - **labels (string[]) :** x axis labels only x axis.
+    * **labels (string[]) :** x axis labels only x axis.
 
-    - **datasets (array):** set of data with its configuration
-      - **label (string) :** serie's label
-      - **backgroundColor (string[]) :** background color of each value to display
-      - **data (number[]) :** values of the serie
+    * **datasets (array):** set of data with its configuration
+      * **label (string) :** serie's label
+      * **backgroundColor (string[]) :** background color of each value to display
+      * **data (number[]) :** values of the serie
 
-  - **options:** options available to handle the charts, learn more at https://www.chartjs.org/docs/latest/charts/line.html, /!\ chartjs example are in JavaScript and should be adapted to Python syntax
+  * **options:** options available to handle the charts, learn more at https://www.chartjs.org/docs/latest/charts/line.html, /!\ chartjs example are in JavaScript and should be adapted to Python syntax
 
   <b>All chart types and code example in page [charts CMs](https://citiwatts.github.io/wiki/charts-cm/)</b>  
   Basic implementation :
@@ -474,14 +461,35 @@ array of graphs, each item in the array is contains the neccessary data to produ
 
   ![image](https://github.com/user-attachments/assets/9a9f1fe5-be1c-4e35-9aa0-011b0c6ee519)
 
-### vector_layers
+### `vector_layers`
 
-  - **name (string):** Should include "shapefile", name to be displayed on the frontend
-  - **path (string):** path generated for the geotif file
-  - **type (string):** type of the layer generated
-  - **symbology:** <b style="color: red;">@todo check usage </b>
+  * **name (string):** Should include "shapefile", name to be displayed on the frontend
+  * **path (string):** path generated for the geotif file
+  * **type (string):** type of the layer generated
+  * **symbology:** <b style="color: red;">@todo check usage </b>
 
-### raster_layers
+    ```python
+                     {
+                       "name": "shapefile of coherent areas with their potential", 
+                       "path": output_shp1 
+                    },
+                    {
+                       "name": "Potential DH areas - shapefile", 
+                       "path": output_shp2,
+                       "type": "custom",
+                       "symbology": [{"red": 221, "green": 28, "blue": 119, "opacity": 0.9, "value": "1", "label": 'DH Area'}]
+                    }
+    ```
+
+* vector not custom result:  
+
+  ![image](https://github.com/user-attachments/assets/e4103878-a3a6-4531-a002-676d7f85adcd)
+
+* vector file custom result:
+
+  ![image](https://github.com/user-attachments/assets/efa348c8-2ac7-4f61-94c3-146a7e980929)
+
+### `raster_layers`
 array of raster layers
 
   - **name (string):** name to be displayed on the frontend
@@ -497,7 +505,31 @@ array of raster layers
 
   All the layers outputs must be retrieved and added to the **raster_layers** array after they have been generated by the calculation module provider functions.
 
-- **extra_zip_files**:
+    ```python
+                    {
+                        "name":"layers of heat_density 1.0",
+                        "path": output_raster1 
+                        "type":"heat",
+                        "layer":"heat_tot_curr_density"
+                    },
+                    {
+                        "name": "district heating coherent areas", 
+                        "path": output_raster1, 
+                        "type": "custom",
+                        "symbology": [{"red": 250, "green": 159, "blue": 181, "opacity": 0.8, "value": "1", "label": "DH Areas"}]
+                    }
+    ```
+
+
+* raster no custom result:
+
+  ![image](https://github.com/user-attachments/assets/679bd52d-3a65-478e-8a05-0790096d9f0c)
+
+* raster custom result:
+
+  ![image](https://github.com/user-attachments/assets/89c28113-0f48-4d74-a3a8-29f4526211c2)
+
+### `extra_zip_files`
   How to return a .zip file:
 
   1. Import the `create_extra_zip_file()` helper function:
@@ -538,7 +570,7 @@ array of raster layers
          result["extra_zip_files"] = [{"name": "ComplementaryCSVandLogs", "path": extra_output_files }]
      ```
 
-- **csv_files**:
+### `csv_files`
 
   See below how to add .csv files to the outputs:
 
