@@ -2,24 +2,24 @@
 title: "Develop CMs"
 ---
 
-- [1. Calculation Modules](#1-calculation-modules)
-- [2. Getting Started](#2-getting-started)
-  - [Adding a new CM](#adding-a-new-cm)
-  - [Requirements](#requirements)
-  - [Run VisualizationTool locally](#run-visualizationtool-locally)
-  - [Relaunch the CM to see changes](#relaunch-the-cm-to-see-changes)
-- [3. Architecture](#3-architecture)
-  - [Important files for CM development:](#important-files-for-cm-development)
-  - [base\_calculation\_module](#base_calculation_module)
-- [4. Signature and Inputs](#4-signature-and-inputs)
-  - [Signature fields](#signature-fields)
-  - [Inputs](#inputs)
-- [5. Outputs](#5-outputs)
-- [6. Logs](#6-logs)
-  - [Access Logs from local machine](#access-logs-from-local-machine-1)
-  - [Access Logs from development and production](#access-logs-from-development-and-production-1)
-- [7.@todo Development guidelines \& Helper functions](#7todo-development-guidelines--helper-functions)
-- [8. @todo Tests](#8-todo-tests)
+* [1. Calculation Modules](#1-calculation-modules)
+* [2. Getting Started](#2-getting-started)
+   * [Adding a new CM](#adding-a-new-cm)
+   * [Requirements](#requirements)
+   * [Run VisualizationTool locally](#run-visualizationtool-locally)
+   * [Relaunch the CM to see changes](#relaunch-the-cm-to-see-changes)
+* [3. Architecture](#3-architecture)
+   * [Important files for CM development:](#important-files-for-cm-development)
+   * [base\_calculation\_module](#base_calculation_module)
+* [4. Signature and Inputs](#4-signature-and-inputs)
+   * [Signature fields](#signature-fields)
+   * [Inputs](#inputs)
+* [5. Outputs](#5-outputs)
+* [6. Logs](#6-logs)
+   * [Access Logs from local machine](#access-logs-from-local-machine-1)
+   * [Access Logs from development and production](#access-logs-from-development-and-production-1)
+* [7.@todo Development guidelines \& Helper functions](#7todo-development-guidelines--helper-functions)
+* [8. @todo Tests](#8-todo-tests)
 
 ## 1. Calculation Modules
 
@@ -41,8 +41,8 @@ To acces to the logs, see chapter [logs](#6-logs)
 
 ### Adding a new CM
 1. Contact citiwatts@hevs.ch to create a new git for your CM. Please specify a name, a repo name (no space, lower case) and which [vlhtuleap](https://vlhtuleap.hevs.ch) accounts need access to it.
-2. Our team will duplicate base_calculation module, and adapt configuration to display it on [citiwatts.dev.hevs.ch](https://citiwattsdev.hevs.ch/map)
-3. Place the console in the calculation_modules folder and run:
+1. Our team will duplicate base_calculation module, and adapt configuration to display it on [citiwatts.dev.hevs.ch](https://citiwattsdev.hevs.ch/map)
+1. Place the console in the calculation_modules folder and run:
 ```sh
 $ (sudo) git submodule add <repository-url>
 ```
@@ -57,34 +57,29 @@ CMs are run in docker containers and they communicate with the Visualisation Too
 Most of the files in a CM are there to ensure the auto-registration and the proper interactions between the CM and the rest of the Visualization Tool project. The following sequence is the relevant part for CM development:
 
 1. CM registers to backen and is identified with the SIGNATURE
-2. A CM takes in inputs, mostly georeferenced data (or layers) and more. More details in the [signature and inputs](#4-signature-and-inputs).
-3. Then it performs a calculation based on those data.
-4. And finally, it [outputs](#5-outputs) the new data so that it can be displayed in the frontend of the Visualization Tool.
+1. A CM takes in inputs, mostly georeferenced data (or layers) and more. More details in the [signature and inputs](#4-signature-and-inputs).
+1. Then it performs a calculation based on those data.
+1. And finally, it [outputs](#5-outputs) the new data so that it can be displayed in the frontend of the Visualization Tool.
 
 ### Important files for CM development:
 
-- **calculation_module.py:**
-
+* **calculation_module.py:**
   Contains the `calculation()` method. `calculation()` is called when the CM is run. It is in the body of this method that the calculation happens. You have to define the [outputs](#5-outputs) there.
    Path: `cm/app/api_v1/calculation_module.py`
 
-- **my_calculation_module_directory:**
-
+* **my_calculation_module_directory:**
   All additional files needed for running the calculation module must be added in this directory.
   Path: `cm/app/api_v1/my_calculation_module_directory`
 
-- **transactions.py:**
-
+* **transactions.py:**
   Contains all the routes used for communication between the CM and the Visualization Tool backend. Normally you don't need to edit this file.
   Path: `cm/app/api_v1/transactions.py`
 
-- **constant.py:**
-
+* **constant.py:**
   Contains the constants used by the CM that defines all the inputs used to call the CM. More details in the [Signature and inputs](#4-signature-and-inputs)  
   Path: `cm/app/constant.py`
 
 ### base_calculation_module
-
 The `base_calculation_module` is a simple CM, used as the base for all other CMs.  
 Known as the "CM - Scale heat and cool density maps" in the Visualizatin Tool, it takes a layer of type heat and a multiplication factor and returns a new layer with its data multiplied by the multiplication factor.  
 It is available at [Base CM](https://vlhtuleap.hevs.ch/plugins/git/git-eranet/base_calculation_module?a=blob&f=README.md&hb=develop).  
@@ -169,39 +164,46 @@ INPUTS_CALCULATION_MODULE = [
      },
 ]
 SIGNATURE = {
-
-    "category": "Demand",
     "cm_name": CM_NAME,
+    "category": "Demand",
     "wiki_url": "https://wiki.hotmaps.hevs.ch/en/CM-Scale-heat-and-cool-density-maps",
-    "layers_needed": [],
-    "type_layer_needed": [
-        {"name":"Heat demand density", "type": "heat", "description": "Choose a heat demand density layer."}
-    ],
-    "type_vectors_needed": [],
     "cm_url": "Do not add something",
     "cm_description": "This calculation module allows to scale the heat demand density layer up or down.",
     "cm_id": CM_ID,
-    'inputs_calculation_module': INPUTS_CALCULATION_MODULE
+    "authorized_scale":[], # Details under
+    "inputs_calculation_module": INPUTS_CALCULATION_MODULE,
+    "layers_needed": [],
+    "type_layer_needed": [], # Details under
+    "type_vectors_needed": [], # Details under
 }
 ```
 
 ### Signature fields
 
-- **category:** category of the calculation module. It is used to group CMs in the left panel of the Frontend
+* **cm_name:** name of the calculation module that will be displayed in the Frontend
 
-- **cm_name:** name of the calculation module that will be displayed in the Frontend
+* **category:** category of the calculation module. It is used to group CMs in the left panel of the Frontend
 
-- **wiki_url:** url of the page in the wiki
+* **wiki_url:** url of the page in the wiki
 
-- **layers_needed:**<b style="color: red;">@todo check what it is used for, if it is even used</b>
+* **cm_url:** NOT USED ?
+
+* **cm_description:** Description shown in the frontend, must be completed by CM developer
+
+* **cm_id:** ID used to make the CM accessible, must not be changed
+
+* **authorized_scale:** can be empty/not defined. If specified, this parameter will disable all scales not declared in it.
+  different scales allowed: NUTS 0, NUTS 1, NUTS 2, NUTS 3, LAU 2, Hectare. Example: `"authorized_scale":["NUTS 3", "LAU 2", "Hectare"],`
+
+* **inputs_calculation_module:** array of inputs defined in `INPUTS_CALCULATION_MODULE`, see next chapter for details
+
+* **layers_needed:**<b style="color: red;">@todo check what it is used for, if it is even used</b>
   This field is most likely deprecated, investigation is under way
 
-- **type_layer_needed**:
-
-  - name : The name is shown above the input field in the frontend
-  - type : raster layers required by the CM, this will appear as a dropdown selection in the frontend.  
-     The available layers can be found in the [Layers](#layers) section
-  - description : The description is displayed in the frontend as a tooltip. It should help the user to choose a layer
+* **type_layer_needed**:
+  * name : The name is shown above the input field in the frontend
+  * type : raster layers required by the CM, this will appear as a dropdown selection in the frontend. If you put a type, all layers of this tye will be in the list. The available layers and type can be found in the [Layers](#layers) section
+  * description : The description is displayed in the frontend as a tooltip. It should help the user to choose a layer.
 
   > example:
   >```bash
@@ -211,12 +213,10 @@ SIGNATURE = {
   >```
   >![image](https://github.com/user-attachments/assets/97930f3e-66b3-44a8-92eb-6e6c182e823d)
 
-- **type_vectors_needed**: vectors needed to run the calculation module, for example:
-
-  - name : The name is shown above the the input field in the frontend
-  - type : layers required by the CM, this will appear as a dropdown selection in the frontend.  
-     The available layers can be found in the [Layers](#layers) section
-  - description : The description is displayed in the frontend as a tooltip. It should help the user to choose a layer
+* **type_vectors_needed**: vectors needed to run the calculation module, for example:
+   *  name : The name is shown above the the input field in the frontend
+   * type : layers required by the CM, this will appear as a dropdown selection in the frontend. If you put a type, all layers of this tye will be in the list. The available layers and type can be found in the [Layers](#layers) section
+   * description : The description is displayed in the frontend as a tooltip. It should help the user to choose a layer
 
     >example:
   >```bash
@@ -225,72 +225,58 @@ SIGNATURE = {
   >    ]
   >```
 
-- **authorized_scale:** if specified, this parameter will disable all scales not declared in it.
-
-  You will find below the different scales allowed:
-  - NUTS 0
-  - NUTS 1
-  - NUTS 2
-  - NUTS 3
-  - LAU 2
-  - Hectare
-
-  >example:
-  >```bash
-  >"authorized_scale":["NUTS 2","NUTS 0","Hectare"]
-  >```
-
-- **cm_description:** Description shown in the frontend, must be completed by CM developer
-
-- **cm_id:** ID used to make the CM accessible, must not be changed
-
-- **inputs_calculation_module:** array of inputs defined in `INPUTS_CALCULATION_MODULE`, see next chapter for details
-
 ### Inputs
 
 A CM inputs are defined in the `INPUTS_CALCULATION_MODULE` constant.
 
+* **input_name**: name of the input that will be displayed on the frontend GUI
 
+* **input_type**: the input is the graphical control element that the user needs in order to enter data. There are five possible inputs, see https://getuikit.com/docs/form for more information about the implementation of the frontend GUI.
 
-- **input_name**: name of the input that will be displayed on the frontend GUI
-
-- **input_type**: the input is the graphical control element that the user needs in order to enter data. There are five possible inputs, see https://getuikit.com/docs/form for more information about the implementation of the frontend GUI.
-
-  - input: this is a textbox in which the user can enter a value
+  * input: this is a textbox in which the user can enter a value
     ![image](https://github.com/user-attachments/assets/d0d60a67-b742-464d-9196-be1fdc17449d)
+    ``
 
-  - select: this is a drop down menu that allows the user to choose one value from a list  
+  * select: this is a drop down menu that allows the user to choose one value from a list  
     ![image](https://github.com/user-attachments/assets/b8c263b0-99b2-4e9a-99c7-bb2422cb1998)
 
-  - radio: this allows the user to select only one of the predefined choices  
+  * radio: this allows the user to select only one of the predefined choices  
     ![image](https://github.com/user-attachments/assets/8bce19b9-a696-4d70-8cad-0042ee2738c2)
 
-  - checkbox: this allows the user to choose between two choices mutually exclusive options <b style="color: red;">/!\ currently not available</b>  
+  * checkbox: this allows the user to choose between two choices mutually exclusive options <b style="color: red;">/!\ todo checkbox currently not available</b>  
     ![image](https://github.com/user-attachments/assets/39937002-8d6a-4b7a-bdba-12db81f6c6e2)
 
-  - range: this allows the user to set a value by moving an indicator  
-    ![alt text][logorange]
+  * range: this allows the user to set a value by moving an indicator  
+    ![image](https://github.com/user-attachments/assets/b3444f61-5a96-4305-a244-d72aa1a1078b)
 
-- **input_description**: description put in the tooltip, can be empty
+* **input_description**: description put in the tooltip, can be empty
+![image](https://github.com/user-attachments/assets/95b3a039-6d99-4f3b-9e15-593d34d218e8)
 
-- **input_parameter_name**: input parameter name that the CM needs to retrieve for calculation
+* **input_parameter_name**: input parameter name that the CM needs to retrieve for calculation
 
-- **input_value**: default value for the input that will be displayed on the user interface
+* **input_value**: default value for the input that will be displayed on the user interface
 
-- **input_min & max**: range of the input values needed, this will prevent from mistakes in the calculation
+* **input_priority**: this parameter allows to categorize input in the user inteface. The needed value is an integer from 0 to 4:
+  * 0: input always visible
+  * 1 : Basic inputs
+  * 2 : Advanced inputs (level 1)
+  * 3 : Advanced inputs (level 2)
+![image](https://github.com/user-attachments/assets/36361640-36ae-493d-90ef-489ec1cb7c5d)
 
-- **input_priority**: this parameter allows to categorize input in the user inteface. The needed value is an integer from 0 to 4:
-  - 0: input always visible
-  - 1 to 4: the input is on a dropdown menu
 
-Find below two examples of inputs, one with a type _input_ and the other one with the type _select_:
+* **cm_id**: do no change this value
 
+* **input_unit**: unit add after value
+
+* **input_min & max**: range of the input values needed, this will prevent from mistakes in the calculation
+
+Find below examples of inputs:
 ```python
 INPUTS_CALCULATION_MODULE = [
-     {  'input_name': 'Reduction factor',
+     {  'input_name': 'Write your input',
         'input_type': 'input',
         'input_description': 'Description of the input',
-        'input_parameter_name': 'multiplication_factor',
+        'input_parameter_name': 'input_item_name',
         'input_value': 1,
         'input_priority': 0,
         'input_unit': '',
@@ -298,19 +284,46 @@ INPUTS_CALCULATION_MODULE = [
         'input_max': 10,
         'cm_id': CM_ID
       },
-      { 'input_name': 'select your input',
+      { 'input_name': 'Select your input',
         'input_type': 'select',
         'input_description': 'Description of the input',
-        'input_parameter_name':'item name' ,
+        'input_parameter_name':'input_select_name' ,
         'input_value': ["List item 1",
                        "List item 2",
                        "List item 3",
                        "List item 4"],
+        'input_priority': 0,
         'input_unit': '',
-        'input_min': 'none',
-        'input_max': 'none',
+        'input_min': '',
+        'input_max': '',
         'cm_id': CM_ID
-      }
+      },
+      {
+        'input_name': 'Select the radio button',
+        'input_type': 'radio',
+        'input_description': 'Description of the input',
+        'input_parameter_name': 'input_radio_name',
+        'input_value': ['Yes', 'No'],
+        'input_priority': 0,
+        'input_unit': '',
+        'input_min': '',
+        'input_max': '',
+        'cm_id': CM_ID
+      },
+      {
+         #<b style="color: red;">TODO checkbox example </b>
+      },
+      {
+         'input_name': 'Move the slider to select your value',
+         'input_type': 'range',
+         'input_parameter_name': 'input_range_name',
+         'input_value': 23.5, 
+         'input_priority': 0,
+         'input_unit': '%' + ' of area',
+         'input_min': 0,
+         'input_max': 100,
+         'cm_id': CM_ID
+      },
 ]
 ```
 
@@ -332,13 +345,30 @@ All the outputs should be retunred in the form of a dictionary named `result`. F
                     }
                 ],
                 "graphics":[],
-                "vector_layers":[],
+                "vector_layers":[
+                    {
+                       "name": "shapefile of coherent areas with their potential", 
+                       "path": output_shp1
+                    },
+                    {
+                       "name": "Potential DH areas - shapefile", 
+                       "path": output_shp2,
+                       "type": "custom",
+                       "symbology": [{"red": 221, "green": 28, "blue": 119, "opacity": 0.9, "value": "1", "label": 'DH Area'}]
+                    }
+                ],
                 "raster_layers":[
                     {
                         "name":"layers of heat_density 1.0",
-                        "path":"ab6eb7d8-949e-4c6e-b96c-19f1f8d6ff8a",
+                        "path": output_raster1 # example: "ab6eb7d8-949e-4c6e-b96c-19f1f8d6ff8a",
                         "type":"heat",
                         "layer":"heat_tot_curr_density"
+                    },
+                    {
+                        "name": "district heating coherent areas", 
+                        "path": output_raster1, 
+                        "type": "custom",
+                        "symbology": [{"red": 250, "green": 159, "blue": 181, "opacity": 0.8, "value": "1", "label": "DH Areas"}]
                     }
                 ],
                 "extra_zip_files":[],
@@ -377,7 +407,7 @@ array of graphs, each item in the array is contains the neccessary data to produ
   - <b style="color: red;">deprecated</b> **yLabel:** This attribute is not supported by chartjs anymore, to define the text displayed on y-axis, use the new syntax
     New syntax to specify axis names. (do not add to pie diagrams or it will add axis lines):
 
-    ```
+    ```python
     "options": {
           "scales": {
             "x": {
@@ -451,7 +481,7 @@ array of graphs, each item in the array is contains the neccessary data to produ
   - **type (string):** type of the layer generated
   - **symbology:** <b style="color: red;">@todo check usage </b>
 
-### raster_layers**
+### raster_layers
 array of raster layers
 
   - **name (string):** name to be displayed on the frontend
