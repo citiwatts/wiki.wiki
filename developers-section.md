@@ -207,7 +207,8 @@ SIGNATURE = {
   * description : The description is displayed in the frontend as a tooltip. It should help the user to choose a layer.
 
   > example:
-  >```python
+  >
+  >```
   >    "type_layer_needed": [
   >        {"name":"Heat demand density", "type": "heat", "description": "Choose a heat demand density layer."}
   >    ]
