@@ -43,8 +43,9 @@ To acces to the logs, see chapter [logs](#6-logs)
 1. Contact citiwatts@hevs.ch to create a new git for your CM. Please specify a name, a repo name (no space, lower case) and which [vlhtuleap](https://vlhtuleap.hevs.ch) accounts need access to it.
 1. HEVS team will duplicate base_calculation module, and adapt configuration to display it on [citiwatts.dev.hevs.ch](https://citiwattsdev.hevs.ch/map)
 1. Place the console in the calculation_modules folder and run:
+<b style="color: red;">todo list of command when adding a new cm on cm dev's computer</b> 
 ```sh
-$ (sudo) git .... <b style="color: red;">todo list of command when adding a new cm on cm dev's computer</b>  
+$ (sudo) git ....  
 ```
 
 ## 3. Architecture
