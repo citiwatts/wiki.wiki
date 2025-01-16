@@ -180,29 +180,29 @@ SIGNATURE = {
 
 ### Signature fields
 
-* **cm_name:** name of the calculation module that will be displayed in the Frontend
+* **`cm_name`:** name of the calculation module that will be displayed in the Frontend
 
-* **category:** category of the calculation module. It is used to group CMs in the left panel of the Frontend
+* **`category`:** category of the calculation module. It is used to group CMs in the left panel of the Frontend
 
-* **wiki_url:** url of the page in the wiki
+* **`wiki_url`:** url of the page in the wiki
 
-* **cm_url:** <b style="color: red;">@todo analyse utililty of this</b>  
+* **`cm_url`:** <b style="color: red;">@todo analyse utililty of this</b>  
 
-* **cm_description:** Description shown in the frontend, must be completed by CM developer
+* **`cm_description`:** Description shown in the frontend, must be completed by CM developer
 
-* **cm_id:** ID used to make the CM accessible, must not be changed
+* **`cm_id`:** ID used to make the CM accessible, must not be changed
 
-* **authorized_scale:** can be empty/not defined. If specified, this parameter will disable all scales not declared in it.
+* **`authorized_scale`:** can be empty/not defined. If specified, this parameter will disable all scales not declared in it.
   different scales allowed: NUTS 0, NUTS 1, NUTS 2, NUTS 3, LAU 2, Hectare. Example: `"authorized_scale":["NUTS 3", "LAU 2", "Hectare"],`
 
-* **inputs_calculation_module:** array of inputs defined in `INPUTS_CALCULATION_MODULE`, see next chapter for details
+* **`inputs_calculation_module`:** array of inputs defined in `INPUTS_CALCULATION_MODULE`, see next chapter for details
 
-* **layers_needed: **<b style="color: red;">@todo check what it is used for, if it is even used. This field is most likely deprecated, investigation is under way.</b>
+* **`layers_needed`:**<b style="color: red;">@todo check what it is used for, if it is even used. This field is most likely deprecated, investigation is under way.</b>
 
-* **type_layer_needed**:
-    * name : The name is shown above the input field in the frontend
-    * type : raster layers required by the CM, this will appear as a dropdown selection in the frontend. If you put a type, all layers of this tye will be in the list. The available layers and type can be found in the [Layers](#layers) section
-    * description : The description is displayed in the frontend as a tooltip. It should help the user to choose a layer.
+* **`type_layer_needed`**:
+    * `name` : The name is shown above the input field in the frontend
+    * `type` : raster layers required by the CM, this will appear as a dropdown selection in the frontend. If you put a type, all layers of this tye will be in the list. The available layers and type can be found in the [Layers](#layers) section
+    * `description` : The description is displayed in the frontend as a tooltip. It should help the user to choose a layer.
 
 >  Example:
 >   ```
@@ -212,10 +212,10 @@ SIGNATURE = {
 >   ```
 >  ![image](https://github.com/user-attachments/assets/97930f3e-66b3-44a8-92eb-6e6c182e823d)
 
-* **type_vectors_needed**: vectors needed to run the calculation module, for example:
-    * name : The name is shown above the the input field in the frontend
-    * type : layers required by the CM, this will appear as a dropdown selection in the frontend. If you put a type, all layers of this tye will be in the list. The available layers and type can be found in the [Layers](#layers) section
-    * description : The description is displayed in the frontend as a tooltip. It should help the user to choose a layer
+* **`type_vectors_needed`**: vectors needed to run the calculation module, for example:
+    * `name` : The name is shown above the the input field in the frontend
+    * `type` : layers required by the CM, this will appear as a dropdown selection in the frontend. If you put a type, all layers of this tye will be in the list. The available layers and type can be found in the [Layers](#layers) section
+    * `description` : The description is displayed in the frontend as a tooltip. It should help the user to choose a layer
 
     >example:
   >```python
@@ -228,9 +228,9 @@ SIGNATURE = {
 
 A CM inputs are defined in the `INPUTS_CALCULATION_MODULE` constant.
 
-* **input_name**: name of the input that will be displayed on the frontend GUI
+* **`input_name`**: name of the input that will be displayed on the frontend GUI
 
-* **input_type**: the input is the graphical control element that the user needs in order to enter data. There are five possible inputs, see https://getuikit.com/docs/form for more information about the implementation of the frontend GUI.
+* **`input_type`**: the input is the graphical control element that the user needs in order to enter data. There are five possible inputs, see https://getuikit.com/docs/form for more information about the implementation of the frontend GUI.
 
     * input: this is a textbox in which the user can enter a value
     ![image](https://github.com/user-attachments/assets/d0d60a67-b742-464d-9196-be1fdc17449d)
@@ -247,14 +247,14 @@ A CM inputs are defined in the `INPUTS_CALCULATION_MODULE` constant.
     * range: this allows the user to set a value by moving an indicator  
     ![image](https://github.com/user-attachments/assets/b3444f61-5a96-4305-a244-d72aa1a1078b)
 
-* **input_description**: description put in the tooltip, can be empty
+* **`input_description`**: description put in the tooltip, can be empty
 ![image](https://github.com/user-attachments/assets/95b3a039-6d99-4f3b-9e15-593d34d218e8)
 
-* **input_parameter_name**: input parameter name that the CM needs to retrieve for calculation
+* **`input_parameter_name`**: input parameter name that the CM needs to retrieve for calculation
 
-* **input_value**: default value for the input that will be displayed on the user interface
+* **`input_value`**: default value for the input that will be displayed on the user interface
 
-* **input_priority**: this parameter allows to categorize input in the user inteface. The needed value is an integer from 0 to 4:
+* **`input_priority`**: this parameter allows to categorize input in the user inteface. The needed value is an integer from 0 to 4:
     * 0: input always visible
     * 1 : Basic inputs
     * 2 : Advanced inputs (level 1)
@@ -262,11 +262,11 @@ A CM inputs are defined in the `INPUTS_CALCULATION_MODULE` constant.
     * ![image](https://github.com/user-attachments/assets/36361640-36ae-493d-90ef-489ec1cb7c5d)
 
 
-* **cm_id**: do no change this value
+* **`cm_id`**: do no change this value
 
-* **input_unit**: unit add after value
+* **`input_unit`**: unit add after value
 
-* **input_min & max**: range of the input values needed, this will prevent from mistakes in the calculation
+* **`input_min` & `input_max`**: range of the input values needed, this will prevent from mistakes in the calculation
 
 Find below examples of inputs:
 ```python
@@ -352,9 +352,9 @@ name display at the top of the results in frontend
 ### `indicator`
 array of indicators, each item in the array must have:
 
-* **unit (string):** unit of the indicator
-* **name (string):** name of the indicator
-* **value (number):** value of the indicator
+* **`unit` (string):** unit of the indicator
+* **`name` (string):** name of the indicator
+* **`value` (number):** value of the indicator
     ```python
                 "indicator":[
                     {
@@ -370,13 +370,14 @@ array of indicators, each item in the array must have:
                 ],
     ```
 * indicator result:
+
   ![image](https://github.com/user-attachments/assets/3ba83aea-f671-4bdd-9e68-a3185abddbb8)
   ![image](https://github.com/user-attachments/assets/5a1f08e7-cfa2-4f2d-bc9f-48d0b03f0258)
 
 ### `graphics`
 array of graphs, each item in the array is contains the neccessary data to produce a chartjs graph. Find below the most common item to declare for a graph, for more detail refer to chartjs documentation:
 
-* **type (string) :** type of the graphic that will be displayed. The possible types are _bar_, _line_, _radar_, _pie_, _polarArea_, _bubble_:
+* **`type` (string) :** type of the graphic that will be displayed. The possible types are _bar_, _line_, _radar_, _pie_, _polarArea_, _bubble_:
 
     * **line:** a line chart or line graph is a type of chart which displays information as a series of data points called 'markers' connected by a straight line segment:
 
@@ -388,8 +389,8 @@ array of graphs, each item in the array is contains the neccessary data to produ
 
     * **polarArea:** polar area charts are similar to pie charts, but each segment has the same angle - the radius of the segment differs depending on the value:
 
-* <b style="color: red;">deprecated</b> **xLabel:** This attribute is not supported by chartjs anymore, to define the text displayed on x-axis, use the new syntax
-* <b style="color: red;">deprecated</b> **yLabel:** This attribute is not supported by chartjs anymore, to define the text displayed on y-axis, use the new syntax
+* <b style="color: red;">deprecated</b> **`xLabel`:** This attribute is not supported by chartjs anymore, to define the text displayed on x-axis, use the new syntax
+* <b style="color: red;">deprecated</b> **`yLabel`:** This attribute is not supported by chartjs anymore, to define the text displayed on y-axis, use the new syntax
     New syntax to specify axis names. (do not add to pie diagrams or it will add axis lines):
 
     ```python
@@ -420,7 +421,7 @@ array of graphs, each item in the array is contains the neccessary data to produ
       * **backgroundColor (string[]) :** background color of each value to display
       * **data (number[]) :** values of the serie
 
-* **options:** options available to handle the charts, learn more at https://www.chartjs.org/docs/latest/charts/line.html, /!\ chartjs example are in JavaScript and should be adapted to Python syntax
+* **`options`:** options available to handle the charts, learn more at https://www.chartjs.org/docs/latest/charts/line.html, /!\ chartjs example are in JavaScript and should be adapted to Python syntax
 
   <b>All chart types and code example in page [charts CMs](https://citiwatts.github.io/wiki/charts-cm/)</b>  
   Basic implementation :
@@ -461,10 +462,10 @@ array of graphs, each item in the array is contains the neccessary data to produ
 
 ### `vector_layers`
 
-* **name (string):** Should include "shapefile", name to be displayed on the frontend
-* **path (string):** path generated for the geotif file
-* **type (string):** type of the layer generated
-* **symbology:** <b style="color: red;">@todo check usage </b>
+* **`name` (string):** Should include "shapefile", name to be displayed on the frontend
+* **`path` (string):** path generated for the geotif file
+* **`type` (string):** type of the layer generated for symbology (legend). If set as custom, `symboloby` must be defined. This case is usefull for dynamic legend.
+* **`symbology`:** <b style="color: red;">@todo check usage </b>
 
     ```python
                      {
@@ -490,10 +491,10 @@ array of graphs, each item in the array is contains the neccessary data to produ
 ### `raster_layers`
 array of raster layers
 
-* **name (string):** name to be displayed on the frontend
-* **path (string):** path generated for the geotif file
-* **type (string):** type of the layer generated for symbology (legend)
-* **layer (string):** type of the layer generated (for toolchaining in CM)
+* **`name` (string):** name to be displayed on the frontend
+* **`path` (string):** path generated for the geotif file
+* **`type` (string):** type of the layer generated for symbology (legend). If set as custom, `symboloby` must be defined. This case is usefull for dynamic legend.
+* **`layer` (string):** type of the layer generated (for toolchaining in CM)
 
   In order to generate a path, developers should use the function _generate_output_file_tif()_, which needs the output directory as an argument. This function should be imported to the `calculation_module.py`. The path must be generated on the first lines of _calculation()_ function found in `calculation_module.py`. This funciton For example:
 
