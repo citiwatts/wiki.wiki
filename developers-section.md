@@ -156,6 +156,18 @@ The SIGNATURE is an object that contains important information about the CM, lik
 It can be found in `cm/app/constant.py`. Some of its fields must be completed by the CM developer.
 
 ```
+INPUTS_CALCULATION_MODULE = [
+    {'input_name': 'Multiplication factor',
+     'input_type': 'input',
+     'input_description': 'This factor will multiply the layer values',
+     'input_parameter_name': 'multiplication_factor',
+     'input_value': '1',
+     'input_priority': 0,
+     'input_unit': '',
+     'input_min': 0,
+     'input_max': 10, 'cm_id': CM_ID  # Do no change this value
+     },
+]
 SIGNATURE = {
 
     "category": "Demand",
@@ -213,12 +225,9 @@ SIGNATURE = {
   >    ]
   >```
 
-- **authorized_scale:**
-
-  if specified, this parameter will disable all scales not declared in it.
+- **authorized_scale:** if specified, this parameter will disable all scales not declared in it.
 
   You will find below the different scales allowed:
-
   - NUTS 0
   - NUTS 1
   - NUTS 2
@@ -240,6 +249,8 @@ SIGNATURE = {
 ### Inputs
 
 A CM inputs are defined in the `INPUTS_CALCULATION_MODULE` constant.
+
+
 
 - **input_name**: name of the input that will be displayed on the frontend GUI
 
@@ -307,7 +318,7 @@ INPUTS_CALCULATION_MODULE = [
 
 ## 5. Outputs
 
-The Outputs are all the data that the CM will return to the be displayed in the Visualization Tool. Standards have been defined to ensure the frontend can display the data correctly.
+The Outputs are all the data that the CM will return to the be displayed in the Visualization Tool. Standards have been defined to ensure the frontend can display the data correctly. It can be found in cm/app/api_v1/calculation_module.py
 All the outputs should be retunred in the form of a dictionary named `result`. Find below an example:
 
     ```python
@@ -337,15 +348,18 @@ All the outputs should be retunred in the form of a dictionary named `result`. F
 
 ![image](https://github.com/user-attachments/assets/3ba83aea-f671-4bdd-9e68-a3185abddbb8)
 
-- **name**: name display at the top of the results in frontend
+### name
+name display at the top of the results in frontend
 
-- **indicator**: array of indicators, each item in the array must have:
+### indicator
+array of indicators, each item in the array must have:
 
   - **unit (string):** unit of the indicator
   - **name (string):** name of the indicator
   - **value (number):** value of the indicator
 
-- **graphics**: array of graphs, each item in the array is contains the neccessary data to produce a chartjs graph. Find below the most common item to declare for a graph, for more detail refer to chartjs documentation:
+### graphics
+array of graphs, each item in the array is contains the neccessary data to produce a chartjs graph. Find below the most common item to declare for a graph, for more detail refer to chartjs documentation:
 
   - **type (string) :** type of the graphic that will be displayed. The possible types are _bar_, _line_, _radar_, _pie_, _polarArea_, _bubble_:
 
@@ -430,14 +444,15 @@ All the outputs should be retunred in the form of a dictionary named `result`. F
 
   ![image](https://github.com/user-attachments/assets/9a9f1fe5-be1c-4e35-9aa0-011b0c6ee519)
 
-- **vector_layers**:
+### vector_layers
 
   - **name (string):** Should include "shapefile", name to be displayed on the frontend
   - **path (string):** path generated for the geotif file
   - **type (string):** type of the layer generated
   - **symbology:** <b style="color: red;">@todo check usage </b>
 
-- **raster_layers**: array of raster layers
+### raster_layers**
+array of raster layers
 
   - **name (string):** name to be displayed on the frontend
   - **path (string):** path generated for the geotif file
