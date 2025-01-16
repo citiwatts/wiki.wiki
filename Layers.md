@@ -63,13 +63,13 @@ title: "Layers"
 | GEOTHERMAL POTENTIAL HEAT CONDUCTIVITY         | shallow_geothermal_potential                 || [potential_shallowgeothermal](https://gitlab.com/hotmaps/potential/potential_shallowgeothermal)                                    |
 | POTENTIAL SOLARTHERMAL COLLECTORS - ROOFTOP    | potential_solarthermal_collectors_rooftop    || [potential_solarthermal_collectors_rooftop](https://gitlab.com/hotmaps/potential/potential_solarthermal_collectors_rooftop)        |
 | POTENTIAL SOLARTHERMAL COLLECTORS - OPEN FIELD | potential_solarthermal_collectors_open_field || [potential_solarthermal_collectors_open_field ](https://gitlab.com/hotmaps/potential/potential_solarthermal_collectors_open_field) |
-| **Climate             **|                     ||                                                                                             |
+| **Climate**|                     ||                                                                                             |
 | AVERAGE TEMPERATURE | land_surface_temperature || [climate_land_surface_temperature](https://gitlab.com/hotmaps/climate/land_surface_temperature) |
 | COOLING DEGREE DAYS | cdd_curr                 || [CDD_ha_curr](https://gitlab.com/hotmaps/climate/CDD_ha_curr)                                   |
 | HEATING DEGREE DAYS | hdd_curr                 || [HDD_ha_curr](https://gitlab.com/hotmaps/climate/HDD_ha_curr)                                   |
 | SOLAR RADIATION     | solar_radiation          || [climate_solar_radiation](https://gitlab.com/hotmaps/climate/climate_solar_radiation)           |
 | WIND SPEED          | output_wind_speed        || [climate_wind_speed](https://gitlab.com/hotmaps/climate/climate_wind_speed)                     |
-| **Electricity                                 **| | ||
+| **Electricity**| | ||
 | ELECTRICITY CO2 EMISSIONS - COUNTRY AVERAGE | yearly_co2_emission || [electricity_emissions_hourly](https://gitlab.com/hotmaps/load_electricity/electricity_emissions_hourly) |
 
 **[Go To Top](#top)**
