@@ -52,6 +52,8 @@ title: "Platform release notes"
 - Blurred layers: increased zoom level for calculation modules and personal layers
 - CM working at hectare level selection
 
+**[Go To Top](#top)**
+
 ## Release 2.1 - 05.06.2024
 
 ### New functionalities:
@@ -101,4 +103,4 @@ title: "Platform release notes"
 - Specific error with personal layer fixed
 - Snapshot hidden when not logged in
 
-
+**[Go To Top](#top)**
