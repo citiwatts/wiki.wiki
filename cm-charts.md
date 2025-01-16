@@ -6,7 +6,7 @@ title: "CM charts"
 
 ### Bar Chart
 
-![bar.png](images/bar.png)
+![image](https://github.com/user-attachments/assets/7fa61fa2-8bf7-484f-887f-0085a5887710)
 
 ```python
  # Bar Chart
@@ -46,7 +46,7 @@ title: "CM charts"
 
 ### Line Chart
 
-![line.png](images/line.png)
+![image](https://github.com/user-attachments/assets/bb3abb4d-6199-458f-b994-8c71fc858f16)
 
 ```python
     # Line Chart
@@ -86,7 +86,7 @@ title: "CM charts"
 
 ### Pie Chart
 
-![pie.png](images/pie.png)
+![image](https://github.com/user-attachments/assets/9337ee43-381b-49ae-a04e-406d43a15638)
 
 ```python
 
@@ -119,7 +119,7 @@ title: "CM charts"
 
 ### Doughnut Chart
 
-![doughnut.png](images/doughnut.png)
+![image](https://github.com/user-attachments/assets/63c49385-6981-4ce1-8c3e-8419118f1960)
 
 ```python
 
@@ -152,7 +152,7 @@ title: "CM charts"
 
 ### Radar Chart
 
-![radat.png](images/radat.png)
+![image](https://github.com/user-attachments/assets/fc9ed530-06f7-49a9-b813-758f5b3521ec)
 
 ```python
     # Radar Chart
@@ -186,7 +186,7 @@ title: "CM charts"
 
 ### Polar Area Chart
 
-![polar.png](images/polar.png)
+![image](https://github.com/user-attachments/assets/d07db3d4-213c-4454-b307-34e827b940c6)
 
 ```python
     # Polar Area Chart
@@ -222,7 +222,7 @@ title: "CM charts"
 
 ### Bubble Chart
 
-![bubble.png](images/bubble.png)
+![image](https://github.com/user-attachments/assets/2384a953-f781-4dae-b6ba-82486af52a21)
 
 ```python
    # Bubble Chart
@@ -266,7 +266,7 @@ title: "CM charts"
 
 ### Scatter Chart
 
-![scatter.png](images/scatter.png)
+![image](https://github.com/user-attachments/assets/f6fc0b67-330e-4ccf-af8e-1f2b2fcdd9e5)
 
 ```python
     # Scatter Chart
@@ -310,7 +310,7 @@ title: "CM charts"
 
 ### Mixed Chart
 
-![mixed.png](images/mixed.png)
+![image](https://github.com/user-attachments/assets/98d68a2f-5b9d-4bd7-a923-3005112a1c92)
 
 ```python
     # Mixed Chart (Bar + Line)
