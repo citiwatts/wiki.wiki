@@ -2,10 +2,6 @@
 title: "Layers"
 ---
 
-## Introduction
-
-**[Go To Top](#top)**
-
 ## New layer
 1. Create a repository on the project's gitlab and push data. Contact citiwatts@hevs.ch to ask access. **Caution** : datapackage.json is the key file for integration.
 2. The Integration file will copy data to geoserver
@@ -89,6 +85,14 @@ title: "Layers"
 
 **[Go To Top](#top)**
 
+## References
+
+**[Go To Top](#top)**
+
+## How to cite
+
+**[Go To Top](#top)**
+
 ## Authors And Reviewers
 
 **[Go To Top](#top)**
@@ -98,8 +102,6 @@ title: "Layers"
 **[Go To Top](#top)**
 
 ## Acknowledgement
-
-**[Go To Top](#top)**
 
 **[Go To Top](#top)**
 
