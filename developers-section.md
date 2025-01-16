@@ -206,14 +206,14 @@ SIGNATURE = {
   * type : raster layers required by the CM, this will appear as a dropdown selection in the frontend. If you put a type, all layers of this tye will be in the list. The available layers and type can be found in the [Layers](#layers) section
   * description : The description is displayed in the frontend as a tooltip. It should help the user to choose a layer.
 
-  > example:
-  >
-  >```
-  >    "type_layer_needed": [
-  >        {"name":"Heat demand density", "type": "heat", "description": "Choose a heat demand density layer."}
-  >    ]
-  >```
-  >![image](https://github.com/user-attachments/assets/97930f3e-66b3-44a8-92eb-6e6c182e823d)
+>  example:
+>
+>   ```
+>       "type_layer_needed": [
+>           {"name":"Heat demand density", "type": "heat", "description": "Choose a heat demand density layer."}
+>       ]
+>   ```
+>  ![image](https://github.com/user-attachments/assets/97930f3e-66b3-44a8-92eb-6e6c182e823d)
 
 * **type_vectors_needed**: vectors needed to run the calculation module, for example:
    *  name : The name is shown above the the input field in the frontend
