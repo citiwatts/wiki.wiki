@@ -150,17 +150,18 @@ Below is the file structure of the `base_calculation_module`:
 The SIGNATURE is an object that contains important information about the CM, like its name and the inputs it requires.  
 It can be found in `cm/app/constant.py`. Some of its fields must be completed by the CM developer.
 
-```python
+```
 INPUTS_CALCULATION_MODULE = [
-    {'input_name': 'Multiplication factor',
-     'input_type': 'input',
-     'input_description': 'This factor will multiply the layer values',
-     'input_parameter_name': 'multiplication_factor',
-     'input_value': '1',
-     'input_priority': 0,
-     'input_unit': '',
-     'input_min': 0,
-     'input_max': 10, 'cm_id': CM_ID  # Do no change this value
+    {
+        'input_name': 'Multiplication factor',
+         'input_type': 'input',
+         'input_description': 'This factor will multiply the layer values',
+         'input_parameter_name': 'multiplication_factor',
+         'input_value': '1',
+         'input_priority': 0,
+         'input_unit': '',
+         'input_min': 0,
+         'input_max': 10, 'cm_id': CM_ID  # Do no change this value
      },
 ]
 SIGNATURE = {
@@ -169,12 +170,12 @@ SIGNATURE = {
     "wiki_url": "https://wiki.hotmaps.hevs.ch/en/CM-Scale-heat-and-cool-density-maps",
     "cm_url": "Do not add something",
     "cm_description": "This calculation module allows to scale the heat demand density layer up or down.",
-    "cm_id": CM_ID,
-    "authorized_scale":[], # Details under
+    "cm_id": CM_ID, # Do no change this value
+    "authorized_scale":[], # Details below
     "inputs_calculation_module": INPUTS_CALCULATION_MODULE,
     "layers_needed": [],
-    "type_layer_needed": [], # Details under
-    "type_vectors_needed": [], # Details under
+    "type_layer_needed": [], # Details below
+    "type_vectors_needed": [], # Details below
 }
 ```
 
@@ -206,7 +207,7 @@ SIGNATURE = {
 
   Example:
 
-   ```python
+   ```
       "type_layer_needed": [
            {"name":"Heat demand density", "type": "heat", "description": "Choose a heat demand density layer."}
       ]
@@ -220,7 +221,7 @@ SIGNATURE = {
 
 example:
 
-```python
+```
         "type_vectors_needed": [
         {"name":"Industrial emissions", "type": "industrial_database_emissions", "description": "You can choose the layer of type 'industrial_database_emissions'."}
         ]
@@ -272,7 +273,7 @@ A CM inputs are defined in the `INPUTS_CALCULATION_MODULE` constant.
 
 Find below examples of inputs:
 
-```python
+```
 INPUTS_CALCULATION_MODULE = [
      {  'input_name': 'Write your input',
         'input_type': 'input',
@@ -335,7 +336,7 @@ INPUTS_CALCULATION_MODULE = [
 The Outputs are all the data that the CM will return to the be displayed in the Visualization Tool. Standards have been defined to ensure the frontend can display the data correctly. It can be found in cm/app/api_v1/calculation_module.py
 All the outputs should be retunred in the form of a dictionary named `result`. Find below an example:
 
-    ```python
+```
     "result":{
                 "name":"CM - Scale heat and cool density maps",
                 "indicator":[...],
@@ -345,7 +346,7 @@ All the outputs should be retunred in the form of a dictionary named `result`. F
                 "extra_zip_files":[...],
                 "csv_files":[...]
             }
-    ```
+```
 
 
 
@@ -547,14 +548,12 @@ array of raster layers
 
      The first parameter must be the output directory path. It is recommended to use `output_directory` that is accessible in the `calculation()` method of `calculation_module.py`.
 
-     Any other parameter should be a path to a file that must be added to the zip.
+     Any other parameter should be a path to a file that must be added to the zip. There can be as many file path passed as parameters as needed. 
 
-     There can be as many file path passed as parameters as needed.
+In calculation_module.py:
 
      ```python
-     # in calculation_module.py
      def calculation(output_directory, inputs_raster_selection, inputs_parameter_selection):
-
          extra_output_files = create_extra_zip_file(output_directory, path_to_extra_file1, path_to_extra_file2)
      ```
 
