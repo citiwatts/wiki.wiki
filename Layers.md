@@ -17,7 +17,7 @@ title: "Layers"
 
 | Category| Name                     | Type                 | Link                                                                                                 |
 | --------------------------------------------------------------- | ------------------------ | -------------------- | ---------------------------------------------------------------------------------------------------- |
-|**Buildings **  |  |  | |
+|**Buildings**  |  |  | |
 | HEAT DENSITY TOTAL                                              | heat_tot_curr_density    | heat                 | [heat_tot_curr_density ](https://gitlab.com/hotmaps/heat/heat_tot_curr_density)                      |
 | HEAT DENSITY RESIDENTIAL SECTOR                                 | heat_tot_curr_density    | heat                 | [heat_res_curr_density ](https://gitlab.com/hotmaps/heat/heat_res_curr_density)                      |
 | HEAT DENSITY NON-RESIDENTIAL SECTOR                             | heat_nonres_curr_density | heat                 | [heat_nonres_curr_density ](https://gitlab.com/hotmaps/heat/heat_nonres_curr_density)                |
@@ -33,13 +33,13 @@ title: "Layers"
 | SHARE OF GROSS FLOOR AREA - CONSTRUCTIONS BETWEEN 1990 AND 2000 | ghs_built_2000_100_share | construction_periods | [ghs_built_2000_100_share](https://gitlab.com/hotmaps/construction_periods/ghs_built_2000_100_share) |
 | SHARE OF GROSS FLOOR AREA - CONSTRUCTIONS BETWEEN 2000 AND 2014 | ghs_built_2014_100_share | construction_periods | [ghs_built_2014_100_share](https://gitlab.com/hotmaps/construction_periods/ghs_built_2014_100_share) |
 | **Industry                                                **| | | |
-| INDUSTRIAL SITES EMISSIONS    | industrial_database_emissions    | [industrial_sites_Industrial_Database](https://gitlab.com/hotmaps/industrial_sites/industrial_sites_Industrial_Database) |
-| INDUSTRIAL SITES EXCESS HEAT  | industrial_database_excess_heat  | [industrial_sites_Industrial_Database](https://gitlab.com/hotmaps/industrial_sites/industrial_sites_Industrial_Database) |
-| INDUSTRIAL SITES COMPANY NAME | industrial_database_compagnyname | [industrial_sites_Industrial_Database](https://gitlab.com/hotmaps/industrial_sites/industrial_sites_Industrial_Database) |
-| INDUSTRIAL SITES SUBSECTOR    | industrial_database_subsector    | [industrial_sites_Industrial_Database](https://gitlab.com/hotmaps/industrial_sites/industrial_sites_Industrial_Database) |
-| **Population        **|
+| INDUSTRIAL SITES EMISSIONS    | industrial_database_emissions    || [industrial_sites_Industrial_Database](https://gitlab.com/hotmaps/industrial_sites/industrial_sites_Industrial_Database) |
+| INDUSTRIAL SITES EXCESS HEAT  | industrial_database_excess_heat  || [industrial_sites_Industrial_Database](https://gitlab.com/hotmaps/industrial_sites/industrial_sites_Industrial_Database) |
+| INDUSTRIAL SITES COMPANY NAME | industrial_database_compagnyname || [industrial_sites_Industrial_Database](https://gitlab.com/hotmaps/industrial_sites/industrial_sites_Industrial_Database) |
+| INDUSTRIAL SITES SUBSECTOR    | industrial_database_subsector    || [industrial_sites_Industrial_Database](https://gitlab.com/hotmaps/industrial_sites/industrial_sites_Industrial_Database) |
+| **Population**|
 | POPULATION TOTAL | population_type | pop_tot_curr_density | [pop_tot_curr_density](https://gitlab.com/hotmaps/pop_tot_curr_density) |
-| Mobility                             | | ||
+| **Mobility**| | ||
 | MOTORIZATION RATE                    | motorization_rate_nuts2_view | |[motorization_rate_nuts2](https://gitlab.com/hotmaps/motorization_rate_nuts2)       |
 | EV DENSITY                           | default_ev_density           || [default_ev_density](https://gitlab.com/hotmaps/default_ev_density)                 |
 | CHARGING STATIONS DENSITY            | cs_density                   || [cs_density](https://gitlab.com/hotmaps/cs_density)                                 |
@@ -51,32 +51,26 @@ title: "Layers"
 | WORKPLACES FROM OPENSTREETMAP        | work_osm                     || [work_osm](https://gitlab.com/hotmaps/work_osm)                                     |
 | WORKING AREAS FROM CORINE LAND COVER | filtered_corine_land_cover   || [filtered_corine_land_cover](https://gitlab.com/hotmaps/filtered_corine_land_cover) |
 | POINTS OF INTEREST                   | poi_osm                      || [poi_osm](https://gitlab.com/hotmaps/poi_osm)                                       |
-
-| R.E.S. Potential                               | Name                                         | Link                                                                                                                               |
-| ---------------------------------------------- | -------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------- |
-| WASTE WATER TREATMENT PLANTS - POWER           | wwtp_power                                   | [WWTP](https://gitlab.com/hotmaps/potential/WWTP)                                                                                  |
-| WASTE WATER TREATMENT PLANTS - CAPACITY        | wwtp_capacity                                | [WWTP](https://gitlab.com/hotmaps/potential/WWTP)                                                                                  |
-| AGRICULTURAL RESIDUES                          | agricultural_residues_view                   | [potential_biomass](https://gitlab.com/hotmaps/potential/potential_biomass)                                                        |
-| LIVESTOCK EFFLUENTS                            | livestock_effluents_view                     | [potential_biomass](https://gitlab.com/hotmaps/potential/potential_biomass)                                                        |
-| FOREST RESIDUES                                | potential_forest                             | [potential_biomass](https://gitlab.com/hotmaps/potential/potential_biomass)                                                        |
-| MUNICIPAL SOLID WASTE                          | solid_waste_view                             | [potential_municipal_solid_waste ](https://gitlab.com/hotmaps/potential/potential_municipal_solid_waste)                           |
-| WIND POTENTIAL AT 50 METERS                    | wind_50m                                     | [potential_wind](https://gitlab.com/hotmaps/potential/potential_wind)                                                              |
-| SOLAR RADIATION ON BUILDING FOOTPRINT          | solar_optimal_total                          | [potential_solar](https://gitlab.com/hotmaps/potential/potential_solar)                                                            |
-| GEOTHERMAL POTENTIAL HEAT CONDUCTIVITY         | shallow_geothermal_potential                 | [potential_shallowgeothermal](https://gitlab.com/hotmaps/potential/potential_shallowgeothermal)                                    |
-| POTENTIAL SOLARTHERMAL COLLECTORS - ROOFTOP    | potential_solarthermal_collectors_rooftop    | [potential_solarthermal_collectors_rooftop](https://gitlab.com/hotmaps/potential/potential_solarthermal_collectors_rooftop)        |
-| POTENTIAL SOLARTHERMAL COLLECTORS - OPEN FIELD | potential_solarthermal_collectors_open_field | [potential_solarthermal_collectors_open_field ](https://gitlab.com/hotmaps/potential/potential_solarthermal_collectors_open_field) |
-
-| Climate             | Name                     | Link                                                                                            |
-| ------------------- | ------------------------ | ----------------------------------------------------------------------------------------------- |
-| AVERAGE TEMPERATURE | land_surface_temperature | [climate_land_surface_temperature](https://gitlab.com/hotmaps/climate/land_surface_temperature) |
-| COOLING DEGREE DAYS | cdd_curr                 | [CDD_ha_curr](https://gitlab.com/hotmaps/climate/CDD_ha_curr)                                   |
-| HEATING DEGREE DAYS | hdd_curr                 | [HDD_ha_curr](https://gitlab.com/hotmaps/climate/HDD_ha_curr)                                   |
-| SOLAR RADIATION     | solar_radiation          | [climate_solar_radiation](https://gitlab.com/hotmaps/climate/climate_solar_radiation)           |
-| WIND SPEED          | output_wind_speed        | [climate_wind_speed](https://gitlab.com/hotmaps/climate/climate_wind_speed)                     |
-
-| Electricity                                 | Name                | link                                                                                                     |
-| ------------------------------------------- | ------------------- | -------------------------------------------------------------------------------------------------------- |
-| ELECTRICITY CO2 EMISSIONS - COUNTRY AVERAGE | yearly_co2_emission | [electricity_emissions_hourly](https://gitlab.com/hotmaps/load_electricity/electricity_emissions_hourly) |
+| **R.E.S. Potential**                            | || |
+| WASTE WATER TREATMENT PLANTS - POWER           | wwtp_power                                   || [WWTP](https://gitlab.com/hotmaps/potential/WWTP)                                                                                  |
+| WASTE WATER TREATMENT PLANTS - CAPACITY        | wwtp_capacity                                || [WWTP](https://gitlab.com/hotmaps/potential/WWTP)                                                                                  |
+| AGRICULTURAL RESIDUES                          | agricultural_residues_view                   || [potential_biomass](https://gitlab.com/hotmaps/potential/potential_biomass)                                                        |
+| LIVESTOCK EFFLUENTS                            | livestock_effluents_view                     || [potential_biomass](https://gitlab.com/hotmaps/potential/potential_biomass)                                                        |
+| FOREST RESIDUES                                | potential_forest                             || [potential_biomass](https://gitlab.com/hotmaps/potential/potential_biomass)                                                        |
+| MUNICIPAL SOLID WASTE                          | solid_waste_view                             || [potential_municipal_solid_waste ](https://gitlab.com/hotmaps/potential/potential_municipal_solid_waste)                           |
+| WIND POTENTIAL AT 50 METERS                    | wind_50m                                     || [potential_wind](https://gitlab.com/hotmaps/potential/potential_wind)                                                              |
+| SOLAR RADIATION ON BUILDING FOOTPRINT          | solar_optimal_total                          || [potential_solar](https://gitlab.com/hotmaps/potential/potential_solar)                                                            |
+| GEOTHERMAL POTENTIAL HEAT CONDUCTIVITY         | shallow_geothermal_potential                 || [potential_shallowgeothermal](https://gitlab.com/hotmaps/potential/potential_shallowgeothermal)                                    |
+| POTENTIAL SOLARTHERMAL COLLECTORS - ROOFTOP    | potential_solarthermal_collectors_rooftop    || [potential_solarthermal_collectors_rooftop](https://gitlab.com/hotmaps/potential/potential_solarthermal_collectors_rooftop)        |
+| POTENTIAL SOLARTHERMAL COLLECTORS - OPEN FIELD | potential_solarthermal_collectors_open_field || [potential_solarthermal_collectors_open_field ](https://gitlab.com/hotmaps/potential/potential_solarthermal_collectors_open_field) |
+| **Climate             **|                     ||                                                                                             |
+| AVERAGE TEMPERATURE | land_surface_temperature || [climate_land_surface_temperature](https://gitlab.com/hotmaps/climate/land_surface_temperature) |
+| COOLING DEGREE DAYS | cdd_curr                 || [CDD_ha_curr](https://gitlab.com/hotmaps/climate/CDD_ha_curr)                                   |
+| HEATING DEGREE DAYS | hdd_curr                 || [HDD_ha_curr](https://gitlab.com/hotmaps/climate/HDD_ha_curr)                                   |
+| SOLAR RADIATION     | solar_radiation          || [climate_solar_radiation](https://gitlab.com/hotmaps/climate/climate_solar_radiation)           |
+| WIND SPEED          | output_wind_speed        || [climate_wind_speed](https://gitlab.com/hotmaps/climate/climate_wind_speed)                     |
+| **Electricity                                 **| | ||
+| ELECTRICITY CO2 EMISSIONS - COUNTRY AVERAGE | yearly_co2_emission || [electricity_emissions_hourly](https://gitlab.com/hotmaps/load_electricity/electricity_emissions_hourly) |
 
 **[Go To Top](#top)**
 
