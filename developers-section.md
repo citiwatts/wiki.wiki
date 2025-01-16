@@ -13,7 +13,7 @@ title: "Develop CMs"
   - [base\_calculation\_module](#base_calculation_module)
   - [Access Logs from local machine](#access-logs-from-local-machine)
   - [Access Logs from development and production](#access-logs-from-development-and-production)
-- [4. Signature \& Inputs](#4-signature--inputs)
+- [4. Signature and Inputs](#4-signature--inputs)
   - [Signature fields](#signature-fields)
   - [Inputs](#inputs)
 - [5. Outputs](#5-outputs)
@@ -26,21 +26,20 @@ title: "Develop CMs"
 ## 1. Calculation Modules
 
 A Calculation Module is a plug-in application that expends the Visualization Tool. They are used to perform calculations on georeferenced data.  
-In this documentation, we refer to a Calcuation Module as a **CM**.
+In this documentation, we refer to a Calcuation Module as a **CM**. List of existing calculation module can be found on the main [Readme](https://vlhtuleap.hevs.ch/plugins/git/git-eranet/Visualization_tool)
 
 This documentation is meant for the CM developers, who write the calculation logic.
 
-List of existing calculation module can be found on the main [Readme](https://vlhtuleap.hevs.ch/plugins/git/git-eranet/Visualization_tool)
-
-
 ## 2. Getting Started
 
-This section explains:
+### Run VisualizationTool locally
 
-- How to get a new CM
-- How to set up the development environment for working on a CM.
-- How to relaunch the CM.
-- How to use the logs.
+CMs have no graphical user interface (GUI). CMs are meant to be used via the Visualization Tool (citiwatts, COOLlife, Openmod4africa).  
+Meaning, to work on the development of a CM, the Visualization Tool is needed for testing.
+
+Follow the steps from the "visualization tool on development machine" section of the main [Readme](https://vlhtuleap.hevs.ch/plugins/git/git-eranet/Visualization_tool) to run it locally on your machine.
+
+To acces to the logs, see chapter [logs](#6-logs)
 
 ### Adding a new CM
 1. Contact citiwatts@hevs.ch to create a new git for your CM. Please specify a name, a repo name (no space, lower case) and which [vlhtuleap](https://vlhtuleap.hevs.ch) accounts need access to it.
@@ -49,24 +48,6 @@ This section explains:
 ```sh
 $ (sudo) git submodule add <repository-url>
 ```
-If any variables are needed, write them in the .env file in the calculation_modules folder.
-
-### Requirements
-
-To run a CM you need to run the Visualization Tool locally, so the requirements are the same as the Visualization Tool:
-
-- [Docker Desktop](https://www.docker.com/products/docker-desktop/) for Windows and Linux with GUI / [Docker Engine](https://docs.docker.com/engine/install/) for Linux
-- Git
-- An IDE ([VSCode](https://code.visualstudio.com/) or other)
-- Environment files (contact us at citiwatts@hevs.ch to get the files)
-- (opt) VPN access to HES-SO network (for access to dev logs)
-
-### Run VisualizationTool locally
-
-CMs have no graphical user interface (GUI). CMs are meant to be used via the Visualization Tool (citiwatts, COOLlife, Openmod4africa).  
-Meaning, to work on the development of a CM, the Visualization Tool is needed for testing.
-
-Follow the steps from the "visualization tool on development machine" section of the main [Readme](https://vlhtuleap.hevs.ch/plugins/git/git-eranet/Visualization_tool) to run it locally on your machine.
 
 ## 3. Architecture
 
@@ -77,30 +58,31 @@ CMs are run in docker containers and they communicate with the Visualisation Too
 
 Most of the files in a CM are there to ensure the auto-registration and the proper interactions between the CM and the rest of the Visualization Tool project. The following sequence is the relevant part for CM development:
 
-1. A CM takes in [**inputs**](#important-files-for-cm-development), mostly georeferenced data (or layers) and more.
-2. Then it performs a calculation based on those data.
-3. And finally, it [**outputs**](#outputs) the new data so that it can be displayed in the frontend of the Visualization Tool.
+1. CM registers to backen and is identified with the SIGNATURE
+2. A CM takes in inputs, mostly georeferenced data (or layers) and more. More details in the [signature and inputs](#4-signature-and-inputs).
+3. Then it performs a calculation based on those data.
+4. And finally, it [outputs](#5-outputs) the new data so that it can be displayed in the frontend of the Visualization Tool.
 
 ### Important files for CM development:
 
 - **calculation_module.py:**
 
-  Contains the `calculation()` method. `calculation()` is called when the CM is run. It is in the body of this method that the calculation happens.  
+  Contains the `calculation()` method. `calculation()` is called when the CM is run. It is in the body of this method that the calculation happens. You have to define the [outputs](#5-outputs) there.
    Path: `cm/app/api_v1/calculation_module.py`
 
 - **my_calculation_module_directory:**
 
-  All additional files needed for running the calculation module must be added in this directory.  
+  All additional files needed for running the calculation module must be added in this directory.
   Path: `cm/app/api_v1/my_calculation_module_directory`
 
 - **transactions.py:**
 
-  Contains all the routes used for communication between the CM and the Visualization Tool backend  
+  Contains all the routes used for communication between the CM and the Visualization Tool backend. Normally you don't need to edit this file.
   Path: `cm/app/api_v1/transactions.py`
 
 - **constant.py:**
 
-  Contains the constants used by the CM, including the <code><ins>**[SIGNATURE](#Signature-definition)**</ins></code> that defines all the inputs used to call the CM. More details in the [Inputs](#signature--inputs)  
+  Contains the constants used by the CM that defines all the inputs used to call the CM. More details in the [Signature and inputs](#4-signature-and-inputs)  
   Path: `cm/app/constant.py`
 
 ### base_calculation_module
@@ -169,37 +151,6 @@ Below is the file structure of the `base_calculation_module`:
         └───data
                 raster_for_test.tif
 ```
-
-
-
-Logs can help in the development process and for monitoring purposes.
-To log from a CM, avoid using `print()`. The print statement is not always flushed and it may not appear in the log files. Instead use :
-
-- `logging.info("log")` (with `import logging`)
-- `print("log", flush=True)`
-
-examples:
-
-```python
-    import logging
-
-    logging.info("Log message")       #-> 2025-01-02 08:59:55 [97] [INFO] Log message
-    print("Log message", flush=True)  #-> Log message
-```
-
-### Access Logs from local machine
-
-At `Visualization_tool\.dockerVolumes\logs\calculation_modules\base_calculation_module`, you can find the all the log files generated by the instance of the CM running on you local machine.  
-At `.dockerVolumes\logs\calculation_modules\base_calculation_module\calculation_module_service.out.log`, you can find your logs defined as explained in this documentation.
-
-Python syntax errors should also be logged in `.dockerVolumes\logs\calculation_modules\base_calculation_module\calculation_module_service.out.log`.
-
-### Access Logs from development and production
-
-To access the logs from the development and production server, you need VPN access to HES-SO  
-<b style="color: red;">@todo</b> how to get VPN  
-<b style="color: red;">@todo</b> how to read the logs
-
 
 ## 4. Signature & Inputs
 
