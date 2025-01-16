@@ -11,9 +11,7 @@ title: "Develop CMs"
 - [3. Architecture](#3-architecture)
   - [Important files for CM development:](#important-files-for-cm-development)
   - [base\_calculation\_module](#base_calculation_module)
-  - [Access Logs from local machine](#access-logs-from-local-machine)
-  - [Access Logs from development and production](#access-logs-from-development-and-production)
-- [4. Signature and Inputs](#4-signature--inputs)
+- [4. Signature and Inputs](#4-signature-and-inputs)
   - [Signature fields](#signature-fields)
   - [Inputs](#inputs)
 - [5. Outputs](#5-outputs)
@@ -193,15 +191,13 @@ SIGNATURE = {
      The available layers can be found in the [Layers](#layers) section
   - description : The description is displayed in the frontend as a tooltip. It should help the user to choose a layer
 
-  example:
-
-  ```bash
-      "type_layer_needed": [
-          {"name":"Heat demand density", "type": "heat", "description": "Choose a heat demand density layer."}
-      ]
-  ```
-
-![image](https://github.com/user-attachments/assets/97930f3e-66b3-44a8-92eb-6e6c182e823d)
+  > example:
+  >```bash
+  >    "type_layer_needed": [
+  >        {"name":"Heat demand density", "type": "heat", "description": "Choose a heat demand density layer."}
+  >    ]
+  >```
+  >![image](https://github.com/user-attachments/assets/97930f3e-66b3-44a8-92eb-6e6c182e823d)
 
 - **type_vectors_needed**: vectors needed to run the calculation module, for example:
 
@@ -210,13 +206,12 @@ SIGNATURE = {
      The available layers can be found in the [Layers](#layers) section
   - description : The description is displayed in the frontend as a tooltip. It should help the user to choose a layer
 
-    example:
-
-  ```bash
-      "type_vectors_needed": [
-          {"name":"Industrial emissions", "type": "industrial_database_emissions", "description": "You can choose the layer of type 'industrial_database_emissions'."}
-      ]
-  ```
+    >example:
+  >```bash
+  >    "type_vectors_needed": [
+  >        {"name":"Industrial emissions", "type": "industrial_database_emissions", "description": "You can choose the layer of type 'industrial_database_emissions'."}
+  >    ]
+  >```
 
 - **authorized_scale:**
 
@@ -231,11 +226,10 @@ SIGNATURE = {
   - LAU 2
   - Hectare
 
-  example:
-
-  ```bash
-  "authorized_scale":["NUTS 2","NUTS 0","Hectare"]
-  ```
+  >example:
+  >```bash
+  >"authorized_scale":["NUTS 2","NUTS 0","Hectare"]
+  >```
 
 - **cm_description:** Description shown in the frontend, must be completed by CM developer
 
