@@ -207,7 +207,7 @@ SIGNATURE = {
   * description : The description is displayed in the frontend as a tooltip. It should help the user to choose a layer.
 
   > example:
-  >```bash
+  >```python
   >    "type_layer_needed": [
   >        {"name":"Heat demand density", "type": "heat", "description": "Choose a heat demand density layer."}
   >    ]
@@ -220,7 +220,7 @@ SIGNATURE = {
    * description : The description is displayed in the frontend as a tooltip. It should help the user to choose a layer
 
     >example:
-  >```bash
+  >```python
   >    "type_vectors_needed": [
   >        {"name":"Industrial emissions", "type": "industrial_database_emissions", "description": "You can choose the layer of type 'industrial_database_emissions'."}
   >    ]
