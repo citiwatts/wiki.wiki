@@ -15,7 +15,7 @@ title: "Layers"
 ## Avalaible layers
 [Main layers repository is on Gitlab](https://gitlab.com/hotmaps)
 
-| Category| Name                     | Type                 | Link                                                                                                 |
+| Category/ DISPLAY NAME| technical name                     | Type                 | Link                                                                                                 |
 | --------------------------------------------------------------- | ------------------------ | -------------------- | ---------------------------------------------------------------------------------------------------- |
 |**Buildings**  |  |  | |
 | HEAT DENSITY TOTAL                                              | heat_tot_curr_density    | heat                 | [heat_tot_curr_density ](https://gitlab.com/hotmaps/heat/heat_tot_curr_density)                      |
