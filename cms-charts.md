@@ -1,5 +1,5 @@
 ---
-title: "CM charts"
+title: "CMs charts"
 ---
 
 ## All charts
