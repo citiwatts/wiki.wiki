@@ -9,15 +9,15 @@ title: "Develop CMs"
     * [Run VisualizationTool locally](#run-visualizationtool-locally)
     * [Relaunch the CM to see changes](#relaunch-the-cm-to-see-changes)
 * [3. Architecture](#3-architecture)
-   * [Important files for CM development:](#important-files-for-cm-development)
-   * [base\_calculation\_module](#base_calculation_module)
+    * [Important files for CM development:](#important-files-for-cm-development)
+    * [base\_calculation\_module](#base_calculation_module)
 * [4. Signature and Inputs](#4-signature-and-inputs)
-   * [Signature fields](#signature-fields)
-   * [Inputs](#inputs)
+    * [Signature fields](#signature-fields)
+    * [Inputs](#inputs)
 * [5. Outputs](#5-outputs)
 * [6. Logs](#6-logs)
-   * [Access Logs from local machine](#access-logs-from-local-machine-1)
-   * [Access Logs from development and production](#access-logs-from-development-and-production-1)
+    * [Access Logs from local machine](#access-logs-from-local-machine-1)
+    * [Access Logs from development and production](#access-logs-from-development-and-production-1)
 * [7.@todo Development guidelines \& Helper functions](#7todo-development-guidelines--helper-functions)
 * [8. @todo Tests](#8-todo-tests)
 
@@ -77,13 +77,12 @@ Most of the files in a CM are there to ensure the auto-registration and the prop
   Path: `cm/app/api_v1/transactions.py`
 
 * **constant.py:**
-  Contains the constants used by the CM that defines all the inputs used to call the CM. More details in the [Signature and inputs](#4-signature-and-inputs)  
+  Contains the constants used by the CM that defines all the inputs used to call the CM. More details in the [signature and inputs](#4-signature-and-inputs)  
   Path: `cm/app/constant.py`
 
 ### File structure
 The `base_calculation_module` is a simple CM, used as the base for all other CMs.  
-Known as the "CM - Scale heat and cool density maps" in the Visualizatin Tool, it takes a layer of type heat and a multiplication factor and returns a new layer with its data multiplied by the multiplication factor.  
-It is available at [Base CM](https://vlhtuleap.hevs.ch/plugins/git/git-eranet/base_calculation_module?a=blob&f=README.md&hb=develop).  
+Known as the "CM - Scale heat and cool density maps" in the Visualizatin Tool, it takes a layer of type heat and a multiplication factor and returns a new layer with its data multiplied by the multiplication factor. It is available at [Base CM](https://vlhtuleap.hevs.ch/plugins/git/git-eranet/base_calculation_module?a=blob&f=README.md&hb=develop).  
 Below is the file structure of the `base_calculation_module`:
 
 ```
@@ -187,7 +186,7 @@ SIGNATURE = {
 
 * **wiki_url:** url of the page in the wiki
 
-* **cm_url:** <b style="color: red;">todo analyse utililty of this</b>  
+* **cm_url:** <b style="color: red;">@todo analyse utililty of this</b>  
 
 * **cm_description:** Description shown in the frontend, must be completed by CM developer
 
@@ -198,16 +197,14 @@ SIGNATURE = {
 
 * **inputs_calculation_module:** array of inputs defined in `INPUTS_CALCULATION_MODULE`, see next chapter for details
 
-* **layers_needed:**<b style="color: red;">@todo check what it is used for, if it is even used</b>
-  This field is most likely deprecated, investigation is under way
+* **layers_needed: **<b style="color: red;">@todo check what it is used for, if it is even used. This field is most likely deprecated, investigation is under way.</b>
 
 * **type_layer_needed**:
-  * name : The name is shown above the input field in the frontend
-  * type : raster layers required by the CM, this will appear as a dropdown selection in the frontend. If you put a type, all layers of this tye will be in the list. The available layers and type can be found in the [Layers](#layers) section
-  * description : The description is displayed in the frontend as a tooltip. It should help the user to choose a layer.
+    * name : The name is shown above the input field in the frontend
+    * type : raster layers required by the CM, this will appear as a dropdown selection in the frontend. If you put a type, all layers of this tye will be in the list. The available layers and type can be found in the [Layers](#layers) section
+    * description : The description is displayed in the frontend as a tooltip. It should help the user to choose a layer.
 
->  example:
->
+>  Example:
 >   ```
 >       "type_layer_needed": [
 >           {"name":"Heat demand density", "type": "heat", "description": "Choose a heat demand density layer."}
@@ -216,9 +213,9 @@ SIGNATURE = {
 >  ![image](https://github.com/user-attachments/assets/97930f3e-66b3-44a8-92eb-6e6c182e823d)
 
 * **type_vectors_needed**: vectors needed to run the calculation module, for example:
-   *  name : The name is shown above the the input field in the frontend
-   * type : layers required by the CM, this will appear as a dropdown selection in the frontend. If you put a type, all layers of this tye will be in the list. The available layers and type can be found in the [Layers](#layers) section
-   * description : The description is displayed in the frontend as a tooltip. It should help the user to choose a layer
+    * name : The name is shown above the the input field in the frontend
+    * type : layers required by the CM, this will appear as a dropdown selection in the frontend. If you put a type, all layers of this tye will be in the list. The available layers and type can be found in the [Layers](#layers) section
+    * description : The description is displayed in the frontend as a tooltip. It should help the user to choose a layer
 
     >example:
   >```python
@@ -235,19 +232,19 @@ A CM inputs are defined in the `INPUTS_CALCULATION_MODULE` constant.
 
 * **input_type**: the input is the graphical control element that the user needs in order to enter data. There are five possible inputs, see https://getuikit.com/docs/form for more information about the implementation of the frontend GUI.
 
-  * input: this is a textbox in which the user can enter a value
+    * input: this is a textbox in which the user can enter a value
     ![image](https://github.com/user-attachments/assets/d0d60a67-b742-464d-9196-be1fdc17449d)
 
-  * select: this is a drop down menu that allows the user to choose one value from a list  
+    * select: this is a drop down menu that allows the user to choose one value from a list  
     ![image](https://github.com/user-attachments/assets/b8c263b0-99b2-4e9a-99c7-bb2422cb1998)
 
-  * radio: this allows the user to select only one of the predefined choices  
+    * radio: this allows the user to select only one of the predefined choices  
     ![image](https://github.com/user-attachments/assets/8bce19b9-a696-4d70-8cad-0042ee2738c2)
 
-  * checkbox: this allows the user to choose between two choices mutually exclusive options <b style="color: red;">/!\ todo checkbox currently not available</b>  
+    * checkbox: this allows the user to choose between two choices mutually exclusive options <b style="color: red;">/!\ @todo checkbox currently not available</b>  
     ![image](https://github.com/user-attachments/assets/39937002-8d6a-4b7a-bdba-12db81f6c6e2)
 
-  * range: this allows the user to set a value by moving an indicator  
+    * range: this allows the user to set a value by moving an indicator  
     ![image](https://github.com/user-attachments/assets/b3444f61-5a96-4305-a244-d72aa1a1078b)
 
 * **input_description**: description put in the tooltip, can be empty
@@ -258,12 +255,11 @@ A CM inputs are defined in the `INPUTS_CALCULATION_MODULE` constant.
 * **input_value**: default value for the input that will be displayed on the user interface
 
 * **input_priority**: this parameter allows to categorize input in the user inteface. The needed value is an integer from 0 to 4:
-  * 0: input always visible
-  * 1 : Basic inputs
-  * 2 : Advanced inputs (level 1)
-  * 3 : Advanced inputs (level 2)
-
-![image](https://github.com/user-attachments/assets/36361640-36ae-493d-90ef-489ec1cb7c5d)
+    * 0: input always visible
+    * 1 : Basic inputs
+    * 2 : Advanced inputs (level 1)
+    * 3 : Advanced inputs (level 2)
+    * ![image](https://github.com/user-attachments/assets/36361640-36ae-493d-90ef-489ec1cb7c5d)
 
 
 * **cm_id**: do no change this value
@@ -313,7 +309,7 @@ INPUTS_CALCULATION_MODULE = [
         'cm_id': CM_ID
       },
       {
-         #<b style="color: red;">TODO checkbox example </b>
+         #<b style="color: red;">@todo checkbox example </b>
       },
       {
          'input_name': 'Move the slider to select your value',
@@ -356,9 +352,9 @@ name display at the top of the results in frontend
 ### `indicator`
 array of indicators, each item in the array must have:
 
-  - **unit (string):** unit of the indicator
-  - **name (string):** name of the indicator
-  - **value (number):** value of the indicator
+* **unit (string):** unit of the indicator
+* **name (string):** name of the indicator
+* **value (number):** value of the indicator
     ```python
                 "indicator":[
                     {
@@ -373,14 +369,14 @@ array of indicators, each item in the array must have:
                     }
                 ],
     ```
-- indicator result:
+* indicator result:
   ![image](https://github.com/user-attachments/assets/3ba83aea-f671-4bdd-9e68-a3185abddbb8)
   ![image](https://github.com/user-attachments/assets/5a1f08e7-cfa2-4f2d-bc9f-48d0b03f0258)
 
 ### `graphics`
 array of graphs, each item in the array is contains the neccessary data to produce a chartjs graph. Find below the most common item to declare for a graph, for more detail refer to chartjs documentation:
 
-  * **type (string) :** type of the graphic that will be displayed. The possible types are _bar_, _line_, _radar_, _pie_, _polarArea_, _bubble_:
+* **type (string) :** type of the graphic that will be displayed. The possible types are _bar_, _line_, _radar_, _pie_, _polarArea_, _bubble_:
 
     * **line:** a line chart or line graph is a type of chart which displays information as a series of data points called 'markers' connected by a straight line segment:
 
@@ -392,8 +388,8 @@ array of graphs, each item in the array is contains the neccessary data to produ
 
     * **polarArea:** polar area charts are similar to pie charts, but each segment has the same angle - the radius of the segment differs depending on the value:
 
-  * <b style="color: red;">deprecated</b> **xLabel:** This attribute is not supported by chartjs anymore, to define the text displayed on x-axis, use the new syntax
-  * <b style="color: red;">deprecated</b> **yLabel:** This attribute is not supported by chartjs anymore, to define the text displayed on y-axis, use the new syntax
+* <b style="color: red;">deprecated</b> **xLabel:** This attribute is not supported by chartjs anymore, to define the text displayed on x-axis, use the new syntax
+* <b style="color: red;">deprecated</b> **yLabel:** This attribute is not supported by chartjs anymore, to define the text displayed on y-axis, use the new syntax
     New syntax to specify axis names. (do not add to pie diagrams or it will add axis lines):
 
     ```python
@@ -415,7 +411,7 @@ array of graphs, each item in the array is contains the neccessary data to produ
         }
     ```
 
-  * **data:** contains labels and datasets
+* **data:** contains labels and datasets
 
     * **labels (string[]) :** x axis labels only x axis.
 
@@ -424,7 +420,7 @@ array of graphs, each item in the array is contains the neccessary data to produ
       * **backgroundColor (string[]) :** background color of each value to display
       * **data (number[]) :** values of the serie
 
-  * **options:** options available to handle the charts, learn more at https://www.chartjs.org/docs/latest/charts/line.html, /!\ chartjs example are in JavaScript and should be adapted to Python syntax
+* **options:** options available to handle the charts, learn more at https://www.chartjs.org/docs/latest/charts/line.html, /!\ chartjs example are in JavaScript and should be adapted to Python syntax
 
   <b>All chart types and code example in page [charts CMs](https://citiwatts.github.io/wiki/charts-cm/)</b>  
   Basic implementation :
@@ -465,10 +461,10 @@ array of graphs, each item in the array is contains the neccessary data to produ
 
 ### `vector_layers`
 
-  * **name (string):** Should include "shapefile", name to be displayed on the frontend
-  * **path (string):** path generated for the geotif file
-  * **type (string):** type of the layer generated
-  * **symbology:** <b style="color: red;">@todo check usage </b>
+* **name (string):** Should include "shapefile", name to be displayed on the frontend
+* **path (string):** path generated for the geotif file
+* **type (string):** type of the layer generated
+* **symbology:** <b style="color: red;">@todo check usage </b>
 
     ```python
                      {
@@ -494,10 +490,10 @@ array of graphs, each item in the array is contains the neccessary data to produ
 ### `raster_layers`
 array of raster layers
 
-  - **name (string):** name to be displayed on the frontend
-  - **path (string):** path generated for the geotif file
-  - **type (string):** type of the layer generated for symbology (legend)
-  - **layer (string):** type of the layer generated (for toolchaining in CM)
+* **name (string):** name to be displayed on the frontend
+* **path (string):** path generated for the geotif file
+* **type (string):** type of the layer generated for symbology (legend)
+* **layer (string):** type of the layer generated (for toolchaining in CM)
 
   In order to generate a path, developers should use the function _generate_output_file_tif()_, which needs the output directory as an argument. This function should be imported to the `calculation_module.py`. The path must be generated on the first lines of _calculation()_ function found in `calculation_module.py`. This funciton For example:
 
@@ -592,8 +588,8 @@ array of raster layers
 Logs can help in the development process and for monitoring purposes.
 To log from a CM, avoid using `print()`. The print statement is not always flushed and it may not appear in the log files. Instead use :
 
-- `logging.info("log")` (with `import logging`)
-- `print("log", flush=True)`
+* `logging.info("log")` (with `import logging`)
+* `print("log", flush=True)`
 
 examples:
 
@@ -619,10 +615,10 @@ To access the logs from the development and production server, you need VPN acce
 
 ## 7.<b style="color: red;">@todo</b> Development guidelines & Helper functions
 
-- Where to code the calculation logic of the CM?  
-  -> see [Important Files for CM Development](##signature--inputs)
-- How to retrieve the fields and the layers
-- Helper functions
+* Where to code the calculation logic of the CM?  
+  -> see [signature and inputs](#signature-and-inputs)
+* How to retrieve the fields and the layers
+* Helper functions
 
 ## 8. <b style="color: red;">@todo</b> Tests
 
