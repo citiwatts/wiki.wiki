@@ -15,8 +15,9 @@ title: "Layers"
 ## Avalaible layers
 [Main layers repository is on Gitlab](https://gitlab.com/hotmaps)
 
-| Buildings layers                                                | Name                     | Type                 | Link                                                                                                 |
+| Category| Name                     | Type                 | Link                                                                                                 |
 | --------------------------------------------------------------- | ------------------------ | -------------------- | ---------------------------------------------------------------------------------------------------- |
+|**Buildings **  |  |  | |
 | HEAT DENSITY TOTAL                                              | heat_tot_curr_density    | heat                 | [heat_tot_curr_density ](https://gitlab.com/hotmaps/heat/heat_tot_curr_density)                      |
 | HEAT DENSITY RESIDENTIAL SECTOR                                 | heat_tot_curr_density    | heat                 | [heat_res_curr_density ](https://gitlab.com/hotmaps/heat/heat_res_curr_density)                      |
 | HEAT DENSITY NON-RESIDENTIAL SECTOR                             | heat_nonres_curr_density | heat                 | [heat_nonres_curr_density ](https://gitlab.com/hotmaps/heat/heat_nonres_curr_density)                |
@@ -31,27 +32,25 @@ title: "Layers"
 | SHARE OF GROSS FLOOR AREA - CONSTRUCTIONS BETWEEN 1975 AND 1990 | ghs_built_1990_100_share | construction_periods | [ghs_built_1990_100_share](https://gitlab.com/hotmaps/construction_periods/ghs_built_1990_100_share) |
 | SHARE OF GROSS FLOOR AREA - CONSTRUCTIONS BETWEEN 1990 AND 2000 | ghs_built_2000_100_share | construction_periods | [ghs_built_2000_100_share](https://gitlab.com/hotmaps/construction_periods/ghs_built_2000_100_share) |
 | SHARE OF GROSS FLOOR AREA - CONSTRUCTIONS BETWEEN 2000 AND 2014 | ghs_built_2014_100_share | construction_periods | [ghs_built_2014_100_share](https://gitlab.com/hotmaps/construction_periods/ghs_built_2014_100_share) |
-| Industry                                                | | | |
+| **Industry                                                **| | | |
 | INDUSTRIAL SITES EMISSIONS    | industrial_database_emissions    | [industrial_sites_Industrial_Database](https://gitlab.com/hotmaps/industrial_sites/industrial_sites_Industrial_Database) |
 | INDUSTRIAL SITES EXCESS HEAT  | industrial_database_excess_heat  | [industrial_sites_Industrial_Database](https://gitlab.com/hotmaps/industrial_sites/industrial_sites_Industrial_Database) |
 | INDUSTRIAL SITES COMPANY NAME | industrial_database_compagnyname | [industrial_sites_Industrial_Database](https://gitlab.com/hotmaps/industrial_sites/industrial_sites_Industrial_Database) |
 | INDUSTRIAL SITES SUBSECTOR    | industrial_database_subsector    | [industrial_sites_Industrial_Database](https://gitlab.com/hotmaps/industrial_sites/industrial_sites_Industrial_Database) |
-| Population        |
+| **Population        **|
 | POPULATION TOTAL | population_type | pop_tot_curr_density | [pop_tot_curr_density](https://gitlab.com/hotmaps/pop_tot_curr_density) |
-
-| Mobility                             | Name                         | Link                                                                                |
-| ------------------------------------ | ---------------------------- | ----------------------------------------------------------------------------------- |
-| MOTORIZATION RATE                    | motorization_rate_nuts2_view | [motorization_rate_nuts2](https://gitlab.com/hotmaps/motorization_rate_nuts2)       |
-| EV DENSITY                           | default_ev_density           | [default_ev_density](https://gitlab.com/hotmaps/default_ev_density)                 |
-| CHARGING STATIONS DENSITY            | cs_density                   | [cs_density](https://gitlab.com/hotmaps/cs_density)                                 |
-| EUROSTAT CITIES ISOCHRONES           | rasterized_iso_urban         | [rasterized_iso_urban](https://gitlab.com/hotmaps/rasterized_iso_urban)             |
-| SMALLER CITIES ISOCHRONES            | rasterized_iso_rural         | [rasterized_iso_rural](https://gitlab.com/hotmaps/rasterized_iso_rural)             |
-| TRANSBORDER COMUTER RATIO            | rasterized_border            | [rasterized_border ](https://gitlab.com/hotmaps/rasterized_border)                  |
-| EUROSTAT CITIES ID                   | rasterized_urau              | [rasterized_urau ](https://gitlab.com/hotmaps/rasterized_urau)                      |
-| SMALLER CITIES ID                    | rasterized_urau_rural        | [rasterized_urau_rural](https://gitlab.com/hotmaps/rasterized_urau_rural)           |
-| WORKPLACES FROM OPENSTREETMAP        | work_osm                     | [work_osm](https://gitlab.com/hotmaps/work_osm)                                     |
-| WORKING AREAS FROM CORINE LAND COVER | filtered_corine_land_cover   | [filtered_corine_land_cover](https://gitlab.com/hotmaps/filtered_corine_land_cover) |
-| POINTS OF INTEREST                   | poi_osm                      | [poi_osm](https://gitlab.com/hotmaps/poi_osm)                                       |
+| Mobility                             | | ||
+| MOTORIZATION RATE                    | motorization_rate_nuts2_view | |[motorization_rate_nuts2](https://gitlab.com/hotmaps/motorization_rate_nuts2)       |
+| EV DENSITY                           | default_ev_density           || [default_ev_density](https://gitlab.com/hotmaps/default_ev_density)                 |
+| CHARGING STATIONS DENSITY            | cs_density                   || [cs_density](https://gitlab.com/hotmaps/cs_density)                                 |
+| EUROSTAT CITIES ISOCHRONES           | rasterized_iso_urban         || [rasterized_iso_urban](https://gitlab.com/hotmaps/rasterized_iso_urban)             |
+| SMALLER CITIES ISOCHRONES            | rasterized_iso_rural         || [rasterized_iso_rural](https://gitlab.com/hotmaps/rasterized_iso_rural)             |
+| TRANSBORDER COMUTER RATIO            | rasterized_border            || [rasterized_border ](https://gitlab.com/hotmaps/rasterized_border)                  |
+| EUROSTAT CITIES ID                   | rasterized_urau              || [rasterized_urau ](https://gitlab.com/hotmaps/rasterized_urau)                      |
+| SMALLER CITIES ID                    | rasterized_urau_rural        || [rasterized_urau_rural](https://gitlab.com/hotmaps/rasterized_urau_rural)           |
+| WORKPLACES FROM OPENSTREETMAP        | work_osm                     || [work_osm](https://gitlab.com/hotmaps/work_osm)                                     |
+| WORKING AREAS FROM CORINE LAND COVER | filtered_corine_land_cover   || [filtered_corine_land_cover](https://gitlab.com/hotmaps/filtered_corine_land_cover) |
+| POINTS OF INTEREST                   | poi_osm                      || [poi_osm](https://gitlab.com/hotmaps/poi_osm)                                       |
 
 | R.E.S. Potential                               | Name                                         | Link                                                                                                                               |
 | ---------------------------------------------- | -------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------- |
