@@ -57,7 +57,7 @@ Cost and Network Design:
 - Network Costing: Estimates costs based on the average pipe diameter and projected network length within each cell.
 - Feasibility Assessments: Utilizes the levelized cost of cooling to identify economically viable areas for DC implementation.
 
-Specific details on the methodology will soon be made available. 
+Specific details on the methodology will soon be made available in a peer-reviewed journal paper.
 
 **[Go To Top](#top)**
 
