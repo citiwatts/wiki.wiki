@@ -91,7 +91,7 @@ Specific details on the methodology will soon be made available in a peer-review
 **[Go To Top](#top)**
 
 ## GitHub Repository Of This Calculation Module
-![TULEAP District Cooling](https://vlhtuleap.hevs.ch/plugins/git/git-eranet/district_cooling)
+[TULEAP District Cooling](https://vlhtuleap.hevs.ch/plugins/git/git-eranet/district_cooling)
 
 **[Go To Top](#top)**
 
@@ -124,6 +124,7 @@ This work is licensed under a Creative Commons CC BY 4.0 International License.
 SPDX-License-Identifier: CC-BY-4.0
 
 License-Text: https://spdx.org/licenses/CC-BY-4.0.html
+
 **[Go To Top](#top)**
 
 ## Acknowledgement
