@@ -23,7 +23,8 @@ This module thus identifies clusters of cells where district cooling is feasible
 ## Inputs And Outputs
 
 ### Inputs
-- Average Electricity Price 
+- Average Electricity Price: This refers to the typical retail electricity prices, which are essential for estimating the operational costs of individual cooling systems. For district cooling (DC), these prices are adjusted downward to reflect the more favorable rates often available to larger-scale, industrial operations.
+
 - Estimated Cooling Days in a year
 - COP District Cooling Supply Technology
 - Network Delta T
@@ -35,13 +36,27 @@ This module thus identifies clusters of cells where district cooling is feasible
 - Select the gross floor area density layer
 - Select the gross floor area density layer non-residential
 
+### Output
+#### Indicators
+- Total theoretical cooling demand in TWh within the selected zone
+- Estimated actual cooling demand in TWh within the selected zone
+- DC cooling potential in TWh within the selected zone
+- Potential share of district cooling from total actual demand in the selected zone
+
+#### Layers
+- District Cooling Areas- Raster
+- Levelized Cost of Grid in DC Areas -Raster
+- Network Length in DC Areas - Raster
+- Investment costs in DC Areas - Raster
+- Average Pipe Diameter in DC Areas - Raster
+- District Cooling areas and their Potential -Shapefile
 
 **[Go To Top](#top)**
 
 ## Method
 
 
-This calculation module operating at a 100x100 meter resolution, evaluates areas where implementing district cooling is economically viable without delving into detailed design specifics.The calculation module is aimed to serve as a planning tool that identifies where district cooling could be applied effectively, guiding prelimenary design and investment decisions. Providing a framework that balances technical calculations with economic considerations helps policymakers and planners optimize their strategies for cooling infrastructure development.
+This calculation module operating at a 100x100 meter resolution, evaluates areas where implementing district cooling is economically viable without delving into detailed design specifics. The calculation module is aimed to serve as a planning tool that identifies where district cooling could be applied effectively, guiding preliminary design and investment decisions. Providing a framework that balances technical calculations with economic considerations helps policymakers and planners optimize their strategies for cooling infrastructure development.
 
 
 Key Features:
