@@ -33,9 +33,9 @@ This calculation module operating at a 100x100 meter resolution, evaluates areas
 
 
 Key Features:
-Techno-economic Feasibility: Identifies potential zones for district cooling based on cost-effectiveness.
-Pipe Sizing: Estimates necessary pipe sizes using simplified physical calculations adapted to specific cell layouts.
-Open Source: Accessible on GitHub for transparency and community involvement.
+- Techno-economic Feasibility: Identifies potential zones for district cooling based on cost-effectiveness.
+- Pipe Sizing: Estimates necessary pipe sizes using simplified physical calculations adapted to specific cell layouts.
+- Open Source: Accessible on GitHub for transparency and community involvement.
 
 
 
