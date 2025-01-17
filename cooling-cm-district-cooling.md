@@ -39,10 +39,14 @@ Key Features:
 
 
 Module Assumptions:
-- Considers a limited selection of cooling sources.
+- Considers a limited selection of cooling supply sources.
 - Excludes existing infrastructure to simplify cost calculations.
 - Uses the rate at which buildings can connect to DC networks as a primary input.
 - Assumes a uniform economic approach for all elements of the district cooling system.
+
+Granularity and Technical Details:
+- Operates with a fine spatial resolution to improve planning accuracy.
+- Considers only annual peak demand, simplifying the energy demand profile.
 
 **[Go To Top](#top)**
 
