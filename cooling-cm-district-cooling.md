@@ -48,6 +48,12 @@ Granularity and Technical Details:
 - Operates with a fine spatial resolution to improve planning accuracy.
 - Considers only annual peak demand, simplifying the energy demand profile.
 
+Cost and Network Design:
+
+- Pipe Diameter Estimation: Combines empirical data with theoretical calculations to determine suitable pipe sizes.
+- Network Costing: Estimates costs based on the average pipe diameter and projected network length within each cell.
+- Feasibility Assessments: Utilizes the levelized cost of cooling to identify economically viable areas for DC implementation.
+
 **[Go To Top](#top)**
 
 ## GitHub Repository Of This Calculation Module
