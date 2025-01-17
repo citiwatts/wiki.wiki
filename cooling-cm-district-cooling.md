@@ -46,12 +46,12 @@ This module thus identifies clusters of cells where district cooling is feasible
 - Potential share of district cooling from total actual demand in the selected zone: Percentage of the total demand in the region that has potential of DC supply. 
 
 #### Layers
-- District Cooling Areas- Raster
-- Levelized Cost of Grid in DC Areas -Raster
-- Network Length in DC Areas - Raster
-- Investment costs in DC Areas - Raster
-- Average Pipe Diameter in DC Areas - Raster
-- District Cooling areas and their Potential -Shapefile
+- District Cooling Areas- Raster: Identified areas in terms of demand covered in MWh.
+- Levelized Cost of Grid in DC Areas -Raster: Identified areas in terms of levelized cost of grid in EUR/MWh.
+- Network Length in DC Areas - Raster: Identified areas in terms of network length per cell in m.
+- Investment costs in DC Areas - Raster: Identified areas in terms of total investment in DC per cell in EUR.
+- Average Pipe Diameter in DC Areas - Raster: Identified areas in terms of in terms of average pipe diameter in m.
+- District Cooling areas and their Potential -Shapefile: Identified areas with all aggregated above parameters per DC area. 
 
 **[Go To Top](#top)**
 
