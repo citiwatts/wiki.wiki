@@ -91,6 +91,7 @@ Specific details on the methodology will soon be made available in a peer-review
 **[Go To Top](#top)**
 
 ## GitHub Repository Of This Calculation Module
+![TULEAP District Cooling](https://vlhtuleap.hevs.ch/plugins/git/git-eranet/district_cooling)
 
 **[Go To Top](#top)**
 
@@ -103,15 +104,26 @@ Specific details on the methodology will soon be made available in a peer-review
 **[Go To Top](#top)**
 
 ## How To Cite
+Aadit Malla, in CITIWATTS-Wiki, CM District Cooling
 
 **[Go To Top](#top)**
 
 ## Authors And Reviewers
 
+This page was written by Aadit Malla [EEG-TU WIEN](https://eeg.tuwien.ac.at/)
+
 **[Go To Top](#top)**
 
 ## License
+Copyright © 2024-2025: Aadit Malla
 
+Creative Commons Attribution 4.0 International License
+
+This work is licensed under a Creative Commons CC BY 4.0 International License.
+
+SPDX-License-Identifier: CC-BY-4.0
+
+License-Text: https://spdx.org/licenses/CC-BY-4.0.html
 **[Go To Top](#top)**
 
 ## Acknowledgement
