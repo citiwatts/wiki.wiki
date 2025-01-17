@@ -27,6 +27,8 @@ This module thus identifies clusters of cells where district cooling is feasible
 **[Go To Top](#top)**
 
 ## Method
+The calculation module is aimed to serve as a planning tool that identifies where district cooling could be applied effectively, guiding detailed design and investment decisions. By providing a framework that balances technical calculations with economic considerations, it helps policymakers and planners optimize their strategies for cooling infrastructure development.
+
 
 **[Go To Top](#top)**
 
