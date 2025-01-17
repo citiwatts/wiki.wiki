@@ -25,23 +25,25 @@ This module thus identifies clusters of cells where district cooling is feasible
 ### Inputs
 - Average Electricity Price: This refers to the typical retail electricity prices, which are essential for estimating the operational costs of individual cooling systems. For district cooling (DC), these prices are adjusted downward to reflect the more favorable rates often available to larger-scale, industrial operations.
 
-- Estimated Cooling Days in a year
-- COP District Cooling Supply Technology
-- Network Delta T
-- COP Individual Cooling Supply Technology
-- Discount Rate
-- Lifetime-District Cooling
-- Lifetime-Individual Supply Technology
-- Select the cold demand density layer
-- Select the gross floor area density layer
-- Select the gross floor area density layer non-residential
+- Estimated Cooling Days in a year: Enter the average number of days in your region that require cooling. Based on this, the model calculates the peak load from the annual total space cooling demand. 
+
+- COP District Cooling Supply Technology: The average coefficient of performance of large-scale district cooling supply units. The default value is based on literature that represents the average values of such large systems
+
+- Network Delta T: The difference in the supply and return temperatures of the district cooling grid
+- COP Individual Cooling Supply Technology: The average coefficient of performance of individual/conventional space cooling units like air-conditioners. 
+- Discount Rate: Based on present market values
+- Lifetime-District Cooling: Total average lifetime of the overall district cooling system.
+- Lifetime-Individual Supply Technology: Total average lifetime of the individual supply system.
+- Select the cold demand density layer: Select default layers or external layers if available.
+- Select the gross floor area density layer: Select default layers or external layers if available.
+- Select the gross floor area density layer non-residential: Select default layers or external layers if available.
 
 ### Output
 #### Indicators
-- Total theoretical cooling demand in TWh within the selected zone
-- Estimated actual cooling demand in TWh within the selected zone
-- DC cooling potential in TWh within the selected zone
-- Potential share of district cooling from total actual demand in the selected zone
+- Total theoretical cooling demand in TWh within the selected zone: Total demand in the region under evaluation.
+- Estimated actual cooling demand in TWh within the selected zone: Considering the diffusion of space cooling technologies, the total demand that is actually ready to be connected to the district cooling network. 
+- DC cooling potential in TWh within the selected zone: Based on the model results, the locations that are techno-economically feasible for further assessment of district cooling under pre-defined assumptions. 
+- Potential share of district cooling from total actual demand in the selected zone: Percentage of the total demand in the region that has potential of DC supply. 
 
 #### Layers
 - District Cooling Areas- Raster
