@@ -38,7 +38,11 @@ Key Features:
 - Open Source: Accessible on GitHub for transparency and community involvement.
 
 
-
+Module Assumptions:
+- Considers a limited selection of cooling sources.
+- Excludes existing infrastructure to simplify cost calculations.
+- Uses the rate at which buildings can connect to DC networks as a primary input.
+- Assumes a uniform economic approach for all elements of the district cooling system.
 
 **[Go To Top](#top)**
 
