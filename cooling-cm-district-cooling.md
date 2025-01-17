@@ -18,11 +18,23 @@ The feasibility of district cooling in these areas is assessed using the leveliz
 This module thus identifies clusters of cells where district cooling is feasible and outlines the economic and practical benefits of establishing a DC network in those areas.
 
 
-
-
 **[Go To Top](#top)**
 
 ## Inputs And Outputs
+
+### Inputs
+- Average Electricity Price 
+- Estimated Cooling Days in a year
+- COP District Cooling Supply Technology
+- Network Delta T
+- COP Individual Cooling Supply Technology
+- Discount Rate
+- Lifetime-District Cooling
+- Lifetime-Individual Supply Technology
+- Select the cold demand density layer
+- Select the gross floor area density layer
+- Select the gross floor area density layer non-residential
+
 
 **[Go To Top](#top)**
 
