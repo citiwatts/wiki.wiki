@@ -33,18 +33,21 @@ This calculation module operating at a 100x100 meter resolution, evaluates areas
 
 
 Key Features:
+
 - Techno-economic Feasibility: Identifies potential zones for district cooling based on cost-effectiveness.
 - Pipe Sizing: Estimates necessary pipe sizes using simplified physical calculations adapted to specific cell layouts.
 - Open Source: Accessible on GitHub for transparency and community involvement.
 
 
 Module Assumptions:
-- Considers a limited selection of cooling supply sources.
+
+- Considers a limited selection of cooling supply sources for the potential supply of district cooling.
 - Excludes existing infrastructure to simplify cost calculations.
-- Uses the rate at which buildings can connect to DC networks as a primary input.
-- Assumes a uniform economic approach for all elements of the district cooling system.
+- The connection rate of DC is taken to be the same as the cooling technology diffusion rate in a region. 
+- Assumes a DC as a single technology and the economic assumptions taken for different components of the grid are the same.
 
 Granularity and Technical Details:
+
 - Operates with a fine spatial resolution to improve planning accuracy.
 - Considers only annual peak demand, simplifying the energy demand profile.
 
@@ -53,6 +56,8 @@ Cost and Network Design:
 - Pipe Diameter Estimation: Combines empirical data with theoretical calculations to determine suitable pipe sizes.
 - Network Costing: Estimates costs based on the average pipe diameter and projected network length within each cell.
 - Feasibility Assessments: Utilizes the levelized cost of cooling to identify economically viable areas for DC implementation.
+
+Specific details on the methodology will soon be made available. 
 
 **[Go To Top](#top)**
 
