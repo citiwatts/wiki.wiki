@@ -27,7 +27,16 @@ This module thus identifies clusters of cells where district cooling is feasible
 **[Go To Top](#top)**
 
 ## Method
-The calculation module is aimed to serve as a planning tool that identifies where district cooling could be applied effectively, guiding detailed design and investment decisions. By providing a framework that balances technical calculations with economic considerations, it helps policymakers and planners optimize their strategies for cooling infrastructure development.
+
+
+This calculation module operating at a 100x100 meter resolution, evaluates areas where implementing district cooling is economically viable without delving into detailed design specifics.The calculation module is aimed to serve as a planning tool that identifies where district cooling could be applied effectively, guiding prelimenary design and investment decisions. Providing a framework that balances technical calculations with economic considerations helps policymakers and planners optimize their strategies for cooling infrastructure development.
+
+
+Key Features:
+Techno-economic Feasibility: Identifies potential zones for district cooling based on cost-effectiveness.
+Pipe Sizing: Estimates necessary pipe sizes using simplified physical calculations adapted to specific cell layouts.
+Open Source: Accessible on GitHub for transparency and community involvement.
+
 
 
 **[Go To Top](#top)**
