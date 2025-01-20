@@ -245,7 +245,7 @@ A CM inputs are defined in the `INPUTS_CALCULATION_MODULE` constant.
     ![image](https://github.com/user-attachments/assets/8bce19b9-a696-4d70-8cad-0042ee2738c2)
 
     * checkbox: this allows the user to choose between two choices mutually exclusive options <b style="color: red;">/!\ @todo checkbox currently not available</b>  
-    ![image](https://github.com/user-attachments/assets/39937002-8d6a-4b7a-bdba-12db81f6c6e2)
+    
 
     * range: this allows the user to set a value by moving an indicator  
     ![image](https://github.com/user-attachments/assets/b3444f61-5a96-4305-a244-d72aa1a1078b)
