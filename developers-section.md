@@ -568,7 +568,6 @@ In calculation_module.py:
      ```python
      # in calculation_module.py
      def calculation(output_directory, inputs_raster_selection, inputs_parameter_selection):
-
          extra_output_files = create_extra_zip_file(output_directory, path_to_extra_file1, path_to_extra_file2)
          result["extra_zip_files"] = [{"name": "ComplementaryCSVandLogs", "path": extra_output_files }]
      ```
@@ -584,7 +583,6 @@ In calculation_module.py:
   ```python
   # in calculation_module.py
   def calculation(output_directory, inputs_raster_selection, inputs_parameter_selection):
-
       result["csv_files"] = [{"name": "ComplementaryCSV", "path": path_to_complementary_csv }]
   ```
 
