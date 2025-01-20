@@ -470,7 +470,7 @@ array of graphs, each item in the array is contains the neccessary data to produ
 * **`name` (string):** Should include "shapefile", name to be displayed on the frontend
 * **`path` (string):** path generated for the geotif file
 * **`type` (string):** type of the layer generated for symbology (legend). If set as custom, `symboloby` must be defined. This case is usefull for dynamic legend.
-* **`symbology`:** <b style="color: red;">@todo check usage </b>
+* **`symbology`:** <b style="color: red;">@todo describe </b>
 
     ```python
                      {
@@ -499,6 +499,7 @@ array of raster layers
 * **`name` (string):** name to be displayed on the frontend
 * **`path` (string):** path generated for the geotif file
 * **`type` (string):** type of the layer generated for symbology (legend). If set as custom, `symboloby` must be defined. This case is usefull for dynamic legend.
+* **`symbology`:** <b style="color: red;">@todo describe </b>
 * **`layer` (string):** type of the layer generated (for toolchaining in CM)
 
   In order to generate a path, developers should use the function _generate_output_file_tif()_, which needs the output directory as an argument. This function should be imported to the `calculation_module.py`. The path must be generated on the first lines of _calculation()_ function found in `calculation_module.py`. This funciton For example:
