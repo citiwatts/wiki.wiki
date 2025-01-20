@@ -432,7 +432,7 @@ array of graphs, each item in the array is contains the neccessary data to produ
   <b>All chart types and code example in page [charts CMs](https://citiwatts.github.io/wiki/charts-cm/)</b>  
   Basic implementation :
 
-  ```python
+```python
   graphics = []
   graphics.append(
     {
@@ -462,7 +462,7 @@ array of graphs, each item in the array is contains the neccessary data to produ
 
   result = dict()
   result['graphics'] = graphics
-  ```
+```
 
   ![image](https://github.com/user-attachments/assets/9a9f1fe5-be1c-4e35-9aa0-011b0c6ee519)
 
