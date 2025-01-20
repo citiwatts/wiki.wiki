@@ -205,11 +205,12 @@ SIGNATURE = {
 
   Example:
 
-   ```
-      "type_layer_needed": [
-           {"name":"Heat demand density", "type": "heat", "description": "Choose a heat demand density layer."}
-      ]
-   ```
+```
+"type_layer_needed": [
+    {"name":"Heat demand density", "type": "heat", "description": "Choose a heat demand density layer."}
+]
+```
+
  ![image](https://github.com/user-attachments/assets/97930f3e-66b3-44a8-92eb-6e6c182e823d)
 
 * **`type_vectors_needed`**: vectors needed to run the calculation module, for example:
@@ -220,9 +221,9 @@ SIGNATURE = {
 example:
 
 ```
-        "type_vectors_needed": [
-        {"name":"Industrial emissions", "type": "industrial_database_emissions", "description": "You can choose the layer of type 'industrial_database_emissions'."}
-        ]
+"type_vectors_needed": [
+    {"name":"Industrial emissions", "type": "industrial_database_emissions", "description": "You can choose the layer of type 'industrial_database_emissions'."}
+]
 ```
 
 ### Inputs
@@ -335,15 +336,15 @@ The Outputs are all the data that the CM will return to the be displayed in the 
 All the outputs should be retunred in the form of a dictionary named `result`. Find below an example:
 
 ```
-    "result":{
-                "name":"CM - Scale heat and cool density maps",
-                "indicator":[...],
-                "graphics":[...],
-                "vector_layers":[...], 
-                "raster_layers":[...], 
-                "extra_zip_files":[...],
-                "csv_files":[...]
-            }
+"result":{
+    "name":"CM - Scale heat and cool density maps",
+    "indicator":[...],
+    "graphics":[...],
+    "vector_layers":[...], 
+    "raster_layers":[...], 
+    "extra_zip_files":[...],
+    "csv_files":[...]
+}
 ```
 
 
@@ -359,18 +360,18 @@ array of indicators, each item in the array must have:
 * **`value` (number):** value of the indicator
 
 ```python
-    "indicator":[
-        {
-            "unit":"GWh/yr",
-            "name":"Heat density total multiplied by 1.0",
-            "value":"398.82725"
-        }, 
-        {
-            "unit": "", 
-            "name": "Successful intervention strategy", 
-            "value": 'Feedback & gamification through an App'
-        }
-    ],
+"indicator":[
+    {
+        "unit":"GWh/yr",
+        "name":"Heat density total multiplied by 1.0",
+        "value":"398.82725"
+    }, 
+    {
+        "unit": "", 
+        "name": "Successful intervention strategy", 
+        "value": 'Feedback & gamification through an App'
+    }
+],
 ```
 
 * indicator result:
