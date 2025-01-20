@@ -478,7 +478,8 @@ array of graphs, each item in the array is contains the neccessary data to produ
     },
     {
         "name": "District Cooling areas and there potentials - shapefile", 
-        "path": output_shp, "type": "custom",
+        "path": output_shp, 
+        "type": "custom",
         "symbology": [
             {"red": 254, "green": 237, "blue": 222, "opacity": 0.5, "value": symbol_vals_str[0], "label": symbol_vals_str[0] + " GWh"},
             {"red": 253, "green": 208, "blue": 162, "opacity": 0.5, "value": symbol_vals_str[1], "label": symbol_vals_str[1] + " GWh"},
