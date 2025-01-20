@@ -158,15 +158,15 @@ It can be found in `cm/app/constant.py`. Some of its fields must be completed by
 INPUTS_CALCULATION_MODULE = [
     {
         'input_name': 'Multiplication factor',
-         'input_type': 'input',
-         'input_description': 'This factor will multiply the layer values',
-         'input_parameter_name': 'multiplication_factor',
-         'input_value': '1',
-         'input_priority': 0,
-         'input_unit': '',
-         'input_min': 0,
-         'input_max': 10, 'cm_id': CM_ID  # Do no change this value
-     },
+        'input_type': 'input',
+        'input_description': 'This factor will multiply the layer values',
+        'input_parameter_name': 'multiplication_factor',
+        'input_value': '1',
+        'input_priority': 0,
+        'input_unit': '',
+        'input_min': 0,
+        'input_max': 10, 'cm_id': CM_ID  # Do no change this value
+    },
 ]
 SIGNATURE = {
     "cm_name": CM_NAME,
@@ -183,33 +183,41 @@ SIGNATURE = {
 }
 ```
 
-### Signature fields
+### `cm_name`
+Name of the calculation module that will be displayed in the Frontend
 
-* **`cm_name`:** name of the calculation module that will be displayed in the Frontend
+### `category` 
+Category of the calculation module. It is used to group CMs in the left panel of the Frontend
 
-* **`category`:** category of the calculation module. It is used to group CMs in the left panel of the Frontend
+### `wiki_url`
+Url of the page in the wiki
 
-* **`wiki_url`:** url of the page in the wiki
+### `cm_url`
+<b style="color: red;">@todo analyse utililty of this</b>  
 
-* **`cm_url`:** <b style="color: red;">@todo analyse utililty of this</b>  
+### `cm_description`
+Description shown in the frontend, must be completed by CM developer
 
-* **`cm_description`:** Description shown in the frontend, must be completed by CM developer
+###`cm_id`
+ID used to make the CM accessible, must not be changed
 
-* **`cm_id`:** ID used to make the CM accessible, must not be changed
+### `authorized_scale`
+Can be empty/not defined. If specified, this parameter will disable all scales not declared in it.
+Different scales allowed: NUTS 0, NUTS 1, NUTS 2, NUTS 3, LAU 2, Hectare. Example: `"authorized_scale":["NUTS 3", "LAU 2", "Hectare"],`
 
-* **`authorized_scale`:** can be empty/not defined. If specified, this parameter will disable all scales not declared in it.
-  different scales allowed: NUTS 0, NUTS 1, NUTS 2, NUTS 3, LAU 2, Hectare. Example: `"authorized_scale":["NUTS 3", "LAU 2", "Hectare"],`
+### `inputs_calculation_module`
+Array of inputs defined in `INPUTS_CALCULATION_MODULE`, see next chapter for details
 
-* **`inputs_calculation_module`:** array of inputs defined in `INPUTS_CALCULATION_MODULE`, see next chapter for details
+###`layers_needed`
+<b style="color: red;">@todo check what it is used for, if it is even used. This field is most likely deprecated, investigation is under way.</b>
 
-* **`layers_needed`:**<b style="color: red;">@todo check what it is used for, if it is even used. This field is most likely deprecated, investigation is under way.</b>
+###`type_layer_needed`
+Raster layers needed to run the calculation module.
+* `name` : The name is shown above the input field in the frontend
+* `type` : raster layers required by the CM, this will appear as a dropdown selection in the frontend. If you put a type, all layers of this tye will be in the list. The available layers and type can be found in the [Layers](#layers) section
+* `description` : The description is displayed in the frontend as a tooltip. It should help the user to choose a layer.
 
-* **`type_layer_needed`**:
-    * `name` : The name is shown above the input field in the frontend
-    * `type` : raster layers required by the CM, this will appear as a dropdown selection in the frontend. If you put a type, all layers of this tye will be in the list. The available layers and type can be found in the [Layers](#layers) section
-    * `description` : The description is displayed in the frontend as a tooltip. It should help the user to choose a layer.
-
-  Example:
+Example:
 
 ```
 "type_layer_needed": [
@@ -219,12 +227,13 @@ SIGNATURE = {
 
  ![image](https://github.com/user-attachments/assets/97930f3e-66b3-44a8-92eb-6e6c182e823d)
 
-* **`type_vectors_needed`**: vectors needed to run the calculation module, for example:
-    * `name` : The name is shown above the the input field in the frontend
-    * `type` : layers required by the CM, this will appear as a dropdown selection in the frontend. If you put a type, all layers of this tye will be in the list. The available layers and type can be found in the [Layers](#layers) section
-    * `description` : The description is displayed in the frontend as a tooltip. It should help the user to choose a layer
+### `type_vectors_needed`
+Vectors needed to run the calculation module.
+* `name` : The name is shown above the the input field in the frontend
+* `type` : layers required by the CM, this will appear as a dropdown selection in the frontend. If you put a type, all layers of this tye will be in the list. The available layers and type can be found in the [Layers](#layers) section
+* `description` : The description is displayed in the frontend as a tooltip. It should help the user to choose a layer
 
-example:
+Example:
 
 ```
 "type_vectors_needed": [
@@ -232,7 +241,7 @@ example:
 ]
 ```
 
-### Inputs
+### `inputs_calculation_module`
 
 A CM inputs are defined in the `INPUTS_CALCULATION_MODULE` constant.
 
