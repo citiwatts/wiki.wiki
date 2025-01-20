@@ -205,9 +205,6 @@ ID used to make the CM accessible, must not be changed
 Can be empty/not defined. If specified, this parameter will disable all scales not declared in it.
 Different scales allowed: NUTS 0, NUTS 1, NUTS 2, NUTS 3, LAU 2, Hectare. Example: `"authorized_scale":["NUTS 3", "LAU 2", "Hectare"],`
 
-### `inputs_calculation_module`
-Array of inputs defined in `INPUTS_CALCULATION_MODULE`, see next chapter for details
-
 ###`layers_needed`
 <b style="color: red;">@todo check what it is used for, if it is even used. This field is most likely deprecated, investigation is under way.</b>
 
