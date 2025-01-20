@@ -205,12 +205,12 @@ ID used to make the CM accessible, must not be changed
 Can be empty/not defined. If specified, this parameter will disable all scales not declared in it.
 Different scales allowed: NUTS 0, NUTS 1, NUTS 2, NUTS 3, LAU 2, Hectare. Example: `"authorized_scale":["NUTS 3", "LAU 2", "Hectare"],`
 
-###`layers_needed`
+### `layers_needed`
 <b style="color: red;">@todo check what it is used for, if it is even used. This field is most likely deprecated, investigation is under way.</b>
 
-###`type_layer_needed`
+### `type_layer_needed`
 Raster layers needed to run the calculation module.
-* `name` : The name is shown above the input field in the frontend
+* `name` : The name is shown above the input field in the frontend. If empty, description is taken instead as name.
 * `type` : raster layers required by the CM, this will appear as a dropdown selection in the frontend. If you put a type, all layers of this tye will be in the list. The available layers and type can be found in the [Layers](#layers) section
 * `description` : The description is displayed in the frontend as a tooltip. It should help the user to choose a layer.
 
@@ -218,7 +218,16 @@ Example:
 
 ```
 "type_layer_needed": [
-    {"name":"Heat demand density", "type": "heat", "description": "Choose a heat demand density layer."}
+    {
+        "name":"Heat demand density", 
+        "type": "heat", # all layers of type heat
+        "description": "Choose a heat demand density layer."
+    }
+    {
+        "name":"Heat demand residential density", 
+        "type": "heat_res_curr_density",  # only layer heat density residential sector
+        "description": "Choose a heat demand density layer.,
+    },
 ]
 ```
 
