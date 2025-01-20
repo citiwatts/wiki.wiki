@@ -634,6 +634,8 @@ To access the logs from the development and production server, you need VPN acce
 <b style="color: red;">@todo</b> how to get VPN  
 <b style="color: red;">@todo</b> how to read the logs
 
+**[Go To Top](#top)**
+
 ## 7. Development guidelines & Helper functions
 <b style="color: red;">@todo</b> 
 * Where to code the calculation logic of the CM? -> see [signature and inputs](#signature-and-inputs)
