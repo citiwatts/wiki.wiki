@@ -618,8 +618,7 @@ To access the logs from the development and production server, you need VPN acce
 
 ## 7. Development guidelines & Helper functions
 <b style="color: red;">@todo</b> 
-* Where to code the calculation logic of the CM?  
-  -> see [signature and inputs](#signature-and-inputs)
+* Where to code the calculation logic of the CM? -> see [signature and inputs](#signature-and-inputs)
 * How to retrieve the fields and the layers
 * Helper functions
 
@@ -646,5 +645,4 @@ To access the logs from the development and production server, you need VPN acce
 
 **[Go To Top](#top)**
 
-**[Go To Top](#top)**
 
