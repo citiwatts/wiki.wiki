@@ -26,6 +26,8 @@ In this documentation, we refer to a Calcuation Module as a **CM**. List of exis
 
 This documentation is meant for the CM developers, who write the calculation logic.
 
+**[Go To Top](#top)**
+
 ## 2. Getting Started
 
 ### Run VisualizationTool locally
@@ -45,6 +47,8 @@ To acces to the logs, see chapter [logs](#6-logs)
 ```sh
 $ (sudo) git ....  
 ```
+
+**[Go To Top](#top)**
 
 ## 3. Architecture
 
@@ -142,6 +146,8 @@ Below is the file structure of the `base_calculation_module`:
         └───data
                 raster_for_test.tif
 ```
+
+**[Go To Top](#top)**
 
 ## 4. Signature & Inputs
 
@@ -329,6 +335,8 @@ INPUTS_CALCULATION_MODULE = [
 ```
 
 ![image](https://github.com/user-attachments/assets/0fc4294b-398f-4685-b1b1-74b3b7f6c964)
+
+**[Go To Top](#top)**
 
 ## 5. Outputs
 
@@ -595,6 +603,8 @@ In calculation_module.py:
         result["csv_files"] = [{"name": "ComplementaryCSV", "path": path_to_complementary_csv }]
 ```
 
+**[Go To Top](#top)**
+
 ## 6. Logs
 
 Logs can help in the development process and for monitoring purposes.
@@ -630,8 +640,12 @@ To access the logs from the development and production server, you need VPN acce
 * How to retrieve the fields and the layers
 * Helper functions
 
+**[Go To Top](#top)**
+
 ## 8. Tests
 <b style="color: red;">@todo</b> 
+
+**[Go To Top](#top)**
 
 ## References
 
