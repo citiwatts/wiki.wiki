@@ -4,13 +4,11 @@ title: "Develop CMs"
 
 * [1. Calculation Modules](#1-calculation-modules)
 * [2. Getting Started](#2-getting-started)
-    * [Adding a new CM](#adding-a-new-cm)
-    * [Requirements](#requirements)
     * [Run VisualizationTool locally](#run-visualizationtool-locally)
-    * [Relaunch the CM to see changes](#relaunch-the-cm-to-see-changes)
+    * [Adding a new CM](#adding-a-new-cm)
 * [3. Architecture](#3-architecture)
     * [Important files for CM development:](#important-files-for-cm-development)
-    * [base\_calculation\_module](#base_calculation_module)
+    * [File structure](#file_structure)
 * [4. Signature and Inputs](#4-signature-and-inputs)
     * [Signature fields](#signature-fields)
     * [Inputs](#inputs)
@@ -634,6 +632,9 @@ To access the logs from the development and production server, you need VPN acce
 **[Go To Top](#top)**
 
 ## Authors And Reviewers
+This page was written by the Hotmaps Team and namely by:
+
+[EASILab - HES-SO](https://www.hevs.ch/easilab): David Gianadda, Gwenaëlle Gustin
 
 **[Go To Top](#top)**
 
