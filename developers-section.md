@@ -346,7 +346,7 @@ INPUTS_CALCULATION_MODULE = [
 
 ## 5. Outputs
 
-The Outputs are all the data that the CM will return to the be displayed in the Visualization Tool. Standards have been defined to ensure the frontend can display the data correctly. It can be found in cm/app/api_v1/calculation_module.py
+The Outputs are all the data that the CM will return to the be displayed in the Visualization Tool. Standards have been defined to ensure the frontend can display the data correctly. It can be found in `cm/app/api_v1/calculation_module.py`
 All the outputs should be retunred in the form of a dictionary named `result`. Find below an example:
 
 ```
@@ -364,10 +364,10 @@ All the outputs should be retunred in the form of a dictionary named `result`. F
 
 
 ### `name`
-name display at the top of the results in frontend
+Name display at the top of the results in frontend
 
 ### `indicator`
-array of indicators, each item in the array must have:
+Array of indicators, each item in the array must have:
 
 * **`unit` (string):** unit of the indicator
 * **`name` (string):** name of the indicator
@@ -388,24 +388,19 @@ array of indicators, each item in the array must have:
 ],
 ```
 
-* indicator result:
+Indicators result:
 
   ![image](https://github.com/user-attachments/assets/3ba83aea-f671-4bdd-9e68-a3185abddbb8)
   ![image](https://github.com/user-attachments/assets/5a1f08e7-cfa2-4f2d-bc9f-48d0b03f0258)
 
 ### `graphics`
-array of graphs, each item in the array is contains the neccessary data to produce a chartjs graph. Find below the most common item to declare for a graph, for more detail refer to chartjs documentation:
+Array of graphs, each item in the array is contains the neccessary data to produce a chartjs graph. Find below the most common item to declare for a graph, for more detail refer to chartjs documentation:
 
 * **`type` (string) :** type of the graphic that will be displayed. The possible types are _bar_, _line_, _radar_, _pie_, _polarArea_, _bubble_:
-
     * **line:** a line chart or line graph is a type of chart which displays information as a series of data points called 'markers' connected by a straight line segment:
-
     * **bar:** a bar chart or bar graph is a chart or graph that presents categorical data with rectangular bars with heights or lengths proportional to the values that they represent:
-
     * **radar:** a radar chart is a way of showing multiple data points and the variation between them:
-
     * **pie:** a pie chart is divided into segments, the arc of each segment shows the proportional value of each piece of data:
-
     * **polarArea:** polar area charts are similar to pie charts, but each segment has the same angle - the radius of the segment differs depending on the value:
 
 * <b style="color: red;">deprecated</b> **`xLabel`:** This attribute is not supported by chartjs anymore, to define the text displayed on x-axis, use the new syntax
@@ -431,9 +426,7 @@ array of graphs, each item in the array is contains the neccessary data to produ
 ```
 
 * **data:** contains labels and datasets
-
     * **labels (string[]) :** x axis labels only x axis.
-
     * **datasets (array):** set of data with its configuration
       * **label (string) :** serie's label
       * **backgroundColor (string[]) :** background color of each value to display
