@@ -459,7 +459,6 @@ array of graphs, each item in the array is contains the neccessary data to produ
       }
     }
   )
-
   result = dict()
   result['graphics'] = graphics
 ```
