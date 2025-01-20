@@ -35,7 +35,7 @@ This documentation is meant for the CM developers, who write the calculation log
 CMs have no graphical user interface (GUI). CMs are meant to be used via the Visualization Tool (citiwatts, COOLlife, Openmod4africa).  
 Meaning, to work on the development of a CM, the Visualization Tool is needed for testing.
 
-Follow the steps from the "visualization tool on development machine" section of the main [Readme](https://vlhtuleap.hevs.ch/plugins/git/git-eranet/Visualization_tool) to run it locally on your machine.
+Follow the steps from the main [Readme](https://vlhtuleap.hevs.ch/plugins/git/git-eranet/Visualization_tool) to run it locally on your machine.
 
 To acces to the logs, see chapter [logs](#6-logs)
 
