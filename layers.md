@@ -19,7 +19,7 @@ title: "Layers"
 | --------------------------------------------------------------- | ------------------------ | -------------------- | ---------------------------------------------------------------------------------------------------- |
 |**Buildings**  |  |  | |
 | HEAT DENSITY TOTAL                                              | heat_tot_curr_density    | heat                 | [heat_tot_curr_density ](https://gitlab.com/hotmaps/heat/heat_tot_curr_density)                      |
-| HEAT DENSITY RESIDENTIAL SECTOR                                 | heat_tot_curr_density    | heat                 | [heat_res_curr_density ](https://gitlab.com/hotmaps/heat/heat_res_curr_density)                      |
+| HEAT DENSITY RESIDENTIAL SECTOR                                 | heat_res_curr_densit    | heat                 | [heat_res_curr_density ](https://gitlab.com/hotmaps/heat/heat_res_curr_density)                      |
 | HEAT DENSITY NON-RESIDENTIAL SECTOR                             | heat_nonres_curr_density | heat                 | [heat_nonres_curr_density ](https://gitlab.com/hotmaps/heat/heat_nonres_curr_density)                |
 | COOLING DENSITY TOTAL                                           | cool_tot_curr_density    | cooling              | [cool_tot_curr_density](https://gitlab.com/hotmaps/heat/cool_tot_curr_density)                       |
 | GROSS FLOOR AREA TOTAL                                          | gfa_tot_curr_density     | gross_floor_area     | [gfa_tot_curr_density](https://gitlab.com/hotmaps/gfa_tot_curr_density)                              |
