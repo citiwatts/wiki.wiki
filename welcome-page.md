@@ -45,7 +45,7 @@ The citiwatts Wiki hosts the documentation, guidance and manual of the citiwatts
 
 * [Open Data Repository ](https://citiwatts.github.io/wiki/open-data-repository/)
 
-**3.	Calculation modules (CMs),**
+**3.	Calculation modules (CMs)**
 
 **4.	Learning Center**
 
