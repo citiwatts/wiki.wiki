@@ -16,7 +16,8 @@ title: "Welcome Page"
 ## citiwats Wiki
 
 The citiwatts Wiki hosts the documentation, guidance and manual of the citiwatts toolbox. It consists of the following main parts:
-1. General Functionalities & Structure
+
+**1. General Functionalities & Structure**
 
 * [Introduction To User Interface ](https://citiwatts.github.io/wiki/introduction-to-user-interface/)
 
@@ -38,15 +39,15 @@ The citiwatts Wiki hosts the documentation, guidance and manual of the citiwatts
 
 * [Platform release notes ](https://citiwatts.github.io/wiki/platform-release-notes/)
 
-2.	Datasets / Layers
+**2.	Datasets / Layers**
 
 * [Methodology Of Data Collection ](https://citiwatts.github.io/wiki/methodology-of-data-collection/)
 
 * [Open Data Repository ](https://citiwatts.github.io/wiki/open-data-repository/)
 
-3.	Calculation modules (CMs),
-4.	Learning Center
-5.	For Developers.
+**3.	Calculation modules (CMs),**
+**4.	Learning Center**
+**5.	For Developers.**
 
 These sections are accessible in all Wiki pages in the sidebar on the left-hand side.
 The General tool functionalities and structure section guides the user through the interface of the toolbox. The section covers all general aspects of the toolbox, which are related to the user experience, e.g. navigating through different parts of the toolbox, layer selection, retrieving indicators, data upload and export functionalities etc.
