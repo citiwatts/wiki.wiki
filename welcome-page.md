@@ -46,7 +46,9 @@ The citiwatts Wiki hosts the documentation, guidance and manual of the citiwatts
 * [Open Data Repository ](https://citiwatts.github.io/wiki/open-data-repository/)
 
 **3.	Calculation modules (CMs),**
+
 **4.	Learning Center**
+
 **5.	For Developers.**
 
 These sections are accessible in all Wiki pages in the sidebar on the left-hand side.
@@ -56,7 +58,9 @@ The Calculation Modules section provides an in-depth explanation of concepts and
 The section "Learning Center" helps citiwatts users to understand and apply the citiwatts calculation modules and their combinations (so-called toolchains) to derive scenarios for certain areas:
 
 * Heating and cooling planning
+
 * EV-mobility
+
 * Simplified energy system analysis
 
 Here also training materials and case study reports are available. This section illustrates how different calculation module can be used to analyze different aspects of the energy system and different research questions.
