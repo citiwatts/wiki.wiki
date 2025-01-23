@@ -8,7 +8,9 @@ Moreover, you can analyse **scenarios for electrical vehicles** and undertake **
 Citiwatts is the platform developed as part of the OpenGIS4ET project. It aims to extend the H2020 Hotmaps platform. This project comes as an extension to add open APIs to the H2020 Hotmaps platform, which started to develop a base toolbox and database. The platform reached TRL-7 and we would like to add new plug-ins called calculation modules (CM). It helps authorities to develop local, regional, and national heating, cooling, mobility, and sector coupling flexibility strategies, that are in line with RES and CO2 emission targets at national and European level. New developed plug-ins and functionalities, will be demonstrated by need-owners to reach TRL-8.
 
 The consortium behind:
+
 ![Logos_consortium](https://github.com/user-attachments/assets/d1de0d00-841e-45d2-89fd-9df20b21ec5f)
 
 The funding received:
+
 ![Logos_funding](https://github.com/user-attachments/assets/7570874c-d625-4fa1-986c-10db57dcabf0)
