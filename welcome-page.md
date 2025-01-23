@@ -52,15 +52,13 @@ The citiwatts Wiki hosts the documentation, guidance and manual of the citiwatts
 **5.	For Developers.**
 
 These sections are accessible in all Wiki pages in the sidebar on the left-hand side.
-The General tool functionalities and structure section guides the user through the interface of the toolbox. The section covers all general aspects of the toolbox, which are related to the user experience, e.g. navigating through different parts of the toolbox, layer selection, retrieving indicators, data upload and export functionalities etc.
-The Datasets section provides information about the dataset repositories as well as methodologies for gathering these data sets.
-The Calculation Modules section provides an in-depth explanation of concepts and methodologies behind the calculation modules. Besides the explanation of the methodology, the provided examples and test runs for each calculation module help the user to obtain an understanding of input parameters and output results. Some calculation modules are integrated into the toolbox, while others are stand-alone.
-The section "Learning Center" helps citiwatts users to understand and apply the citiwatts calculation modules and their combinations (so-called toolchains) to derive scenarios for certain areas:
+The **General tool functionalities and structure section** guides the user through the interface of the toolbox. The section covers all general aspects of the toolbox, which are related to the user experience, e.g. navigating through different parts of the toolbox, layer selection, retrieving indicators, data upload and export functionalities etc.
+The **Datasets section** provides information about the dataset repositories as well as methodologies for gathering these data sets.
+The **Calculation Modules** section provides an in-depth explanation of concepts and methodologies behind the calculation modules. Besides the explanation of the methodology, the provided examples and test runs for each calculation module help the user to obtain an understanding of input parameters and output results. Some calculation modules are integrated into the toolbox, while others are stand-alone.
+The section **Learning Center** helps citiwatts users to understand and apply the citiwatts calculation modules and their combinations (so-called toolchains) to derive scenarios for certain areas:
 
 * Heating and cooling planning
-
 * EV-mobility
-
 * Simplified energy system analysis
 
 Here also training materials and case study reports are available. This section illustrates how different calculation module can be used to analyze different aspects of the energy system and different research questions.
@@ -68,6 +66,11 @@ Here also training materials and case study reports are available. This section 
 This heat planning toolchain is depicted schematically below:
 
 ![citiwatts_heat_toolchain](https://github.com/user-attachments/assets/e0eada59-0dff-4b40-bcc5-91d2059a7ffe)
+
+The **Developers section** contains all information required for developers to contribute to the citiwatts toolbox or to understand how it works. It explains the IT infrastructure of the citiwatts toolbox, dataset integration, contribution in calculation module development, etc.
+**The citiwatts Wiki is a living document**, i.e. it grows as the citiwatts toolbox grows. The citiwatts developers continue updating the wiki pages by the introduction of new updates, improvements, functionalities, and calculation modules.
+
+**HAVE FUN EXPLORING THE HOTMAPS TOOLBOX!**
 
 
 **[Go To Top](#top)**
