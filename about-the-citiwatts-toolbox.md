@@ -13,4 +13,4 @@ Citiwatts is the platform developed as part of the OpenGIS4ET project. It aims t
 
 **The funding received:**
 
-![Logos_funding](https://github.com/user-attachments/assets/7570874c-d625-4fa1-986c-10db57dcabf0)
+![Logos_funding](https://github.com/user-attachments/assets/0416c9e7-f946-42a8-9357-f02e6f9d24a7)
