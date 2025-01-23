@@ -1,6 +1,8 @@
 ---
-title: "Welcome to the citiwatts Wiki!"
+title: "Welcome page"
 ---
+
+## Welcome to the citiwatts Wiki!
 
 ## Introduction
 
