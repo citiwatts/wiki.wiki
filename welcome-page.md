@@ -61,7 +61,7 @@ The section **Learning Center** helps citiwatts users to understand and apply th
 * EV-mobility
 * Simplified energy system analysis
 
-Here also training materials and case study reports are available. This section illustrates how different calculation module can be used to analyze different aspects of the energy system and different research questions.
+Here also training materials and case study reports are available. This section illustrates how different calculation modules can be used to analyse different aspects of the energy system and different research questions.
 
 This heat planning toolchain is depicted schematically below:
 
