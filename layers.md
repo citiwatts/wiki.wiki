@@ -32,13 +32,13 @@ title: "Layers"
 | SHARE OF GROSS FLOOR AREA - CONSTRUCTIONS BETWEEN 1975 AND 1990 | ghs_built_1990_100_share | construction_periods | [ghs_built_1990_100_share](https://gitlab.com/hotmaps/construction_periods/ghs_built_1990_100_share) |
 | SHARE OF GROSS FLOOR AREA - CONSTRUCTIONS BETWEEN 1990 AND 2000 | ghs_built_2000_100_share | construction_periods | [ghs_built_2000_100_share](https://gitlab.com/hotmaps/construction_periods/ghs_built_2000_100_share) |
 | SHARE OF GROSS FLOOR AREA - CONSTRUCTIONS BETWEEN 2000 AND 2014 | ghs_built_2014_100_share | construction_periods | [ghs_built_2014_100_share](https://gitlab.com/hotmaps/construction_periods/ghs_built_2014_100_share) |
-| **Industry                                                **| | | |
+| **Industry**| | | |
 | INDUSTRIAL SITES EMISSIONS    | industrial_database_emissions    || [industrial_sites_Industrial_Database](https://gitlab.com/hotmaps/industrial_sites/industrial_sites_Industrial_Database) |
 | INDUSTRIAL SITES EXCESS HEAT  | industrial_database_excess_heat  || [industrial_sites_Industrial_Database](https://gitlab.com/hotmaps/industrial_sites/industrial_sites_Industrial_Database) |
 | INDUSTRIAL SITES COMPANY NAME | industrial_database_compagnyname || [industrial_sites_Industrial_Database](https://gitlab.com/hotmaps/industrial_sites/industrial_sites_Industrial_Database) |
 | INDUSTRIAL SITES SUBSECTOR    | industrial_database_subsector    || [industrial_sites_Industrial_Database](https://gitlab.com/hotmaps/industrial_sites/industrial_sites_Industrial_Database) |
 | **Population**|
-| POPULATION TOTAL | population_type | pop_tot_curr_density | [pop_tot_curr_density](https://gitlab.com/hotmaps/pop_tot_curr_density) |
+| POPULATION TOTAL | pop_tot_curr_density  |  population_type| [pop_tot_curr_density](https://gitlab.com/hotmaps/pop_tot_curr_density) |
 | **Mobility**| | ||
 | MOTORIZATION RATE                    | motorization_rate_nuts2_view | |[motorization_rate_nuts2](https://gitlab.com/hotmaps/motorization_rate_nuts2)       |
 | EV DENSITY                           | default_ev_density           || [default_ev_density](https://gitlab.com/hotmaps/default_ev_density)                 |
