@@ -2,23 +2,6 @@
 title: "Develop CMs"
 ---
 
-* [1. Calculation Modules](#1-calculation-modules)
-* [2. Getting Started](#2-getting-started)
-    * [Run VisualizationTool locally](#run-visualizationtool-locally)
-    * [Adding a new CM](#adding-a-new-cm)
-* [3. Architecture](#3-architecture)
-    * [Important files for CM development:](#important-files-for-cm-development)
-    * [File structure](#file_structure)
-* [4. Signature and Inputs](#4-signature-and-inputs)
-    * [Signature fields](#signature-fields)
-    * [Inputs](#inputs)
-* [5. Outputs](#5-outputs)
-* [6. Logs](#6-logs)
-    * [Access Logs from local machine](#access-logs-from-local-machine-1)
-    * [Access Logs from development and production](#access-logs-from-development-and-production-1)
-* [7. Development guidelines \& Helper functions](#7-development-guidelines--helper-functions)
-* [8. Tests](#8-tests)
-
 ## 1. Calculation Modules
 
 A Calculation Module is a plug-in application that expends the Visualization Tool. They are used to perform calculations on georeferenced data.  
