@@ -238,7 +238,7 @@ A CM inputs are defined in the `INPUTS_CALCULATION_MODULE` constant.
 
 * **`input_type`**: the input is the graphical control element that the user needs in order to enter data. There are five possible inputs, see https://getuikit.com/docs/form for more information about the implementation of the frontend GUI.
 
-    * input: this is a textbox in which the user can enter a value
+    * input: this is a textbox in which the user can enter a value  
     ![image](https://github.com/user-attachments/assets/d0d60a67-b742-464d-9196-be1fdc17449d)
 
     * select: this is a drop down menu that allows the user to choose one value from a list  
@@ -253,7 +253,7 @@ A CM inputs are defined in the `INPUTS_CALCULATION_MODULE` constant.
     * range: this allows the user to set a value by moving an indicator  
     ![image](https://github.com/user-attachments/assets/b3444f61-5a96-4305-a244-d72aa1a1078b)
 
-* **`input_description`**: description put in the tooltip, can be empty
+* **`input_description`**: description put in the tooltip, can be empty  
 ![image](https://github.com/user-attachments/assets/95b3a039-6d99-4f3b-9e15-593d34d218e8)
 
 * **`input_parameter_name`**: input parameter name that the CM needs to retrieve for calculation
