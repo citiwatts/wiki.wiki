@@ -193,6 +193,7 @@ Different scales allowed: NUTS 0, NUTS 1, NUTS 2, NUTS 3, LAU 2, Hectare. Exampl
 
 ### `type_layer_needed`
 Raster layers needed to run the calculation module.
+
 * `name` : The name is shown above the input field in the frontend. If empty, description is taken instead as name.
 
 * `type` : raster layers required by the CM, this will appear as a dropdown selection in the frontend. If you put a type, all layers of this tye will be in the list. The available layers and type can be found in the [Layers](https://citiwatts.github.io/wiki/layers) page
@@ -220,6 +221,7 @@ Example:
 
 ### `type_vectors_needed`
 Vectors needed to run the calculation module.
+
 * `name` : The name is shown above the the input field in the frontend
 
 * `type` : layers required by the CM, this will appear as a dropdown selection in the frontend. If you put a type, all layers of this tye will be in the list. The available layers and type can be found in the [Layers](#layers) section
