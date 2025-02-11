@@ -733,12 +733,15 @@ Unit Tests run inside a container.
 From the CM root folder (containing `docker-compose.tests.yml` file), CM developers can run Unit Test with following command:
 `docker-compose -f docker-compose.tests.yml up --build --force-recreate`
 
-This output:
-
+![OK](https://github.com/user-attachments/assets/fb9ba9a7-f6bc-4ad4-bfd0-ec69da733834)
 
 In this case, `1` test has been run and `OK` statement confirm that everything ran correctly. 
 
-In case of errors, CM developers can be informed that `1` test has been run and it failed. Stack trace is provided to indicate in which file (i.e. `calculation_module.py`) and where (i.e. `line 46`) error happened. 
+In case of errors, CM developers are quickly informed that some tests have failed. 
+
+![KO](https://github.com/user-attachments/assets/5ae8e0ff-c715-46a4-9404-940cbbc3092d)
+
+Stack trace is provided to indicate in which file (i.e. `calculation_module.py`) and where (i.e. `line 46`) error happened. 
  
 ### Automated testing
 Unit Tests are run by our CI/CD infrastructure. The Jenkins file located in every CM root folder calls the `docker-compose -f docker-compose.tests.yml` command on every commit made in CM repository. 
