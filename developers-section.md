@@ -642,7 +642,106 @@ Once connected to the SFTP server, the user can view a folder by module calculat
 **[Go To Top](#top)**
 
 ## 8. Tests
-<b style="color: red;">@todo</b> 
+CM developers are encouraged to utilize Unit Tests to enhance the quality of their CM code. By identifying bugs early, ensuring expected functionality, and automating testing, Unit Tests streamline development. They also make refactoring safer, improve code structure, and simplify debugging.
+
+### Reminder
+A unit test checks the smallest testable parts of an application (units) in isolation to ensure they work correctly. It is typically automated and focuses on individual functions, methods, or classes.
+
+### Writing Unit Tests
+The `base_calculation_module` already contains a `/tests` folder with a `tests.py` file that must be completed for each CM.
+
+```python
+    class TestAPI(unittest.TestCase):
+        def setUp(self):
+            ...
+        
+        def tearDown(self):
+            ...
+        
+        def test_compute(self):
+            raster_file_path = 'tests/data/raster_for_test.tif'
+            # simulate copy from HTAPI to CM
+            save_path = UPLOAD_DIRECTORY+"/raster_for_test.tif"
+            copyfile(raster_file_path, save_path)
+
+            inputs_raster_selection = {}
+            inputs_parameter_selection = {}
+            inputs_vector_selection = {}
+            inputs_raster_selection["heat"]  = save_path
+            inputs_vector_selection["industrial_database_emissions"] = ''
+            inputs_parameter_selection["multiplication_factor"] = 2
+
+            # register the calculation module a
+            payload = {"inputs_raster_selection": inputs_raster_selection,
+                   "inputs_parameter_selection": inputs_parameter_selection,
+                   "inputs_vector_selection": inputs_vector_selection}
+
+            rv, json = self.client.post('computation-module/compute/', data=payload)
+
+            # Assert CM API has been called successfully
+            self.assertTrue(rv.status_code == 200)
+            ...
+```
+
+This file defines a class that subclasses `unittest.TestCase` and will be therefore discovered as Unit Test by the Python Unit Test Framework (**unittest**).
+
+The `test_compute(self)` method triggers the communication route of the CM API in order to call the `calculation()` method explicitly defined per CM in `/cm/app/api_v1/calculation_module.py`. Depending on the calculation implemented, appropriate inputs must be set accordingly: `inputs_raster_selection`, `inputs_parameter_selection`, `inputs_parameter_selection`, `inputs_vector_selection`.
+
+`self.assertTrue(rv.status_code == 200` asserts that the CM API has been called successfully.
+
+### Enhance Unit Tests
+More than only testing if the CM can be successfully called, CM developers are advised to deeply test their code.
+
+This can be first realized by verifying the results of the `calculation()` method.
+
+The last lines in `test_compute(self)` method assert that the calculated values correspond to the expected values. Each section of the results are compared individually:
+```python
+    # Assert result is correct
+    expected_result = {
+        'name': 'CM - Scale heat and cool density maps',
+	'indicator': [
+		{"unit": "GWh/yr", "name": "Heat density total multiplied by  2.0", "value": '14070.01'}
+	],
+	'graphics': [],
+	'vector_layers': [],
+	'raster_layers': [{"name": "layers of heat_density 2.0", "path": 'dummy_output.tif', "type": "heat", "layer": "heat_tot_curr_density"}]
+    }
+    result = json['result']
+    self.assertEqual(result['indicator'], expected_result['indicator'])
+    self.assertEqual(result['name'], expected_result['name'])
+    self.assertEqual(result['indicator'][0]['unit'], expected_result['indicator'][0]['unit'])
+    self.assertEqual(result['indicator'][0]['name'], expected_result['indicator'][0]['name'])
+    self.assertEqual(result['indicator'][0]['value'], expected_result['indicator'][0]['value'])
+    self.assertEqual(result['raster_layers'][0]['name'], expected_result['raster_layers'][0]['name'])
+    self.assertEqual(result['raster_layers'][0]['type'], expected_result['raster_layers'][0]['type'])
+    self.assertEqual(result['raster_layers'][0]['layer'], expected_result['raster_layers'][0]['layer'])
+``` 
+Comparisons rely on the given inputs, so testing multiple inputs is essential to cover a wide range of scenarios.
+
+
+### Cover different scenarios
+CM developers are encouraged to create multiple `test_*` methods in `tests.py` file to cover individually different scenarios. These scenarios can be identified as the edge cases that the CM must support.
+
+Additional `test_*` methods should verify that:
+* Results vary accordingly to the inputs provided
+* Outputs files correspond to the expectations (quantity, name, path, content, ...)
+* Exceptions should be raised when necessary (type, message, ...)
+
+### Run Unit Tests
+Unit Tests run inside a container.
+
+From the CM root folder (containing `docker-compose.tests.yml` file), CM developers can run Unit Test with following command:
+`docker-compose -f docker-compose.tests.yml up --build --force-recreate`
+
+This output:
+
+
+In this case, `1` test has been run and `OK` statement confirm that everything ran correctly. 
+
+In case of errors, CM developers can be informed that `1` test has been run and it failed. Stack trace is provided to indicate in which file (i.e. `calculation_module.py`) and where (i.e. `line 46`) error happened. 
+ 
+### Automated testing
+Unit Tests are run by our CI/CD infrastructure. The Jenkins file located in every CM root folder calls the `docker-compose -f docker-compose.tests.yml` command on every commit made in CM repository. 
 
 **[Go To Top](#top)**
 
