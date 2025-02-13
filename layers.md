@@ -18,39 +18,39 @@ title: "Layers"
 | Category/ DISPLAY NAME| technical name                     | Type                 | Link                                                                                                 |
 | --------------------------------------------------------------- | ------------------------ | -------------------- | ---------------------------------------------------------------------------------------------------- |
 |**Buildings**  |  |  | |
-| HEAT DENSITY TOTAL                                              | heat_tot_curr_density    | heat                 | [heat_tot_curr_density ](https://gitlab.com/hotmaps/heat/heat_tot_curr_density)                      |
-| HEAT DENSITY RESIDENTIAL SECTOR                                 | heat_res_curr_densit    | heat                 | [heat_res_curr_density ](https://gitlab.com/hotmaps/heat/heat_res_curr_density)                      |
-| HEAT DENSITY NON-RESIDENTIAL SECTOR                             | heat_nonres_curr_density | heat                 | [heat_nonres_curr_density ](https://gitlab.com/hotmaps/heat/heat_nonres_curr_density)                |
-| COOLING DENSITY TOTAL                                           | cool_tot_curr_density    | cooling              | [cool_tot_curr_density](https://gitlab.com/hotmaps/heat/cool_tot_curr_density)                       |
-| GROSS FLOOR AREA TOTAL                                          | gfa_tot_curr_density     | gross_floor_area     | [gfa_tot_curr_density](https://gitlab.com/hotmaps/gfa_tot_curr_density)                              |
-| GROSS FLOOR AREA RESIDENTIAL                                    | gfa_res_curr_density     | gross_floor_area     | [gfa_res_curr_density ](https://gitlab.com/hotmaps/gfa_res_curr_density)                             |
-| GROSS FLOOR AREA NON-RESIDENTIAL                                | gfa_nonres_curr_density  | gross_floor_area     | [gfa_nonres_curr_density](https://gitlab.com/hotmaps/gfa_nonres_curr_density)                        |
-| BUILDING VOLUMES TOTAL                                          | vol_tot_curr_density     | building_volumes     | [vol_tot_curr_density ](https://gitlab.com/hotmaps/vol_tot_curr_density)                             |
-| BUILDING VOLUMES RESIDENTIAL                                    | vol_res_curr_density     | building_volumes     | [vol_res_curr_density](https://gitlab.com/hotmaps/vol_res_curr_density)                              |
-| BUILDING VOLUMES NON-RESIDENTIAL                                | vol_nonres_curr_density  | building_volumes     | [vol_nonres_curr_density](https://gitlab.com/hotmaps/vol_nonres_curr_density)                        |
-| SHARE OF GROSS FLOOR AREA - CONSTRUCTIONS BEFORE 1975           | ghs_built_1975_100_share | construction_periods | [ghs_built_1975_100_share](https://gitlab.com/hotmaps/construction_periods/ghs_built_1975_100_share) |
-| SHARE OF GROSS FLOOR AREA - CONSTRUCTIONS BETWEEN 1975 AND 1990 | ghs_built_1990_100_share | construction_periods | [ghs_built_1990_100_share](https://gitlab.com/hotmaps/construction_periods/ghs_built_1990_100_share) |
-| SHARE OF GROSS FLOOR AREA - CONSTRUCTIONS BETWEEN 1990 AND 2000 | ghs_built_2000_100_share | construction_periods | [ghs_built_2000_100_share](https://gitlab.com/hotmaps/construction_periods/ghs_built_2000_100_share) |
-| SHARE OF GROSS FLOOR AREA - CONSTRUCTIONS BETWEEN 2000 AND 2014 | ghs_built_2014_100_share | construction_periods | [ghs_built_2014_100_share](https://gitlab.com/hotmaps/construction_periods/ghs_built_2014_100_share) |
+| HEAT DENSITY TOTAL                                              | heat_tot_curr_density    | heat                 | [heat_tot_curr_density ](https://gitlab.com/hotmaps/buildings/heat/heat_tot_curr_density)                      |
+| HEAT DENSITY RESIDENTIAL SECTOR                                 | heat_res_curr_densit    | heat                 | [heat_res_curr_density ](https://gitlab.com/hotmaps/buildings/heat/heat_res_curr_density)                      |
+| HEAT DENSITY NON-RESIDENTIAL SECTOR                             | heat_nonres_curr_density | heat                 | [heat_nonres_curr_density ](https://gitlab.com/hotmaps/buildings/heat/heat_nonres_curr_density)                |
+| COOLING DENSITY TOTAL                                           | cool_tot_curr_density    | cooling              | [cool_tot_curr_density](https://gitlab.com/hotmaps/buildings/heat/cool_tot_curr_density)                       |
+| GROSS FLOOR AREA TOTAL                                          | gfa_tot_curr_density     | gross_floor_area     | [gfa_tot_curr_density](https://gitlab.com/hotmaps/buildings/gfa_tot_curr_density)                              |
+| GROSS FLOOR AREA RESIDENTIAL                                    | gfa_res_curr_density     | gross_floor_area     | [gfa_res_curr_density ](https://gitlab.com/hotmaps/buildings/gfa_res_curr_density)                             |
+| GROSS FLOOR AREA NON-RESIDENTIAL                                | gfa_nonres_curr_density  | gross_floor_area     | [gfa_nonres_curr_density](https://gitlab.com/hotmaps/buildings/gfa_nonres_curr_density)                        |
+| BUILDING VOLUMES TOTAL                                          | vol_tot_curr_density     | building_volumes     | [vol_tot_curr_density ](https://gitlab.com/hotmaps/buildings/vol_tot_curr_density)                             |
+| BUILDING VOLUMES RESIDENTIAL                                    | vol_res_curr_density     | building_volumes     | [vol_res_curr_density](https://gitlab.com/hotmaps/buildings/vol_res_curr_density)                              |
+| BUILDING VOLUMES NON-RESIDENTIAL                                | vol_nonres_curr_density  | building_volumes     | [vol_nonres_curr_density](https://gitlab.com/hotmaps/buildings/vol_nonres_curr_density)                        |
+| SHARE OF GROSS FLOOR AREA - CONSTRUCTIONS BEFORE 1975           | ghs_built_1975_100_share | construction_periods | [ghs_built_1975_100_share](https://gitlab.com/hotmaps/buildings/construction_periods/ghs_built_1975_100_share) |
+| SHARE OF GROSS FLOOR AREA - CONSTRUCTIONS BETWEEN 1975 AND 1990 | ghs_built_1990_100_share | construction_periods | [ghs_built_1990_100_share](https://gitlab.com/hotmaps/buildings/construction_periods/ghs_built_1990_100_share) |
+| SHARE OF GROSS FLOOR AREA - CONSTRUCTIONS BETWEEN 1990 AND 2000 | ghs_built_2000_100_share | construction_periods | [ghs_built_2000_100_share](https://gitlab.com/hotmaps/buildings/construction_periods/ghs_built_2000_100_share) |
+| SHARE OF GROSS FLOOR AREA - CONSTRUCTIONS BETWEEN 2000 AND 2014 | ghs_built_2014_100_share | construction_periods | [ghs_built_2014_100_share](https://gitlab.com/hotmaps/buildings/construction_periods/ghs_built_2014_100_share) |
 | **Industry**| | | |
 | INDUSTRIAL SITES EMISSIONS    | industrial_database_emissions    || [industrial_sites_Industrial_Database](https://gitlab.com/hotmaps/industrial_sites/industrial_sites_Industrial_Database) |
 | INDUSTRIAL SITES EXCESS HEAT  | industrial_database_excess_heat  || [industrial_sites_Industrial_Database](https://gitlab.com/hotmaps/industrial_sites/industrial_sites_Industrial_Database) |
 | INDUSTRIAL SITES COMPANY NAME | industrial_database_compagnyname || [industrial_sites_Industrial_Database](https://gitlab.com/hotmaps/industrial_sites/industrial_sites_Industrial_Database) |
 | INDUSTRIAL SITES SUBSECTOR    | industrial_database_subsector    || [industrial_sites_Industrial_Database](https://gitlab.com/hotmaps/industrial_sites/industrial_sites_Industrial_Database) |
 | **Population**|
-| POPULATION TOTAL | pop_tot_curr_density  |  population_type| [pop_tot_curr_density](https://gitlab.com/hotmaps/pop_tot_curr_density) |
+| POPULATION TOTAL | pop_tot_curr_density  |  population_type| [pop_tot_curr_density](https://gitlab.com/hotmaps/population/pop_tot_curr_density) |
 | **Mobility**| | ||
-| MOTORIZATION RATE                    | motorization_rate_nuts2_view | |[motorization_rate_nuts2](https://gitlab.com/hotmaps/motorization_rate_nuts2)       |
-| EV DENSITY                           | default_ev_density           || [default_ev_density](https://gitlab.com/hotmaps/default_ev_density)                 |
-| CHARGING STATIONS DENSITY            | cs_density                   || [cs_density](https://gitlab.com/hotmaps/cs_density)                                 |
-| EUROSTAT CITIES ISOCHRONES           | rasterized_iso_urban         || [rasterized_iso_urban](https://gitlab.com/hotmaps/rasterized_iso_urban)             |
-| SMALLER CITIES ISOCHRONES            | rasterized_iso_rural         || [rasterized_iso_rural](https://gitlab.com/hotmaps/rasterized_iso_rural)             |
-| TRANSBORDER COMUTER RATIO            | rasterized_border            || [rasterized_border ](https://gitlab.com/hotmaps/rasterized_border)                  |
-| EUROSTAT CITIES ID                   | rasterized_urau              || [rasterized_urau ](https://gitlab.com/hotmaps/rasterized_urau)                      |
-| SMALLER CITIES ID                    | rasterized_urau_rural        || [rasterized_urau_rural](https://gitlab.com/hotmaps/rasterized_urau_rural)           |
-| WORKPLACES FROM OPENSTREETMAP        | work_osm                     || [work_osm](https://gitlab.com/hotmaps/work_osm)                                     |
-| WORKING AREAS FROM CORINE LAND COVER | filtered_corine_land_cover   || [filtered_corine_land_cover](https://gitlab.com/hotmaps/filtered_corine_land_cover) |
-| POINTS OF INTEREST                   | poi_osm                      || [poi_osm](https://gitlab.com/hotmaps/poi_osm)                                       |
+| MOTORIZATION RATE                    | motorization_rate_nuts2_view | |[motorization_rate_nuts2](https://gitlab.com/hotmaps/mobility/motorization_rate_nuts2)       |
+| EV DENSITY                           | default_ev_density           || [default_ev_density](https://gitlab.com/hotmaps/mobility/default_ev_density)                 |
+| CHARGING STATIONS DENSITY            | cs_density                   || [cs_density](https://gitlab.com/hotmaps/mobility/cs_density)                                 |
+| EUROSTAT CITIES ISOCHRONES           | rasterized_iso_urban         || [rasterized_iso_urban](https://gitlab.com/hotmaps/mobility/rasterized_iso_urban)             |
+| SMALLER CITIES ISOCHRONES            | rasterized_iso_rural         || [rasterized_iso_rural](https://gitlab.com/hotmaps/mobility/rasterized_iso_rural)             |
+| TRANSBORDER COMUTER RATIO            | rasterized_border            || [rasterized_border ](https://gitlab.com/hotmaps/mobility/rasterized_border)                  |
+| EUROSTAT CITIES ID                   | rasterized_urau              || [rasterized_urau ](https://gitlab.com/hotmaps/mobility/rasterized_urau)                      |
+| SMALLER CITIES ID                    | rasterized_urau_rural        || [rasterized_urau_rural](https://gitlab.com/hotmaps/mobility/rasterized_urau_rural)           |
+| WORKPLACES FROM OPENSTREETMAP        | work_osm                     || [work_osm](https://gitlab.com/hotmaps/mobility/work_osm)                                     |
+| WORKING AREAS FROM CORINE LAND COVER | filtered_corine_land_cover   || [filtered_corine_land_cover](https://gitlab.com/hotmaps/mobility/filtered_corine_land_cover) |
+| POINTS OF INTEREST                   | poi_osm                      || [poi_osm](https://gitlab.com/hotmaps/mobility/poi_osm)                                       |
 | **R.E.S. Potential**                            | || |
 | WASTE WATER TREATMENT PLANTS - POWER           | wwtp_power                                   || [WWTP](https://gitlab.com/hotmaps/potential/WWTP)                                                                                  |
 | WASTE WATER TREATMENT PLANTS - CAPACITY        | wwtp_capacity                                || [WWTP](https://gitlab.com/hotmaps/potential/WWTP)                                                                                  |
@@ -70,7 +70,7 @@ title: "Layers"
 | SOLAR RADIATION     | solar_radiation          || [climate_solar_radiation](https://gitlab.com/hotmaps/climate/climate_solar_radiation)           |
 | WIND SPEED          | output_wind_speed        || [climate_wind_speed](https://gitlab.com/hotmaps/climate/climate_wind_speed)                     |
 | **Electricity**| | ||
-| ELECTRICITY CO2 EMISSIONS - COUNTRY AVERAGE | yearly_co2_emission || [electricity_emissions_hourly](https://gitlab.com/hotmaps/load_electricity/electricity_emissions_hourly) |
+| ELECTRICITY CO2 EMISSIONS - COUNTRY AVERAGE | yearly_co2_emission || [electricity_emissions_hourly](https://gitlab.com/hotmaps/electricity/load_electricity/electricity_emissions_hourly) |
 
 **[Go To Top](#top)**
 
