@@ -30,12 +30,13 @@ To acces to the logs, see chapter [logs](#6-logs)
     ```sh
     $ (sudo) git submodule update --init --recursive
     ```
-    or
-    Go in calculation_modules folder and run
+    
+    or Go in calculation_modules folder and run
 
     ```sh
     (sudo) git clone <git_link_of_your_cm>
     ```
+    
     All link of CM can be found on the main [Readme](https://vlhtuleap.hevs.ch/plugins/git/git-eranet/Visualization_tool)
 
 **[Go To Top](#top)**
