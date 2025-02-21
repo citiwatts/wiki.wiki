@@ -765,9 +765,9 @@ Unit Tests are run by our CI/CD infrastructure. The Jenkins file located in ever
 **[Go To Top](#top)**
 
 ## Authors And Reviewers
-This page was written by the Hotmaps Team and namely by:
+This page was written by the citiwatts Team and namely by:
 
-[EASILab - HES-SO](https://www.hevs.ch/easilab): David Gianadda, Gwenaëlle Gustin, Jérémie Vanin
+[EASILab - HES-SO](https://www.hevs.ch/easilab): David Gianadda, Gwenaëlle Gustin, Jérémie Vanin, Alain Duc
 
 **[Go To Top](#top)**
 
