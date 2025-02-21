@@ -25,18 +25,18 @@ To acces to the logs, see chapter [logs](#6-logs)
 ### Adding a new CM
 1. Contact citiwatts@hevs.ch to create a new git for your CM. Please specify a name, a repo name (no space, lower case) and which [vlhtuleap](https://vlhtuleap.hevs.ch) accounts need access to it.
 1. HEVS team will duplicate base_calculation module, and adapt configuration to display it on [citiwatts.dev.hevs.ch](https://citiwattsdev.hevs.ch/map)
-1. Aftr validation le HEVS team, run in your Visualization_tool folder:
+1. After validation le HEVS team, run in your Visualization_tool folder:
+    
+    ```sh
+    $ (sudo) git submodule update --init --recursive
+    ```
+    or
+    Go in calculation_modules folder and run
 
-```sh
-$ (sudo) git submodule update --init --recursive
-```
-or
-Go in calculation_modules folder and run
-
-```sh
-(sudo) git clone <git_link_of_your_cm>
-```
-All link of CM can be found on the main [Readme](https://vlhtuleap.hevs.ch/plugins/git/git-eranet/Visualization_tool)
+    ```sh
+    (sudo) git clone <git_link_of_your_cm>
+    ```
+    All link of CM can be found on the main [Readme](https://vlhtuleap.hevs.ch/plugins/git/git-eranet/Visualization_tool)
 
 **[Go To Top](#top)**
 
