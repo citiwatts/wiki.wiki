@@ -52,6 +52,7 @@ title: "Layers Available"
 | WORKPLACES FROM OPENSTREETMAP        | work_osm                     || [work_osm](https://gitlab.com/hotmaps/mobility/work_osm)                                     |
 | WORKING AREAS FROM CORINE LAND COVER | filtered_corine_land_cover   || [filtered_corine_land_cover](https://gitlab.com/hotmaps/mobility/filtered_corine_land_cover) |
 | POINTS OF INTEREST                   | poi_osm                      || [poi_osm](https://gitlab.com/hotmaps/mobility/poi_osm)                                       |
+| VKT FROM GRAVITY MODEL               | half_gravity                 || [half_gravity](https://gitlab.com/hotmaps/mobility/half_gravity)                                       |
 | **R.E.S. Potential**                            | || |
 | WASTE WATER TREATMENT PLANTS - POWER           | wwtp_power                                   || [WWTP](https://gitlab.com/hotmaps/potential/WWTP)                                                                                  |
 | WASTE WATER TREATMENT PLANTS - CAPACITY        | wwtp_capacity                                || [WWTP](https://gitlab.com/hotmaps/potential/WWTP)                                                                                  |
