@@ -12,7 +12,7 @@ title: "Layers Available"
 
 **[Go To Top](#top)**
 
-## Avalaible layers
+## Available layers
 [Main layers repository is on Gitlab](https://gitlab.com/hotmaps)
 
 | Category/ DISPLAY NAME| technical name                     | Type                 | Link                                                                                                 |
@@ -73,6 +73,26 @@ title: "Layers Available"
 | WIND SPEED          | output_wind_speed        || [climate_wind_speed](https://gitlab.com/hotmaps/climate/climate_wind_speed)                     |
 | **Electricity**| | ||
 | ELECTRICITY CO2 EMISSIONS - COUNTRY AVERAGE | yearly_co2_emission || [electricity_emissions_hourly](https://gitlab.com/hotmaps/electricity/load_electricity/electricity_emissions_hourly) |
+
+**[Go To Top](#top)**  
+
+## Layers available on CoolLIFE only
+[Main CoolLIFE layers repository is on Gitlab](https://gitlab.com/eu_coollife/)
+
+| Category/ DISPLAY NAME| technical name                     | Type                 | Link                                                                                                 |
+| --------------------------------------------------------------- | ------------------------ | -------------------- | ---------------------------------------------------------------------------------------------------- |
+|**Buildings**  |  |  | |
+| COOLING NEED 2050 BASELINE                               | 2050_baseline                   | cooling | [2050_baseline](https://gitlab.com/eu_coollife/space_cooling_need_density_layers/2050_baseline) |
+| COOLING NEED 2050 MODERATE EFFICIENCY                    | 2050_moderate_efficiency        | cooling | [2050_moderate_efficiency](https://gitlab.com/eu_coollife/space_cooling_need_density_layers/2050_moderate_efficiency) |
+| COOLING NEED 2050 HIGH EFFICIENCY                        | 2050_high_efficiency            | cooling | [2050_high_efficiency](https://gitlab.com/eu_coollife/space_cooling_need_density_layers/2050_high_efficiency) |
+| COOLING NEED 2040 BASELINE                               | 2040_baseline                   | cooling | [2040_baseline](https://gitlab.com/eu_coollife/space_cooling_need_density_layers/2040_baseline) |
+| COOLING NEED 2040 MODERATE EFFICIENCY                    | 2040_moderate_efficiency        | cooling | [2040_moderate_efficiency](https://gitlab.com/eu_coollife/space_cooling_need_density_layers/2040_moderate_efficiency) |
+| COOLING NEED 2040 HIGH EFFICIENCY                        | 2040_high_efficiency            | cooling | [2040_high_efficiency](https://gitlab.com/eu_coollife/space_cooling_need_density_layers/2040_high_efficiency) |
+| COOLING NEED 2030 BASELINE                               | 2030_baseline                   | cooling | [2030_baseline](https://gitlab.com/eu_coollife/space_cooling_need_density_layers/2030_baseline) |
+| COOLING NEED 2030 MODERATE EFFICIENCY                    | 2030_moderate_efficiency        | cooling | [2030_moderate_efficiency](https://gitlab.com/eu_coollife/space_cooling_need_density_layers/2030_moderate_efficiency) |
+| COOLING NEED 2030 HIGH EFFICIENCY                        | 2030_high_efficiency            | cooling | [2030_high_efficiency](https://gitlab.com/eu_coollife/space_cooling_need_density_layers/2030_high_efficiency) |
+| COOLING NEED 2020 BASELINE                               | 2020_baseline                   | cooling | [2020_baseline](https://gitlab.com/eu_coollife/space_cooling_need_density_layers/2020_baseline) |
+
 
 **[Go To Top](#top)**
 
