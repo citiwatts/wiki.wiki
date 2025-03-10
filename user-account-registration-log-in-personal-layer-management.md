@@ -4,6 +4,37 @@ title: "User Account (Registration, Log-In, Personal Layer Management)"
 
 ## Introduction
 
+### Connect
+
+Here you can:
+
+- **Create an account**
+- **Log in to your account**
+- **Reset your password if you forgot it**
+- **Delete your account**
+
+---
+
+### Login
+
+After registering and activating your account, you should be able to log in with your email and password.
+
+![image.png](attachment:1bfb1768-112e-4c47-b32f-587b6b40916d:image.png)
+
+---
+
+### Register
+
+Here you can create an account for the citiwatts platform. After submitting the form, you will receive an email to activate your account. With your account, you will be able to save your progress.
+
+![image.png](attachment:11140bc5-c0e4-4adb-baab-dd2d29968c25:image.png)
+
+---
+
+### Recover
+
+If you ever forget your password, you can recover it under this menu. Please set a new password afterward.
+
 ### Sharing personal layers
 
 The sharing layer functionality allows users to upload, share, and manage personal layers within the platform. Users can update shared layers as needed.
