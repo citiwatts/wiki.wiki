@@ -19,7 +19,7 @@ Here you can:
 
 After registering and activating your account, you should be able to log in with your email and password.
 
-![image.png](attachment:1bfb1768-112e-4c47-b32f-587b6b40916d:image.png)
+![image](https://github.com/user-attachments/assets/dbea9385-3b21-4173-b516-884282810e8b)
 
 ---
 
@@ -27,7 +27,7 @@ After registering and activating your account, you should be able to log in with
 
 Here you can create an account for the citiwatts platform. After submitting the form, you will receive an email to activate your account. With your account, you will be able to save your progress.
 
-![image.png](attachment:11140bc5-c0e4-4adb-baab-dd2d29968c25:image.png)
+![image](https://github.com/user-attachments/assets/bd06e944-b931-4907-9270-d582863c54ce)
 
 ---
 
