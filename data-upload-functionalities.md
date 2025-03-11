@@ -35,6 +35,4 @@ The Hotmaps team
 
 **[Go To Top](#top)**
 
-**[Go To Top](#top)**
-
 
