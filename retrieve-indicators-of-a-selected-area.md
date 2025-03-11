@@ -24,7 +24,7 @@ On the other hand, raster layers are aggregated and disaggregated "arbitrarily"*
 **[Go To Top](#top)**
 
 ## How To Cite
-The citiwatts and Hotmaps teams, in citiwatts wiki, User account (2025)
+The citiwatts and Hotmaps teams, in citiwatts wiki, Retrieve indicators of a selected area (2025)
 
 **[Go To Top](#top)**
 
