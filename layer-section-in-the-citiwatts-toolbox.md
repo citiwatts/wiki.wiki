@@ -15,6 +15,14 @@ Click on any layer to view it on the map.
 ![image](https://github.com/user-attachments/assets/af6058d0-3d18-4d9a-881f-206ef85a3994)
 
 
+Each layer has a set of tools as shown below
+
+![image](https://github.com/user-attachments/assets/f793e9a9-316a-4ad8-954e-5a7cff9331f1)
+
+* View the legend
+* View the repository information
+* Download the dataset
+* Download the dataset for selection on map
 ---
 
 ### 📊 Show Result
