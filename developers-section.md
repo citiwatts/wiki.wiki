@@ -518,11 +518,24 @@ array of raster layers
 
 * **`name` (string):** name to be displayed on the frontend
 * **`path` (string):** path generated for the geotif file
-* **`type` (string):** type of the layer generated for symbology (legend). If set as custom, `symboloby` must be defined. This case is usefull for dynamic legend.
-* **`symbology`:** <b style="color: red;">@todo describe </b>
+* **`type` (string):** type of the layer generated for symbology (legend). If set as `custom`, `symbology` must be defined. This case is useful for dynamic legend.
+* **`symbology`:** legend used for a layer of type `custom`, the symbology defines how the layer will be displayed in the frontend. It only is applied if the type is `custom`
+``` 
+"type": "custom",
+"symbology": [
+  {"red": 254, "green": 237, "blue": 222, "opacity": 0, "value": "1", "label": "1 kWh/ha"},
+  {"red": 253, "green": 208, "blue": 162, "opacity": 0.8, "value": "100", "label": "100 kWh/ha"},
+  {"red": 253, "green": 174, "blue": 107, "opacity": 0.8, "value": "200", "label": "200 kWh/ha"},
+  {"red": 253, "green": 141, "blue": 60, "opacity": 0.8, "value": "400", "label": "400 kWh/ha"},
+  {"red": 230, "green": 85, "blue": 13, "opacity": 0.8, "value": "600", "label": "600 kWh/ha"},
+  {"red": 166, "green": 54, "blue": 3, "opacity": 0.8, "value": "800", "label": "800 kWh/ha"}
+]
+```
+
+
 * **`layer` (string):** type of the layer generated (for toolchaining in CM)
 
-  In order to generate a path, developers should use the function _generate_output_file_tif()_, which needs the output directory as an argument. This function should be imported to the `calculation_module.py`. The path must be generated on the first lines of _calculation()_ function found in `calculation_module.py`. This funciton For example:
+  In order to generate a path, developers should use the function _generate_output_file_tif()_, which needs the output directory as an argument. This function should be imported to the `calculation_module.py`. The path must be generated on the first lines of _calculation()_ function found in `calculation_module.py`. This function For example:
 
 ```python
     output_tif_1 = generate_output_file_tif(output_directory)
