@@ -83,17 +83,16 @@ The sharing layer functionality allows users to upload, share, and manage person
 - Users can change a layer from `Private` to `Shared` and vice versa by adding or removing email addresses.
 - The system tracks disk space usage for uploaded layers.
 
-**[Go To Top](#top)**
-
-## References
 
 **[Go To Top](#top)**
 
 ## How To Cite
+The citiwatts and Hotmaps teams, in citiwatts wiki, User account registration (2025)
 
 **[Go To Top](#top)**
 
 ## Authors And Reviewers
+The citiwatts and Hotmaps teams
 
 **[Go To Top](#top)**
 
