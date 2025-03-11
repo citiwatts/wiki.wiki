@@ -23,7 +23,8 @@ The Hotmaps team, in citiwatts wiki, Data upload functionalities (2025)
 **[Go To Top](#top)**
 
 ## Authors And Reviewers
-The Hotmaps team
+Written by The Hotmaps team and namely by: 
+([HES-SO](https://www.hevs.ch/)) Daniel Hunacek and Lucien Zuber 
 
 **[Go To Top](#top)**
 
