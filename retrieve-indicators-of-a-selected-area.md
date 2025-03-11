@@ -9,9 +9,9 @@ Depending on the layers and region you selected, indicators for your configurati
 ![image](https://github.com/user-attachments/assets/20ad9c6b-3902-452b-b35d-453206f2fec6)
 
 
-In the following, we look at the indicators that are displayed for raster and vector layers.
+In the following, we look at the indicators that are displayed for raster layers.
 
-Indicators for raster layers
+##### Indicators for raster layers
 The indicators on raster layers are different from vector layers. With different, we mean in terms of aggregation and disaggregation. This different behaviour comes from territorial resolutions.
 
 Raster Layers have generally a much higher resolution whereas vector layers have only attributes at points or polygons.
