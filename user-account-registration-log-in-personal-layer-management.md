@@ -87,12 +87,12 @@ The sharing layer functionality allows users to upload, share, and manage person
 **[Go To Top](#top)**
 
 ## How To Cite
-The citiwatts and Hotmaps teams, in citiwatts wiki, User account (2025)
+The citiwatts team, in citiwatts wiki, User account (2025)
 
 **[Go To Top](#top)**
 
 ## Authors And Reviewers
-The citiwatts and Hotmaps teams
+The citiwatts team
 
 **[Go To Top](#top)**
 
