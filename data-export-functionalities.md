@@ -26,7 +26,8 @@ The Hotmaps team, in citiwatts wiki, Data export functionalities (2025)
 **[Go To Top](#top)**
 
 ## Authors And Reviewers
-The Hotmaps teams
+Written by The Hotmaps team and namely by: 
+([HES-SO](https://www.hevs.ch/)) Daniel Hunacek and Lucien Zuber 
 
 **[Go To Top](#top)**
 
