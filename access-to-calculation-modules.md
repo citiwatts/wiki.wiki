@@ -20,7 +20,8 @@ Steps:
 ![image](https://github.com/user-attachments/assets/5df41780-264f-4259-8382-7177ad38cffe)
 
 
-Structure of a calculation module
+### Structure of a calculation module
+
 The picture below shows the structure of a calculation module
 
 ![image](https://github.com/user-attachments/assets/ad317399-8b5a-49c2-9dca-1cc93098f47c)
