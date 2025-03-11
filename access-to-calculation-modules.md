@@ -33,15 +33,13 @@ The picture below shows the structure of a calculation module
 
 **[Go To Top](#top)**
 
-## References
-
-**[Go To Top](#top)**
-
 ## How To Cite
+The citiwatts and Hotmaps teams, in citiwatts wiki, Access to calculation modules (2025)
 
 **[Go To Top](#top)**
 
 ## Authors And Reviewers
+The citiwatts and Hotmaps teams
 
 **[Go To Top](#top)**
 
@@ -50,8 +48,6 @@ The picture below shows the structure of a calculation module
 **[Go To Top](#top)**
 
 ## Acknowledgement
-
-**[Go To Top](#top)**
 
 **[Go To Top](#top)**
 
