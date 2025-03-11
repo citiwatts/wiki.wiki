@@ -31,7 +31,7 @@ Depending on the selected layers and region, results are shown in a sidebar on t
 
 ---
 ## How To Cite
-The citiwatts and Hotmaps teams, in citiwatts wiki, User account (2025)
+The citiwatts and Hotmaps teams, in citiwatts wiki, Layer section in the citiwatts toolbox (2025)
 
 **[Go To Top](#top)**
 ## Authors And Reviewers
