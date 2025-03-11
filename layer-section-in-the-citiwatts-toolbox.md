@@ -30,16 +30,12 @@ Each layer has a set of tools as shown below
 Depending on the selected layers and region, results are shown in a sidebar on the right side of your screen.
 
 ---
-
-## References
-
-**[Go To Top](#top)**
-
 ## How To Cite
+The citiwatts and Hotmaps teams, in citiwatts wiki, User account (2025)
 
 **[Go To Top](#top)**
-
 ## Authors And Reviewers
+The citiwatts and Hotmaps teams
 
 **[Go To Top](#top)**
 
