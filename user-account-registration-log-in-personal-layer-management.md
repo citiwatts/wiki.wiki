@@ -92,7 +92,8 @@ The citiwatts team, in citiwatts wiki, User account (2025)
 **[Go To Top](#top)**
 
 ## Authors And Reviewers
-The citiwatts team
+Written by the citiwatts team and namely by:
+[EASILab - HES-SO](https://www.hevs.ch/easilab) Marie-Esther Mabillard
 
 **[Go To Top](#top)**
 
