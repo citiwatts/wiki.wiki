@@ -38,11 +38,12 @@ Simon Pezzutto, Stefano Zambotti, Silvia Croce, Pietro Zambelli, Giulia Garegnan
 **[Go To Top](#top)**
 
 ## How To Cite
-
+The citiwatts and Hotmaps teams, in citiwatts wiki, User account (2025)
 
 **[Go To Top](#top)**
 
 ## Authors And Reviewers
+The citiwatts and Hotmaps teams
 
 **[Go To Top](#top)**
 
