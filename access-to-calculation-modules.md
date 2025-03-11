@@ -39,7 +39,10 @@ The citiwatts and Hotmaps teams, in citiwatts wiki, Access to calculation module
 **[Go To Top](#top)**
 
 ## Authors And Reviewers
-The citiwatts and Hotmaps teams
+Written by the citiwatts and Hotmaps teams and namely by:
+
+[EASILab - HES-SO](https://www.hevs.ch/easilab) Marie-Esther Mabillard
+[EEG - TU Wien](https://eeg.tuwien.ac.at/) Jeton Hasani
 
 **[Go To Top](#top)**
 
