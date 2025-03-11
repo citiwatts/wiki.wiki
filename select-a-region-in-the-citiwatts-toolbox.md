@@ -8,7 +8,7 @@ There are two ways to select a region in the Hotmaps toolbox: 1. selection by th
 
 With the [radio buttons](https://wiki.hotmaps.eu/en/Select-a-region-in-the-Hotmaps-toolbox#fig1) at the right of your screen, you can choose the territorial scale that you want to analyze (NUTS regions, [LAU (Local Administrative Units](https://ec.europa.eu/eurostat/web/nuts/local-administrative-units) or hectare level)
 
-radio_buttons_png
+![image](https://github.com/user-attachments/assets/6b3bf1fb-19d3-494e-85dc-1661f1b6942c)
 
 ### Selection Tools
 
