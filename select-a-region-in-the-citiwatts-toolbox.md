@@ -4,7 +4,6 @@ title: "Select A Region In The Citiwatts Toolbox"
 
 ## Introduction
 
-
 ### Selection Tools
 
 By pressing this button, the selection tools will appear on the left side of your screen.
