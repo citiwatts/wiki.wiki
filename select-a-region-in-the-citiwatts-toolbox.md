@@ -20,9 +20,9 @@ By pressing this button, the selection tools will appear on the left side of you
 
 ![image](https://github.com/user-attachments/assets/39b4ecb8-461f-45dd-a138-c47d58604719)
 
-- **Create a custom square region**
-- **Create a custom circle region**
-- **Create a custom polygon region**
+- **Create a square region**: selects all areas inside the square, depending on which nuts or lau is selected
+- **Create a circle region**:  selects all areas inside the circle, depending on which nuts or lau is selected
+- **Create a polygon region**: selects all areas inside the polygon, depending on which nuts or lau is selected
 - **Upload a GeoJSON object to use a custom area selection**
 - **Displays the number of selected regions**
 - **Shows the overall surface area of the selected region**
