@@ -4,6 +4,12 @@ title: "Select A Region In The Citiwatts Toolbox"
 
 ## Introduction
 
+There are two ways to select a region in the Hotmaps toolbox: 1. selection by the [NUTS classification (Nomenclature of territorial units for statistics))](https://ec.europa.eu/eurostat/web/nuts/background) 2. custom hectare selection
+
+With the [radio buttons](https://wiki.hotmaps.eu/en/Select-a-region-in-the-Hotmaps-toolbox#fig1) at the right of your screen, you can choose the territorial scale that you want to analyze (NUTS regions, [LAU (Local Administrative Units](https://ec.europa.eu/eurostat/web/nuts/local-administrative-units) or hectare level)
+
+radio_buttons_png
+
 ### Selection Tools
 
 By pressing this button, the selection tools will appear on the left side of your screen.
