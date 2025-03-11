@@ -2,6 +2,8 @@
 title: "Introduction To User Interface"
 ---
 
+***
+
 ## Introduction
 Once the citiwatts platform is opened, the disclaimer page is shown. Besides the disclaimer message, additional information regarding supported browsers, the objectives of the citiwatts project, the link to the Citiwatts project website, and the data repositories is provided.
 
@@ -50,17 +52,16 @@ You can choose the **territorial scale** that you want to analyze (regional or h
 - 🔍 **Zoom in and out of the map**
 - 🏙️ **Show regional boundaries to select specific regions**
 
-**[Go To Top](#top)**
-
-## References
 
 **[Go To Top](#top)**
 
 ## How To Cite
+The citiwatts and Hotmaps teams, in citiwatts wiki, Introduction to user interface (2025)
 
 **[Go To Top](#top)**
 
 ## Authors And Reviewers
+The citiwatts and Hotmaps teams
 
 **[Go To Top](#top)**
 
@@ -72,5 +73,4 @@ You can choose the **territorial scale** that you want to analyze (regional or h
 
 **[Go To Top](#top)**
 
-**[Go To Top](#top)**
-
+***
