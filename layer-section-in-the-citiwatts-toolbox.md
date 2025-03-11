@@ -25,7 +25,7 @@ Each layer has a set of tools as shown below
 * Download the dataset for selection on map
 ---
 
-### 📊 Show Result
+### Show Result
 
 Depending on the selected layers and region, results are shown in a sidebar on the right side of your screen.
 
