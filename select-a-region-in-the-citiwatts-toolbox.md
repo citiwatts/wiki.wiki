@@ -34,7 +34,7 @@ By pressing this button, the selection tools will appear on the left side of you
 **[Go To Top](#top)**
 
 ## How To Cite
-The citiwatts and Hotmaps teams, in citiwatts wiki, User account (2025)
+The citiwatts and Hotmaps teams, in citiwatts wiki, Select a region in the citiwatts toolbox (2025)
 
 **[Go To Top](#top)**
 
