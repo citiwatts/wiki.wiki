@@ -480,8 +480,8 @@ Array of graphs, each item in the array is contains the neccessary data to produ
 
 * **`name` (string):** Should include "shapefile", name to be displayed on the frontend
 * **`path` (string):** path generated for the geotif file
-* **`type` (string):** type of the layer generated for symbology (legend). If set as custom, `symboloby` must be defined. This case is usefull for dynamic legend.
-* **`symbology`:** <b style="color: red;">@todo describe </b>
+* **`type` (string):** type of the layer generated for symbology (legend). If set as custom, `symbology` must be defined. This case is useful for dynamic legend.
+* **`symbology` (array):** legend used for a layer of type `custom`, the symbology defines how the layer will be displayed in the frontend. It only is applied if the type is `custom`. The symbology should contain at least two elements including a case for the value 0, to avoid unwanted visual artifacts.
 
 ```python
 [
@@ -519,7 +519,7 @@ array of raster layers
 * **`name` (string):** name to be displayed on the frontend
 * **`path` (string):** path generated for the geotif file
 * **`type` (string):** type of the layer generated for symbology (legend). If set as `custom`, `symbology` must be defined. This case is useful for dynamic legend.
-* **`symbology`:** legend used for a layer of type `custom`, the symbology defines how the layer will be displayed in the frontend. It only is applied if the type is `custom`
+* **`symbology` (array):** legend used for a layer of type `custom`, the symbology defines how the layer will be displayed in the frontend. It only is applied if the type is `custom`. The symbology should contain at least two elements including a case for the value 0, to avoid unwanted visual artifacts.
 ``` 
 "type": "custom",
 "symbology": [
