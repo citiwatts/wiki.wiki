@@ -481,7 +481,7 @@ Array of graphs, each item in the array is contains the neccessary data to produ
 * **`name` (string):** Should include "shapefile", name to be displayed on the frontend
 * **`path` (string):** path generated for the geotif file
 * **`type` (string):** type of the layer generated for symbology (legend). If set as custom, `symbology` must be defined. This case is useful for dynamic legend.
-* **`symbology` (array):** legend used for a layer of type `custom`, the symbology defines how the layer will be displayed in the frontend. It only is applied if the type is `custom`. The symbology should contain at least two elements including a case for the value 0, to avoid unwanted visual artifacts.
+* **`symbology` (array):** legend used for a layer of type `custom`, the symbology defines how the layer will be displayed in the frontend. It only is applied if the type is `custom`. The symbology should contain at least two elements including a case for the value 0 (or the lowest value that should not show on the map), and an opacity of 0, to avoid unwanted visual artifacts.
 
 ```python
 [
@@ -519,7 +519,7 @@ array of raster layers
 * **`name` (string):** name to be displayed on the frontend
 * **`path` (string):** path generated for the geotif file
 * **`type` (string):** type of the layer generated for symbology (legend). If set as `custom`, `symbology` must be defined. This case is useful for dynamic legend.
-* **`symbology` (array):** legend used for a layer of type `custom`, the symbology defines how the layer will be displayed in the frontend. It only is applied if the type is `custom`. The symbology should contain at least two elements including a case for the value 0, to avoid unwanted visual artifacts.
+* **`symbology` (array):** legend used for a layer of type `custom`, the symbology defines how the layer will be displayed in the frontend. It only is applied if the type is `custom`. The symbology should contain at least two elements including a case for the value 0 (or the lowest value that should not show on the map), and an opacity of 0, to avoid unwanted visual artifacts.
 ``` 
 "type": "custom",
 "symbology": [
