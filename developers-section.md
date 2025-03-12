@@ -440,7 +440,7 @@ Array of graphs, each item in the array is contains the neccessary data to produ
 
 * **`options`:** options available to handle the charts, learn more at https://www.chartjs.org/docs/latest/charts/line.html, /!\ chartjs example are in JavaScript and should be adapted to Python syntax
 
-  <b>All chart types and code example in page [charts CMs](https://citiwatts.github.io/wiki/cms-charts/)</b>  
+  <b>All chart types and code example in page [Example of Charts](https://citiwatts.github.io/wiki/example-of-charts/)</b>  
   Basic implementation :
 
 ```python
