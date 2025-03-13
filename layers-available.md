@@ -44,11 +44,11 @@ title: "Layers Available"
 | MOTORIZATION RATE                    | motorization_rate_nuts2_view | |[motorization_rate_nuts2](https://gitlab.com/hotmaps/mobility/motorization_rate_nuts2)       |
 | EV DENSITY                           | default_ev_density           || [default_ev_density](https://gitlab.com/hotmaps/mobility/default_ev_density)                 |
 | CHARGING STATIONS DENSITY            | cs_density                   || [cs_density](https://gitlab.com/hotmaps/mobility/cs_density)                                 |
-| EUROSTAT CITIES ISOCHRONES           | rasterized_iso_urban         |vkt| [rasterized_iso_urban](https://gitlab.com/hotmaps/mobility/rasterized_iso_urban)             |
-| SMALLER CITIES ISOCHRONES            | rasterized_iso_rural         |vkt| [rasterized_iso_rural](https://gitlab.com/hotmaps/mobility/rasterized_iso_rural)             |
+| EUROSTAT CITIES ISODISTANCES         | rasterized_iso_urban         |vkt| [rasterized_iso_urban](https://gitlab.com/hotmaps/mobility/rasterized_iso_urban)             |
+| ADDITIONAL CITIES ISODISTANCES       | rasterized_iso_rural         |vkt| [rasterized_iso_rural](https://gitlab.com/hotmaps/mobility/rasterized_iso_rural)             |
 | TRANSBORDER COMUTER RATIO            | rasterized_border            || [rasterized_border ](https://gitlab.com/hotmaps/mobility/rasterized_border)                  |
 | EUROSTAT CITIES ID                   | rasterized_urau              || [rasterized_urau ](https://gitlab.com/hotmaps/mobility/rasterized_urau)                      |
-| SMALLER CITIES ID                    | rasterized_urau_rural        || [rasterized_urau_rural](https://gitlab.com/hotmaps/mobility/rasterized_urau_rural)           |
+| ADDITIONAL CITIES ID                    | rasterized_urau_rural        || [rasterized_urau_rural](https://gitlab.com/hotmaps/mobility/rasterized_urau_rural)           |
 | WORKPLACES FROM OPENSTREETMAP        | work_osm                     || [work_osm](https://gitlab.com/hotmaps/mobility/work_osm)                                     |
 | WORKING AREAS FROM CORINE LAND COVER | filtered_corine_land_cover   || [filtered_corine_land_cover](https://gitlab.com/hotmaps/mobility/filtered_corine_land_cover) |
 | POINTS OF INTEREST                   | poi_osm                      || [poi_osm](https://gitlab.com/hotmaps/mobility/poi_osm)                                       |
