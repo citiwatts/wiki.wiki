@@ -2,21 +2,38 @@
 title: "Platform release notes"
 ---
 
-## Table of content
-- [Release 2.2 - 28.11.2024](#release-22---28112024)
-    - [New functionalities](#new-functionalities)
-        - [Calculation modules:](#calculation-modules)
-        - [User experience improvements:](#user-experience-improvements)
-       - [New calculation modules:](#new-calculation-modules)
-    - [Bug fixes](#bug-fixes)
-- [Release 2.1 - 05.06.2024](#release-21---05062024)
-    - [New functionalities:](#new-functionalities-1)
-        - [User experience improvements:](#user-experience-improvements-1)
-        - [New calculation modules:](#new-calculation-modules-1)
-    - [Bug fixes](#bug-fixes-1)
-
 ## Release 2.3 - 20.03.2023
-[Available by Friday 21.03 at the latest]
+
+### New:
+- Sharing layer with selected email
+- New layers of population
+- New layer VKT form gravity model in mobility section
+- Possibility of returning csv or zip files via CM in addition to the results displayed
+- More charts options in calculation modules (CM)
+- Custom legends or no legend allowed for CM layer
+- Popup message before production release
+- Upload of personal geojson layer
+- Button to access to the website: https://project.citiwatts.eu/
+- Wiki link updated: https://citiwatts.github.io/wiki/welcome-page/
+
+### User experience improvements:
+- Tooltip showing the available CMS scales
+- Improve list of layer when imploading a file
+- Order of calculation module
+- The data for a point of a personal layer of type industrial (excess heat, subsector and emissions) can be viewed by clicking on the map 
+![image](https://github.com/user-attachments/assets/efd1feed-36ee-4934-aa7f-3df27f5b14d6)
+
+### Bug fixes:
+- Upload of geojson file at hectare level to select area on the map
+- Surface calculation redesigned for greater precision
+- Slider default value in calculation module
+- Column name when exporting result of layer
+- List of snapshot on small screen
+- Fix unit and value of mobility layers
+
+### Calculation modules:
+- Add CM District Heating Temperature Level
+- Remove unused CM vehicule stock at NUTS2
 
 ## Release 2.2 - 28.11.2024
 
@@ -49,7 +66,7 @@ title: "Platform release notes"
   - EnergyPLAN
   - District cooling
 
-### Bug fixes
+### Bug fixes:
 
 - Region in Denmark in LAU2
 - Blurred layers: increased zoom level for calculation modules and personal layers
