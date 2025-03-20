@@ -36,6 +36,10 @@ title: "Platform release notes"
 - Add CM District Heating Temperature Level
 - Remove unused CM vehicule stock at NUTS2
 
+**[Go To Top](#top)**
+
+***
+
 ## Release 2.2 - 28.11.2024
 
 ### New functionalities
@@ -74,6 +78,8 @@ title: "Platform release notes"
 - CM working at hectare level selection
 
 **[Go To Top](#top)**
+
+***
 
 ## Release 2.1 - 05.06.2024
 
