@@ -4,16 +4,19 @@ title: "Platform release notes"
 
 ## Table of content
 - [Release 2.2 - 28.11.2024](#release-22---28112024)
-   - [New functionalities](#new-functionalities)
-      - [Calculation modules:](#calculation-modules)
-      - [User experience improvements:](#user-experience-improvements)
-      - [New calculation modules:](#new-calculation-modules)
-   - [Bug fixes](#bug-fixes)
+    - [New functionalities](#new-functionalities)
+        - [Calculation modules:](#calculation-modules)
+        - [User experience improvements:](#user-experience-improvements)
+       - [New calculation modules:](#new-calculation-modules)
+    - [Bug fixes](#bug-fixes)
 - [Release 2.1 - 05.06.2024](#release-21---05062024)
-   - [New functionalities:](#new-functionalities-1)
-      - [User experience improvements:](#user-experience-improvements-1)
-      - [New calculation modules:](#new-calculation-modules-1)
-   - [Bug fixes](#bug-fixes-1)
+    - [New functionalities:](#new-functionalities-1)
+        - [User experience improvements:](#user-experience-improvements-1)
+        - [New calculation modules:](#new-calculation-modules-1)
+    - [Bug fixes](#bug-fixes-1)
+
+## Release 2.3 - 20.03.2023
+[Available by Friday 21.03 at the latest]
 
 ## Release 2.2 - 28.11.2024
 
