@@ -21,6 +21,7 @@ title: "Platform release notes"
 - Improve list of layer when imploading a file
 - Order of calculation module
 - The data for a point of a personal layer of type industrial (excess heat, subsector and emissions) can be viewed by clicking on the map 
+
 ![image](https://github.com/user-attachments/assets/efd1feed-36ee-4934-aa7f-3df27f5b14d6)
 
 ### Bug fixes:
