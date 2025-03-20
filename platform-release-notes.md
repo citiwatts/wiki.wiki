@@ -2,6 +2,8 @@
 title: "Platform release notes"
 ---
 
+CM = calculations modules 
+
 ## Release 2.3 - 20.03.2023
 
 ### New:
@@ -9,7 +11,7 @@ title: "Platform release notes"
 - New layers of population
 - New layer VKT form gravity model in mobility section
 - Possibility of returning csv or zip files via CM in addition to the results displayed
-- More charts options in calculation modules (CM)
+- More charts options in CM
 - Custom legends or no legend allowed for CM layer
 - Popup message before production release
 - Upload of personal geojson layer
