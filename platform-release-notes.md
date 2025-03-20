@@ -20,7 +20,7 @@ CM = calculations modules
 
 ### User experience improvements:
 - Tooltip showing the available CMS scales
-- Improve list of layer when imploading a file
+- Improve list of layer when uploading a file
 - Order of calculation module
 - The data for a point of a personal layer of type industrial (excess heat, subsector and emissions) can be viewed by clicking on the map 
 
