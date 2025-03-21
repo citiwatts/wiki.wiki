@@ -148,6 +148,34 @@ Specific details on the methodology will soon be made available in a peer-review
 <a name="fig-cm_dc_lau_2"></a> 
 <img src="https://github.com/coollife-project/wiki/raw/main/assets/Figure_CM_DC_1.PNG">
 
+
+***Figure CM - District Cooling Selection of basic input parameters***
+
+<a name="fig-cm_dc_basic_input_1"></a> 
+<img src="https://github.com/coollife-project/wiki/raw/main/assets/Figure_CM_DC_2.PNG">
+
+***Figure CM - District Cooling Selection of advanced input parameters***
+
+<a name="fig-cm_dc_advanced_inputs"></a> 
+<img src="https://github.com/coollife-project/wiki/raw/main/assets/Figure_CM_DC_3.PNG">
+
+***Figure CM - District Cooling Selection of layers***
+
+<a name="fig-cm_dc_layers"></a> 
+<img src="https://github.com/coollife-project/wiki/raw/main/assets/Figure_CM_DC_4.PNG">
+
+
+***Figure CM - District Cooling Run CM***
+
+<a name="fig-cm_dc_run_cm"></a> 
+<img src="https://github.com/coollife-project/wiki/raw/main/assets/Figure_CM_DC_5.PNG">
+
+***Figure CM - District Cooling Results***
+
+<a name="fig-cm_dc_results"></a> 
+<img src="https://github.com/coollife-project/wiki/raw/main/assets/Figure_CM_DC_6.PNG">
+
+
 **[Go To Top](#top)**
 
 ## References
