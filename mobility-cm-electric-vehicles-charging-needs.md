@@ -206,7 +206,7 @@ $VKT^{commut}_k$ = $r^{city}_k$ $\times$ $2d^{city}_k$ + $r^{border}_k$ $\times$
 If the pixel is located in two commuting areas, one of a major city $city_1$ and one of a small city $city_2$, the term $r^{city}_k \times 2d^{city}_k$ becomes :
 
 
-$\alpha$ $\times$ $r^{city1}_k$ $\times$ $2d^{city1}_k$ + (1-$\alpha$) $\times$ $r^{city2}_k$ $\times$ $2d^{city2}_k$
+$\alpha$ $\times$ $r^{city1}_k$ $\times$ $2d^{city1}_k$ + (1- $\alpha$ ) $\times$ $r^{city2}_k$ $\times$ $2d^{city2}_k$
 
 
 with $\alpha$ the ratio of commuters who go to the major city while living in a small city commuting area (basic input 6).
@@ -244,7 +244,7 @@ Until this step, the charging needs are in the ‘home’ pixel of the car.
 By default, the charging needs are allocated at the address of registration of the cars. All the charging needs that are not included in the parameters for charging at work, home-office and POIs, (inputs 2, 3 and 4) are considered to be at home, so tat the total reach 100%. The rate of people charging at home is:
 
 
-$\beta_{home}$ = 1-$\beta_{work}$ -$\beta_{homeoffice}$ - $\beta_{POI}$
+$\beta_{home}$ = 1- $\beta_{work}$ - $\beta_{homeoffice}$ - $\beta_{POI}$
 
 
 1. Charging at work (input 2)
@@ -278,7 +278,7 @@ The charging needs during the home office can be satisfied separately from the c
 The share $\beta_{POI}$ (input 2) of the $VKT^{tot}_k$ of each pixel $k$ is summed by commuting range (or closest city). 
 
 
-$E^{POI}_{city}$ = $\Sigma_{k \in city}$ $\beta_{POI}VKT^{tot}_k$
+$E^{POI}_{city}$ = $\Sigma_{k \in city}$ $\beta_{POI}$ $VKT^{tot}_k$
 
 
 The sum is then distributed over the pixels identified as possible charging location (input layer 3). The value of the pixel $P_k$ of the input layer is used as weight for the distribution. 
