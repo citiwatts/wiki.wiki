@@ -258,7 +258,7 @@ $E_{city}^{work}$ = $\Sigma_{k\incity}$ $\beta_{work}VKT^{tot}_k$
 The sum is then distributed over the pixels identified as possible work location (input layer 7). The value of the pixel $W_k$ of the input layer is used as weight for the distribution. 
 
 
-$E^{work}_k$ = $\frac{ W_k \times E_{city}^{work}}{W_{city}^{tot}}$
+$E_k^{work}$ = $W_k$ $\times$ $E_{city}^{work}$ / $W_{city}^{tot}}$
 
 
 In the Corine Land Cover (CLC) layer, all the coefficients $W_k$ are 1. In the layer from Open Street Map, the $W_k$ are the number of amenities in the pixel corresponding to a tad identified as work location (see the [[here](https://gitlab.com/hotmaps/work_osm/blob/master/README.md)](https://gitlab.com/hotmaps/work_osm/blob/master/README.md) for more details on this layer).
@@ -268,7 +268,7 @@ In the Corine Land Cover (CLC) layer, all the coefficients $W_k$ are 1. In the l
 The share $\beta_{home\_office}$ (input 3)  is defined to account for commuters who charge at home during the day, while working from home. The $VKT^{tot}_k$ is applied to their pixel of residence.
 
 
-$E_{k}^{home\_office}$ =  $\beta_{home\_office}VKT^{tot}_k$
+$E_{k}^{homeoffice}$ =  $\beta_{homeoffice}$ $VKT_k^{tot}$
 
 
 The charging needs during the home office can be satisfied separately from the charging needs in the evening after work and thus have an effect on the time frame of charging and load curves.
@@ -284,7 +284,7 @@ $E_{city}^{POI}$ = $\Sigma_{k \in city}$ $\beta_{POI}$ $VKT^{tot}_k$
 The sum is then distributed over the pixels identified as possible charging location (input layer 3). The value of the pixel $P_k$ of the input layer is used as weight for the distribution. 
 
 
-$E^{POI}_k$ = $\frac{ P_k \times E_{city}^{POI}}{W_{city}^{tot}}$
+$E_k^{POI}$ = $P_k$ $\times$ $E_{city}^{POI}$ / $W_{city}^{tot}$
 
 
 In the layer of POIs collected from Open Street Map, the $W_k$ are the number of amenities in the pixel corresponding to a tag identified as POI for charging (see the [[here](https://gitlab.com/hotmaps/poi_osm/blob/master/README.md)](https://gitlab.com/hotmaps/poi_osm/blob/master/README.md) for more details on this layer).
