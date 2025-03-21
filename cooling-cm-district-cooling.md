@@ -59,6 +59,7 @@ This module thus identifies clusters of cells where district cooling is feasible
 
 
 ***Table - Individual System Costs*** [[1]](#ref-1)
+
 | Country | CAPEX (1000€/MW) | OPEX (€/MW/Year) |
 |---------|------------------|------------------|
 | Cyprus  | 284.55           | 11382.02         |
