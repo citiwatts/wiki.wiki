@@ -104,7 +104,7 @@ This module thus identifies clusters of cells where district cooling is feasible
 
 ## Method
 
-This calculation module operating at a 100x100 meter resolution, evaluates areas where implementing district cooling is economically viable without delving into detailed design specifics. The calculation module is aimed to serve as a planning tool that identifies where district cooling could be applied effectively, guiding preliminary design and investment decisions. Providing a framework that balances technical calculations with economic considerations helps policymakers and planners optimize their strategies for cooling infrastructure development. The details of the methodology is available in [2](#ref-2).
+This calculation module operating at a 100x100 meter resolution, evaluates areas where implementing district cooling is economically viable without delving into detailed design specifics. The calculation module is aimed to serve as a planning tool that identifies where district cooling could be applied effectively, guiding preliminary design and investment decisions. Providing a framework that balances technical calculations with economic considerations helps policymakers and planners optimize their strategies for cooling infrastructure development. The details of the methodology is available in [[2]](#ref-2).
 
 
 Key Features:
@@ -186,7 +186,8 @@ We use the default values here. The technical values of network delta T and Thre
 7. Once the run is completed, you will be able to visualize the results on the map. In the results pane on the right, you will see the results on the total potential coverage, identified number of regions for district cooling as well as different cost components for implementation.
 Under the defined scenario for Vienna, almost 12% of the cooling need can be supplied from district cooling, fulfilling a peak load of over 440 MW at average supply costs of 192 EUR/MWh. 
 
-On clicking the regions in the map you can visualize the different parameters of the individual identified feasible area. For advanced-level users, you can go to the layers tab and scroll to the bottom to find a downloadable shape file with detailed results for each identified cluster of cells. 
+   On clicking the regions in the map you can visualize the different parameters of the individual identified feasible area. For advanced-level users, you 
+   can go to the layers tab and scroll to the bottom to find a downloadable shape file with detailed results for each identified cluster of cells. 
 
 
 ***Figure CM - District Cooling Results***
