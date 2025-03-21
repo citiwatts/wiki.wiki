@@ -188,28 +188,26 @@ The energy consumption of the vehicles is directly related to their VKT.
 
 The value allocated as VKT for the cars not included in a commuting range is $d^{default}$, given by the basic input 7.
 
-$$
-VKT^{commut}_k = d^{default}
-$$
+
+$VKT^{commut}_k$ = $d^{default}$
+
 
 1. *For cars in a commuting range:* 
 
 The value of the isodistances (Layers 1 and 2) determines the distance  $d^{city}_k$ between each pixel $k$ and the city. The ratio of cars commuting to the city $r^{city}_k$ is given by the basic input 1 for the cities from the Eurostat dataset and basic input 2 for the additional cities. An additional parameter is given for pixel less than 60 km near a border, taking into account the ratio of transborder commuters $r^{border}_k$ (Layer 3). The value allocated as VKT for the remaining share of cars not included by the basic input 1 and 2 is $d^{default}$, given by the basic input 7.
 The average VKT in each pixel $k$, is obtained from :
 
-$$
-VKT^{commut}_k = r^{city}_k \times 2d^{city}_k \\
-+ r^{border}_k \times d^{border} \\
-+ (1 - r^{city}_k - r^{border}_k) \times d^{default}
-$$
+
+$VKT^{commut}_k$ = $r^{city}_k$ $\times$ $2d^{city}_k$ + $r^{border}_k$ $\times$ $d^{border}$ + (1 - $r^{city}_k$ - $r^{border}_k$) $\times$ $d^{default}$
+
 
 1. *For cars in two commuting range:*
 
 If the pixel is located in two commuting areas, one of a major city $city_1$ and one of a small city $city_2$, the term $r^{city}_k \times 2d^{city}_k$ becomes :
 
-$$
-\alpha \times r^{city1}_k \times 2d^{city1}_k + (1-\alpha) \times r^{city2}_k \times 2d^{city2}_k
-$$
+
+$\alpha$ $\times$ $r^{city1}_k$ $\times$ $2d^{city1}_k$ + (1-$\alpha$) $\times$ $r^{city2}_k$ $\times$ $2d^{city2}_k$
+
 
 with $\alpha$ the ratio of commuters who go to the major city while living in a small city commuting area (basic input 6).
 
@@ -217,17 +215,17 @@ with $\alpha$ the ratio of commuters who go to the major city while living in a 
 
 Mobility due to leisure and shopping (basic inputs 8 and 9) are added to the VKT layer.
 
-$$
-VKT^{avg}_k = VKT^{commut}_k + VKT^{shop} + VKT^{leisure} 
-$$
+
+$VKT^{avg}_k$ = $VKT^{commut}_k$ + $VKT^{shop}$ + $VKT^{leisure}$ 
+
 
 1. *Total VKT per pixel*
 
 Until this step, the VKT layer contains the average distance driven by the cars in each pixel. The total VKT is then multiplied by the EV density $D^{EV}_k$ (input layer 4, number of EV inside each pixel $k$) to obtain the total distance driven by all EVs in each pixel.
 
-$$
-VKT^{tot}_k = VKT^{avg}_k  \times D^{EV}_k
-$$
+
+$VKT^{tot}_k$ = $VKT^{avg}_k$  $\times$ $D^{EV}_k$
+
 
 **Step 2: Charging scenario**
 
@@ -235,9 +233,9 @@ Four option of charging can be used to allocate the charging needs of the car to
 
 The charging demand is obtained by multiplying the $VKT^{tot}_k$ for each pixel by $c$, the average electricity consumption of EV (basic input 4).
 
-$$
-E_k^{tot} = c \times VKT^{tot}_k 
-$$
+
+$E_k^{tot}$ = $c$ $\times$ $VKT^{tot}_k$ 
+
 
 Until this step, the charging needs are in the ‘home’ pixel of the car. 
 
@@ -245,23 +243,23 @@ Until this step, the charging needs are in the ‘home’ pixel of the car.
 
 By default, the charging needs are allocated at the address of registration of the cars. All the charging needs that are not included in the parameters for charging at work, home-office and POIs, (inputs 2, 3 and 4) are considered to be at home, so tat the total reach 100%. The rate of people charging at home is:
 
-$$
-\beta_{home} = 1-\beta_{work} -\beta_{homeoffice}-\beta_{POI}
-$$
+
+$\beta_{home}$ = 1-$\beta_{work}$ -$\beta_{homeoffice}$ - $\beta_{POI}$
+
 
 1. Charging at work (input 2)
 
 The share $\beta_{work}$ (input 2) of the $VKT^{tot}_k$ of each pixel $k$ is summed by commuting range (or closest city). 
 
-$$
-E^{work}_{city} = \Sigma_{k \in city} \beta_{work}VKT^{tot}_k
-$$
+
+$E^{work}_{city}$ = $\Sigma_{k \in city}$ $\beta_{work}VKT^{tot}_k$
+
 
 The sum is then distributed over the pixels identified as possible work location (input layer 7). The value of the pixel $W_k$ of the input layer is used as weight for the distribution. 
 
-$$
-E^{work}_k = \frac{ W_k \times E^{work}_{city}}{W^{tot}_{city}}
-$$
+
+$E^{work}_k$ = $\frac{ W_k \times E^{work}_{city}}{W^{tot}_{city}}$
+
 
 In the Corine Land Cover (CLC) layer, all the coefficients $W_k$ are 1. In the layer from Open Street Map, the $W_k$ are the number of amenities in the pixel corresponding to a tad identified as work location (see the [[here](https://gitlab.com/hotmaps/work_osm/blob/master/README.md)](https://gitlab.com/hotmaps/work_osm/blob/master/README.md) for more details on this layer).
 
@@ -269,9 +267,9 @@ In the Corine Land Cover (CLC) layer, all the coefficients $W_k$ are 1. In the l
 
 The share $\beta_{home\_office}$ (input 3)  is defined to account for commuters who charge at home during the day, while working from home. The $VKT^{tot}_k$ is applied to their pixel of residence.
 
-$$
-E^{home\_office}_{k} =  \beta_{home\_office}VKT^{tot}_k
-$$
+
+$E^{home\_office}_{k}$ =  $\beta_{home\_office}VKT^{tot}_k$
+
 
 The charging needs during the home office can be satisfied separately from the charging needs in the evening after work and thus have an effect on the time frame of charging and load curves.
 
@@ -279,15 +277,15 @@ The charging needs during the home office can be satisfied separately from the c
 
 The share $\beta_{POI}$ (input 2) of the $VKT^{tot}_k$ of each pixel $k$ is summed by commuting range (or closest city). 
 
-$$
-E^{POI}_{city} = \Sigma_{k \in city} \beta_{POI}VKT^{tot}_k
-$$
+
+$E^{POI}_{city}$ = $\Sigma_{k \in city}$ $\beta_{POI}VKT^{tot}_k$
+
 
 The sum is then distributed over the pixels identified as possible charging location (input layer 3). The value of the pixel $P_k$ of the input layer is used as weight for the distribution. 
 
-$$
-E^{POI}_k = \frac{ P_k \times E^{POI}_{city}}{W^{tot}_{city}}
-$$
+
+$E^{POI}_k$ = $\frac{ P_k \times E^{POI}_{city}}{W^{tot}_{city}}$
+
 
 In the layer of POIs collected from Open Street Map, the $W_k$ are the number of amenities in the pixel corresponding to a tag identified as POI for charging (see the [[here](https://gitlab.com/hotmaps/poi_osm/blob/master/README.md)](https://gitlab.com/hotmaps/poi_osm/blob/master/README.md) for more details on this layer).
 
