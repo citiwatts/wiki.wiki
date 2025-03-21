@@ -144,6 +144,7 @@ Specific details on the methodology will soon be made available in a peer-review
 ## Sample Run
 
 ***Figure CM - District Cooling Selection of working region (LAU2) ***
+
 <a name="fig-cm_dc_lau_2"></a> 
 <img src="https://github.com/coollife-project/wiki/raw/main/assets/Figure_CM_DC_1.PNG">
 
