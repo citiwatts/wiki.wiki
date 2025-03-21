@@ -98,11 +98,6 @@ This module thus identifies clusters of cells where district cooling is feasible
 - Total pipe trench length: Total trench length to be dug, if all identified potential areas, are to be realized as a district cooling grid.
 
 #### Layers
-- District Cooling Areas- Raster: Identified areas in terms of demand covered in MWh.
-- Levelized Cost of Grid in DC Areas -Raster: Identified areas in terms of levelized cost of grid in EUR/MWh.
-- Network Length in DC Areas - Raster: Identified areas in terms of network length per cell in m.
-- Investment costs in DC Areas - Raster: Identified areas in terms of total investment in DC per cell in EUR.
-- Average Pipe Diameter in DC Areas - Raster: Identified areas in terms of in terms of average pipe diameter in m.
 - District Cooling areas and their Potential -Shapefile: Identified areas with all aggregated above parameters per DC area. 
 
 **[Go To Top](#top)**
