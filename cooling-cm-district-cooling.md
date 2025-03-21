@@ -142,33 +142,52 @@ Specific details on the methodology will soon be made available in a peer-review
 **[Go To Top](#top)**
 
 ## Sample Run
-
+1. The disctrict cooling calculation module only works on a LAU2 region as this a local energy supply system. Make  sure you are on the correct level of area. Select Vienna for this sample run.
 ***Figure CM - District Cooling Selection of working region (LAU2)***
 
 <a name="fig-cm_dc_lau_2"></a> 
 <img src="https://github.com/coollife-project/wiki/raw/main/assets/Figure_CM_DC_1.PNG">
 
+2. Now select the basic input parameters. These include the following:
+- Electricity Price: With this value, the CM calculates the cost of supply from individual systems and then uses it as a threshold to cut off cells where the development of a DC grid is more expensive than individual supply. Use the default value of 150 EUR/MWh.
+- Estimated cooling days in the Year: With this value, the annual cooling need per cell is converted into peak cooling load. Use the default value of 60 days
+- COP District Cooling Supply Technology: This is used in calculating the operational costs of the district cooling system. Use the default value as this is the average value for Austria.
+- COP Individual Cooling Supply Technology: This is used in calculating the operational costs of the individual cooling system. Use the default value as this is the average value for Austria.
+- For the sample run we take the default values for the discount rate, lifetime district cooling and lifetime individual supply technology
 
 ***Figure CM - District Cooling Selection of basic input parameters***
 
 <a name="fig-cm_dc_basic_input_1"></a> 
 <img src="https://github.com/coollife-project/wiki/raw/main/assets/Figure_CM_DC_2.PNG">
 
+
+4. Next we enter the advanced set of parameters.
+We use the default values here. The technical values of network delta T and Threshold of Non-residential GFA are standard values from the literature. The cost values represent the average values for Austria.  
+
 ***Figure CM - District Cooling Selection of advanced input parameters***
 
 <a name="fig-cm_dc_advanced_inputs"></a> 
 <img src="https://github.com/coollife-project/wiki/raw/main/assets/Figure_CM_DC_3.PNG">
 
+
+5. The CM depends on 3 different raster layers as input. For the sample run we take default values. 
 ***Figure CM - District Cooling Selection of layers***
 
 <a name="fig-cm_dc_layers"></a> 
 <img src="https://github.com/coollife-project/wiki/raw/main/assets/Figure_CM_DC_4.PNG">
 
+6. Now click RUN CM. Since the calculation happens on a hectare level, the CM run may take some time depending on the size of the region as well as the defined scenario. Based on our sample Run Scenario the run should take about 15- 20 secs. 
 
 ***Figure CM - District Cooling Run CM***
 
 <a name="fig-cm_dc_run_cm"></a> 
 <img src="https://github.com/coollife-project/wiki/raw/main/assets/Figure_CM_DC_5.PNG">
+
+7. Once the run is completed, you will be able to visualize the results on the map. In the results pane on the right, you will see the results on the total potential coverage, identified number of regions for district cooling as well as different cost components for implementation.
+Under the defined scenario for Vienna, almost 12% of the cooling need can be supplied from district cooling, fulfilling a peak load of over 440 MW at average supply costs of 192 EUR/MWh. 
+
+On clicking the regions in the map you can visualize the different parameters of the individual identified feasible area. For advanced-level users, you can go to the layers tab and scroll to the bottom to find a downloadable shape file with detailed results for each identified cluster of cells. 
+
 
 ***Figure CM - District Cooling Results***
 
