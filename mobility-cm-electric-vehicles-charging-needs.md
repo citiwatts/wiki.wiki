@@ -258,7 +258,7 @@ $E_{city}^{work}$ = $\Sigma_{k\incity}$ $\beta_{work}VKT^{tot}_k$
 The sum is then distributed over the pixels identified as possible work location (input layer 7). The value of the pixel $W_k$ of the input layer is used as weight for the distribution. 
 
 
-$E_k^{work}$ = $W_k$ $\times$ $E_{city}^{work}$ / $W_{city}^{tot}}$
+$E_k^{work}$ = $W_k$ $\times$ $E_{city}^{work}$ / $W_{city}^{tot}$
 
 
 In the Corine Land Cover (CLC) layer, all the coefficients $W_k$ are 1. In the layer from Open Street Map, the $W_k$ are the number of amenities in the pixel corresponding to a tad identified as work location (see the [[here](https://gitlab.com/hotmaps/work_osm/blob/master/README.md)](https://gitlab.com/hotmaps/work_osm/blob/master/README.md) for more details on this layer).
