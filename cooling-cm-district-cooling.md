@@ -58,7 +58,7 @@ This module thus identifies clusters of cells where district cooling is feasible
 - Unit OPEX for Individual Supply System (Euros/MW/Year) - The input is used to calculate the supply costs for the district cooling supply technologies. Average values are provided as default. Only change if more reliable local-level values are available. Literature shows values ranging from (3,200-16,000  EUR/MWh)
 
 
-***Table - Individual System Costs*** [1](#ref-1)
+***Table - Individual System Costs*** [[1]](#ref-1)
 | Country | CAPEX (1000€/MW) | OPEX (€/MW/Year) |
 |---------|------------------|------------------|
 | Cyprus  | 284.55           | 11382.02         |
