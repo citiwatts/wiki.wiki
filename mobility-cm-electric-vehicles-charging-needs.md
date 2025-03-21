@@ -252,7 +252,7 @@ $\beta_{home}$ = 1- $\beta_{work}$ - $\beta_{homeoffice}$ - $\beta_{POI}$
 The share $\beta_{work}$ (input 2) of the $VKT^{tot}_k$ of each pixel $k$ is summed by commuting range (or closest city). 
 
 
-$E_{city}^{work}$ = $\Sigma_{k\incity}$ $\beta_{work}VKT^{tot}_k$
+$E_{city}^{work}$ = $\Sigma_{k{\displaystyle \in }city}$ $\beta_{work}VKT^{tot}_k$
 
 
 The sum is then distributed over the pixels identified as possible work location (input layer 7). The value of the pixel $W_k$ of the input layer is used as weight for the distribution. 
