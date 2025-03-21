@@ -81,10 +81,21 @@ This module thus identifies clusters of cells where district cooling is feasible
 
 ### Output
 #### Indicators
-- Total theoretical cooling demand in TWh within the selected zone: Total demand in the region under evaluation.
-- Estimated actual cooling demand in TWh within the selected zone: Considering the diffusion of space cooling technologies, the total demand that is actually ready to be connected to the district cooling network. 
-- DC cooling potential in TWh within the selected zone: Based on the model results, the locations that are techno-economically feasible for further assessment of district cooling under pre-defined assumptions. 
-- Potential share of district cooling from total actual demand in the selected zone: Percentage of the total demand in the region that has potential of DC supply. 
+- Were feasible locations for District Cooling identified?: Shows if feasible locations for District Cooling were identified by the CM. If no, other indicators will not be shown.
+- Total theoretical cooling demand in GWh within the selected zone: Total demand in the region under evaluation.
+- Estimated actual cooling demand in GWh within the selected zone: Considering the diffusion of space cooling technologies, the total demand that is actually ready to be connected to the district cooling network. 
+- DC cooling potential in GWh within the selected zone: Based on the model results, the total demand in locations that are techno-economically feasible for further assessment of district cooling under pre-defined assumptions. 
+- Total Peak Covered by District Cooling: Total peak covered by the identified feasible locations.
+- Potential share of district cooling from total actual demand in the selected zone: Percentage of the total demand in the region that has the potential of DC supply. 
+- Number of Clusters Identified: Total number of identified locations feasible for district cooling under given assumptions.
+- Annualized Total Costs: Estimates on the total required investment for the development of the identified areas into district cooling networks. This is the sum of grid, pumping, and supply costs. 
+- Annualized Total Grid Costs: Estimates on the grid investment required for the development of the identified areas into district cooling networks.
+- Total Annual Pumping Costs: Estimates on the investment in pumps required for the development of the identified areas into district cooling networks.
+- Total Supply Costs: Estimates on the supply investment required for the development of the identified areas into district cooling networks.
+- Average levelized cost of cooling for Individual Supply: Average levelized cost of cooling for supply via individual solutions. This is used as the threshold for the identification of the district cooling potential area. (It is to be noted that this value is used as a threshold to identify potential district cooling feasible areas. Areas where the cost for construction of the grid is cheaper than individual supply are characterized as potentially feasible. However, since supply and pumping costs are further added to the grid costs of the identified areas, there may be cases where the overall levelized cost of district cooling supply could be higher than the individual costs)
+- Average levelized cost of distribution grid in the potential feasible area: Average costs for the distribution network. 
+- Average levelized cost of district cooling supply in the potential feasible area (network + pumping + simplified supply): Overall average levelized cost of district cooling grid for all identified potential areas.
+- Total pipe trench length: Total trench length to be dug, if all identified potential areas, are to be realized as a district cooling grid.
 
 #### Layers
 - District Cooling Areas- Raster: Identified areas in terms of demand covered in MWh.
