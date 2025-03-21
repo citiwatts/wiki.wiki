@@ -49,9 +49,14 @@ This module thus identifies clusters of cells where district cooling is feasible
 
 - Threshold of Non-Residential GFA Ratio: This parameter sets the threshold for identifying anchor points. Only cells with a non-residential floor area equal to or exceeding this threshold will be classified as anchor cells.
 
-- Unit CAPEX for Individual Supply System: The investment costs of the individual supply system are used to calculate the threshold LCOC of individual supply systems for a given electricity price. The average investment costs for different countries are in [Table - Individual System Costs](#fig-workflow-results-indicators-charts).
+- Unit CAPEX for Individual Supply System: The investment costs of the individual supply system are used to calculate the threshold LCOC of individual supply systems for a given electricity price. The average investment costs for different countries are in [Table - Individual System Costs].
 
-- Unit OPEX for Individual Supply System (Euros/MW/Year): The fixed operational costs of the individual supply system are used to calculate the threshold LCOC of individual supply systems for a given electricity price. The average investment costs for different countries are in table '*****XXXXXX*
+- Unit OPEX for Individual Supply System (Euros/MW/Year): The fixed operational costs of the individual supply system are used to calculate the threshold LCOC of individual supply systems for a given electricity price. The average investment costs for different countries are in [Table - Individual System Costs]
+
+- Unit CAPEX for District Cooling Supply System: The input is used to calculate the supply costs for the district cooling supply technologies. Average values are provided as default. Only change if more reliable local-level values are available.   
+
+- Unit OPEX for Individual Supply System (Euros/MW/Year) - The input is used to calculate the supply costs for the district cooling supply technologies. Average values are provided as default. Only change if more reliable local-level values are available. Literature shows values ranging from (3,200-16,000  EUR/MWh)
+
 
 ***Table - Individual System Costs***
 | Country | CAPEX (1000€/MW) | OPEX (€/MW/Year) |
@@ -67,12 +72,6 @@ This module thus identifies clusters of cells where district cooling is feasible
 | Romania | 285.90           | 11436.19         |
 | Spain   | 283.30           | 11332.18         |
 | Sweden  | 290.56           | 11622.26         |
-
-
-
-- Unit CAPEX for District Cooling Supply System: The input is used to calculate the supply costs for the district cooling supply technologies. Average values are provided as default. Only change if more reliable local-level values are available.   
-
-- Unit OPEX for Individual Supply System (Euros/MW/Year) - The input is used to calculate the supply costs for the district cooling supply technologies. Average values are provided as default. Only change if more reliable local-level values are available. Literature shows values ranging from (3,200-16,000  EUR/MWh)
 
 
  
