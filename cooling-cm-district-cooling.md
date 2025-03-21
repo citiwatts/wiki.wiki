@@ -58,7 +58,7 @@ This module thus identifies clusters of cells where district cooling is feasible
 - Unit OPEX for Individual Supply System (Euros/MW/Year) - The input is used to calculate the supply costs for the district cooling supply technologies. Average values are provided as default. Only change if more reliable local-level values are available. Literature shows values ranging from (3,200-16,000  EUR/MWh)
 
 
-***Table - Individual System Costs*** [1]
+***Table - Individual System Costs*** [1](#ref-1)
 | Country | CAPEX (1000€/MW) | OPEX (€/MW/Year) |
 |---------|------------------|------------------|
 | Cyprus  | 284.55           | 11382.02         |
@@ -97,8 +97,7 @@ This module thus identifies clusters of cells where district cooling is feasible
 
 ## Method
 
-
-This calculation module operating at a 100x100 meter resolution, evaluates areas where implementing district cooling is economically viable without delving into detailed design specifics. The calculation module is aimed to serve as a planning tool that identifies where district cooling could be applied effectively, guiding preliminary design and investment decisions. Providing a framework that balances technical calculations with economic considerations helps policymakers and planners optimize their strategies for cooling infrastructure development.
+This calculation module operating at a 100x100 meter resolution, evaluates areas where implementing district cooling is economically viable without delving into detailed design specifics. The calculation module is aimed to serve as a planning tool that identifies where district cooling could be applied effectively, guiding preliminary design and investment decisions. Providing a framework that balances technical calculations with economic considerations helps policymakers and planners optimize their strategies for cooling infrastructure development. The details of the methodology is available in [2](#ref-2).
 
 
 Key Features:
@@ -140,7 +139,9 @@ Specific details on the methodology will soon be made available in a peer-review
 **[Go To Top](#top)**
 
 ## References
+<a id="ref-1"></a>
 [1] Mitterrutzner B, Callegher CZ, Fraboni R, Wilczynski E, Pezzutto S. Review of heating and cooling technologies for buildings: A techno-economic case study of eleven European countries. Energy 2023;284:129252, URL https://www.sciencedirect.com/science/article/pii/S0360544223026464.
+[2] Malla A, Kranzl K. Strategic planning and viability assessment for implementing district cooling networks. 
 
 
 **[Go To Top](#top)**
