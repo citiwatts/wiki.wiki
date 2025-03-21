@@ -29,14 +29,55 @@ This module thus identifies clusters of cells where district cooling is feasible
 
 - COP District Cooling Supply Technology: The average coefficient of performance of large-scale district cooling supply units. The default value is based on literature that represents the average values of such large systems
 
-- Network Delta T: The difference in the supply and return temperatures of the district cooling grid
+
 - COP Individual Cooling Supply Technology: The average coefficient of performance of individual/conventional space cooling units like air-conditioners. 
 - Discount Rate: Based on present market values
+
 - Lifetime-District Cooling: Total average lifetime of the overall district cooling system.
+
 - Lifetime-Individual Supply Technology: Total average lifetime of the individual supply system.
+
 - Select the cold demand density layer: Select default layers or external layers if available.
+
 - Select the gross floor area density layer: Select default layers or external layers if available.
+
 - Select the gross floor area density layer non-residential: Select default layers or external layers if available.
+
+#### Advanced Inputs
+
+- Network Delta T: The difference in the supply and return temperatures of the district cooling grid.
+
+- Threshold of Non-Residential GFA Ratio: This parameter sets the threshold for identifying anchor points. Only cells with a non-residential floor area equal to or exceeding this threshold will be classified as anchor cells.
+
+- Unit CAPEX for Individual Supply System: The investment costs of the individual supply system are used to calculate the threshold LCOC of individual supply systems for a given electricity price. The average investment costs for different countries are in [Table - Individual System Costs](#fig-workflow-results-indicators-charts).
+
+- Unit OPEX for Individual Supply System (Euros/MW/Year): The fixed operational costs of the individual supply system are used to calculate the threshold LCOC of individual supply systems for a given electricity price. The average investment costs for different countries are in table '*****XXXXXX*
+
+***Table - Individual System Costs***
+| Country | CAPEX (1000€/MW) | OPEX (€/MW/Year) |
+|---------|------------------|------------------|
+| Cyprus  | 284.55           | 11382.02         |
+| Austria | 285.52           | 11420.67         |
+| Denmark | 290.57           | 11622.72         |
+| Estonia | 291.24           | 11649.50         |
+| France  | 286.51           | 11460.47         |
+| Germany | 287.30           | 11491.90         |
+| Italy   | 285.52           | 11420.69         |
+| Poland  | 285.52           | 11420.67         |
+| Romania | 285.90           | 11436.19         |
+| Spain   | 283.30           | 11332.18         |
+| Sweden  | 290.56           | 11622.26         |
+
+
+
+- Unit CAPEX for District Cooling Supply System: The input is used to calculate the supply costs for the district cooling supply technologies. Average values are provided as default. Only change if more reliable local-level values are available.   
+
+- Unit OPEX for Individual Supply System (Euros/MW/Year) - The input is used to calculate the supply costs for the district cooling supply technologies. Average values are provided as default. Only change if more reliable local-level values are available. Literature shows values ranging from (3,200-16,000  EUR/MWh)
+
+
+ 
+
+
 
 ### Output
 #### Indicators
