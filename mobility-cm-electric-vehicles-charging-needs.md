@@ -10,9 +10,19 @@ This calculation modules generates the driven distance and charging needs of an 
 
 ### Mobility Model in a nutshell
 
-The mobility model estimates the average vehicle driven kilometers to workplace. For the estimation of the distances driven by commuters living in the hectare cells of a studied area, the distance to the closest large city (here called Eurostat city) and to the closest smaller city are considered and combined with each other (by default 70:30) when both are available. Besides, these two distances are both individually combined with a default work-related distance (here: 34 km by default or a user-defined value) with a default ratio of 80:20 (or user-defined), in order to allow the consideration of available information. Using default parameters, the equation is: 
+The mobility model estimates the average vehicle driven kilometers from the distance to the workplaces. Two models for commuting distance are available: the 'gravity model' and the 'isodistance' model. The gravity model is based on the attractivity of the LAU2s relative to the other LAU2s, defined by their ratio population/distance to the each LAU2s within a certain range. Using default parameters, the equation is:
 
-$VKT$ = 0.7 $\times$ (0.8 $\times$ $d_{EC}$ + 0.2 $\times$ 34 $km^2$) + 0.3 $\times$ (0.8 $\times$ $d_{AC}$+ 0.2 $\times$ 34 $km^2$)
+$VKT$ = $\times$ $d_{gravity}$  * $d_{leisure&shopping}$
+
+$VKT$: Vehicle kilometer travelled 
+
+$d_{gravity}$: distance obtained from the gravity model
+
+$d_{leisure&shopping}$: distance for leisure and shopping
+
+The isodistance model estimates the distances driven by commuters living in the hectare cells of a studied area, by the distance to the closest large city (here called Eurostat city) and to the closest smaller city are considered and combined with each other (by default 70:30) when both are available. Besides, these two distances are both individually combined with a default work-related distance (here: 34 km by default or a user-defined value) with a default ratio of 80:20 (or user-defined), in order to allow the consideration of available information. Using default parameters, the equation is: 
+
+$VKT$ = 0.7 $\times$ (0.8 $\times$ $d_{EC}$ + 0.2 $\times$ 34 $km^2$) + 0.3 $\times$ (0.8 $\times$ $d_{AC}$+ 0.2 $\times$ 34 $km^2$ * ) + $d_{leisure&shopping}$
 
 $VKT$: Vehicle kilometer travelled 
 
@@ -20,9 +30,11 @@ $d_{EC}$: Eurostat city distance
 
 $d_{AC}$: Additionall city distance, max. 30km 
 
+$d_{leisure&shopping}$: distance for leisure and shopping
+
  **default distance*
 
-Then mobility for leisure and shopping is added to the estimation. For place outside the isodistances the default distance is used. After the driven ways are summed up, the charging needs at people's homes, workplaces and POIs are calculated according to the charging scenario definition.
+Then mobility for leisure and shopping is added to the estimation of both models. The default distance is used, for places outside the isodistances or gravity model. After the driven ways are summed up, the charging needs at people's homes, workplaces and POIs are calculated according to the charging scenario definition.
 
 ## Acronyms and definitions
 
@@ -37,7 +49,7 @@ Then mobility for leisure and shopping is added to the estimation. For place out
 
 ## Introduction
 
-The energy needs for electric vehicle charging is depends on the distance driven by the cars, which is different for urban, peri urban and rural areas. The lad curves of EV charging depends on the charging behavior of the drivers. Charging at home, workplace, or point of interest will result in different timeframes and location of charging. This calculation module uses a geographical approach to compute the mobility needs of the cars, from their distance to cities. Then, scenarios can be chosen to generate load curves and maps of charging needs from open data. 
+The energy needs for electric vehicle charging is depends on the distance driven by the cars, which is different for urban, peri-urban and rural areas. The lad curves of EV charging depend on the charging behavior of the drivers. Charging at home, workplace, or point of interest will result in different timeframes and location of charging. This calculation module uses a geographical approach to compute the mobility needs of the cars, from their distance to cities. Then, scenarios can be chosen to generate load curves and maps of charging needs from open data. 
 
 **[Go To Top](#top)**
 
@@ -69,24 +81,27 @@ The inputs for designing the scenario are “work”, “work from home” and �
     - The default input is 80%.
     - This parameter is used to compute the photovoltaic potential. It gives the performance ratio of the solar infrastructures.
 
+8. Model
+   - Choose either the gravity or the isodistance model. Be careful to choose the corresponding layers.
+
 ### Basic inputs
 
-1. Ratio of commuters to Eurostat cities (>50k inhab.)
+1. Ratio of commuters to Eurostat cities (>50k inhab.) for the model based on isodistances 
     - The default input is 0.8.
     - This input gives the ratio of cars commuting to the city. The daily VKT of those cars will be computed from their distance to the city. For the rest of the cars a default value will be applied (basic input 3). This value is used in isodistances around cities from the Eurostat study [1] (with more than 50k inhabitants).
-2. Ratio of commuters to additional cities (20k-50k inhab.)
+2. Ratio of commuters to additional cities (20k-50k inhab.) for the model based on isodistances 
     - The default input is 0.8.
     - As for input 1, this input gives the ratio of cars commuting to the city. The daily VKT of those cars will be computed from their distance to the city. For the rest of the cars a default value will be applied (basic input 3.). This value is used in isodistances around the additional cities (with 20k - 50k inhabitants).
-3. Cross border worker average driven distance (round-trip)
+3. Cross border worker average driven distance (round-trip) 
     - The default input is 100 km.
     - As cross border commuters are expected to travel a longer distance, this parameter effects them a special VKT.
 4. Electricity consumption of EVs
     - The default input is 0.183 kWh/km.
     - This parameters gives the average energy needed in the battery to drive 1 km. The unit is kWh per km.
-5. Max of the commuting range to small cities
+5. Max of the commuting range to small cities for the model based on isodistances 
     - The default input is 30 km.
     - For cities with more than 50k inhabitants, the polygons of commuting ranges from a Eurostats study where used to cut the isodistances [1]. For additional cities, this parameter is used to trim the commuting range to a certain distance to the city center.
-6. Ratio of commuter going to the a cities while living in an other smaller city commuting range
+6. Ratio of commuter going to the a cities while living in an other smaller city commuting range for the model based on isodistances 
     - The default input is 0.7.
     - In the case where cars are covered by two commuting ranges, this parameter is used to split the cars between the two destinations. In the default case, 70% of the cars will go to the bigger city, while the 30% remaining will go to the smaller city.
 7. Default driven distance for work (round trip, on weekdays)
@@ -104,10 +119,15 @@ The inputs for designing the scenario are “work”, “work from home” and �
 
 ### Layers
 
-1. Choose a Eurostat city isodistance layer.
+1. VKT layer 
+a. For the Gravity model: 
+    - Choose the layer 'VKT from Gravity model' as fist layer. The second layer will not be used. 
+
+b. For the isodistance model: 
+Choose a Eurostat city isodistance layer.
     - The default layer is [[EUROSTAT CITIES ISODISTANCES](https://gitlab.com/hotmaps/rasterized_iso_urban/blob/master/README.md)](https://gitlab.com/hotmaps/rasterized_iso_urban/blob/master/README.md).
     - This layer is used to compute the distance from a pixel to the city center of the cities in the Eurostat dataset. It is trimed to the commutation range of the Eurostat study [1]. The spacial resolutioin is 5km.
-2. Choose an isodistance layer for additional cities.
+Choose an isodistance layer for additional cities.
     - The default layer is [[ADDITIONAL CITIES ISODISTANCES](https://gitlab.com/hotmaps/rasterized_iso_urban/blob/master/README.md)](https://gitlab.com/hotmaps/rasterized_iso_urban/blob/master/README.md).
     - This layer is used to compute the distance from a pixel to the city center of the cities with 20k -50k inhabitants. The range is from 0 to 45 km. The spacial resolutioin is 5km.
 3. Choose a transborder ratio layer.
@@ -184,6 +204,12 @@ The isodistance layer for additional cities is modified according to the basic i
 
 The energy consumption of the vehicles is directly related to their VKT. 
 
+A: Gravity model 
+
+The gravity model aims to quantify the commuting flows between two areas (G_{start}^{dest}), from their populations (P_{start},\ P_{dest}), the distance between the two locations ({d_{start\rightarrow d e s t}}^\ ) and a parameter (β).  Equation 1 shows the core equation of the gravity model. 
+
+B: Isodistance model 
+
 1. *For outside of a commuting range:* 
 
 The value allocated as VKT for the cars not included in a commuting range is $d^{default}$, given by the basic input 7.
@@ -192,7 +218,7 @@ The value allocated as VKT for the cars not included in a commuting range is $d^
 $VKT^{commut}_k$ = $d^{default}$
 
 
-1. *For cars in a commuting range:* 
+2. *For cars in a commuting range:* 
 
 The value of the isodistances (Layers 1 and 2) determines the distance  $d^{city}_k$ between each pixel $k$ and the city. The ratio of cars commuting to the city $r^{city}_k$ is given by the basic input 1 for the cities from the Eurostat dataset and basic input 2 for the additional cities. An additional parameter is given for pixel less than 60 km near a border, taking into account the ratio of transborder commuters $r^{border}_k$ (Layer 3). The value allocated as VKT for the remaining share of cars not included by the basic input 1 and 2 is $d^{default}$, given by the basic input 7.
 The average VKT in each pixel $k$, is obtained from :
@@ -201,7 +227,7 @@ The average VKT in each pixel $k$, is obtained from :
 $VKT^{commut}_k$ = $r^{city}_k$ $\times$ $2d^{city}_k$ + $r^{border}_k$ $\times$ $d^{border}$ + (1 - $r^{city}_k$ - $r^{border}_k$) $\times$ $d^{default}$
 
 
-1. *For cars in two commuting range:*
+3. *For cars in two commuting range:*
 
 If the pixel is located in two commuting areas, one of a major city $city_1$ and one of a small city $city_2$, the term $r^{city}_k \times 2d^{city}_k$ becomes :
 
@@ -211,7 +237,9 @@ $\alpha$ $\times$ $r^{city1}_k$ $\times$ $2d^{city1}_k$ + (1- $\alpha$ ) $\times
 
 with $\alpha$ the ratio of commuters who go to the major city while living in a small city commuting area (basic input 6).
 
-1. *Vehicle kilometre travelled for other purposes*
+C: For both models
+
+4. *Vehicle kilometre travelled for other purposes*
 
 Mobility due to leisure and shopping (basic inputs 8 and 9) are added to the VKT layer.
 
@@ -219,7 +247,7 @@ Mobility due to leisure and shopping (basic inputs 8 and 9) are added to the VKT
 $VKT^{avg}_k$ = $VKT^{commut}_k$ + $VKT^{shop}$ + $VKT^{leisure}$ 
 
 
-1. *Total VKT per pixel*
+5. *Total VKT per pixel*
 
 Until this step, the VKT layer contains the average distance driven by the cars in each pixel. The total VKT is then multiplied by the EV density $D^{EV}_k$ (input layer 4, number of EV inside each pixel $k$) to obtain the total distance driven by all EVs in each pixel.
 
