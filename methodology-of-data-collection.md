@@ -3,7 +3,6 @@ title: "Methodology Of Data Collection"
 ---
 
 ## Introduction
-## Methodology Of Data Collection
 
 The data collection methodology within the citiwatts project is guided by the requirements of the calculation modules (CMs) and follows a structured and transparent pipeline to ensure data relevance, accessibility, and reproducibility across the European context. The process begins with the identification of input data needs by the CM developers. These needs are aligned with the objective of providing pan-European coverage to ensure comparability and scalability of the tools.
 
