@@ -27,9 +27,9 @@ The geographical distribution of electric vehicles is the basis for planning the
     - This value is only used if you answered 'yes' at the previous question.
     - This takes the user defined value of motorization rate in the selected area.
 3. Modification of the motorization rate using the population density to reflect difference between urban and rural areas: 
-    - The default value is 20%. This value was calculated from the data of average vehicle per household in urban, peri-urban and rural areas: [[Swiss BFS](https://www.bfs.admin.ch/bfs/en/home/statistics/catalogues-databases.assetdetail.24025430.html)](https://www.bfs.admin.ch/bfs/en/home/statistics/catalogues-databases.assetdetail.24025430.html).
+    - The default value is 0%. If the selected NUTS2 contains rural areas and a metropolitan area, we advice to choose 20%. This value was calculated from the data of average vehicle per household in urban, peri-urban and rural areas in Switzerland: [[Swiss BFS](https://www.bfs.admin.ch/bfs/en/home/statistics/catalogues-databases.assetdetail.24025430.html)](https://www.bfs.admin.ch/bfs/en/home/statistics/catalogues-databases.assetdetail.24025430.html).
     - Factor to reduce the motorization rate in higher population density areas (urban areas) and increase the motorization rate in low population density areas (rural areas).
-    - Example with the default value: 20% more vehicles per inhabitant are allowed in the tertile (3-quantile) with lower population density and 20% less vehicle per inhabitant are allowed in the tertile with the higher population density compared to the value provided as motorization rate.
+    - Example with 20%: 20% more vehicles per inhabitant are allowed in the tertile (3-quantile) with lower population density and 20% less vehicle per inhabitant are allowed in the tertile with the higher population density compared to the value provided as motorization rate.
 4. Projection year
     - The default value is 2050.
     - Use this parameter to define in which year you want to obtain the population density.
@@ -44,7 +44,7 @@ The geographical distribution of electric vehicles is the basis for planning the
     - The default value is 10%.
     - This input is used as starting point for the evolution of the share of electric vehicles in the new registrations.
 8. **Choose a population density layer.**
-    - Input a layer of population density. This must be a raster of type ‘pop_tot_curr_density’.
+    - Input a layer of population density. This must be a raster of type ‘populaton’. The population 2020 layer is based on the latest available data on population density. This layer is more precise if you want to run a simulation up to 2029. The population 2030 layer is a projection of the population in 2030. This layer is useful if you want to run a simulation after 2030.
     - The default layer is ‘Population Total’ [3]
 9. **Choose a motorization rate layer.**
     - Input a layer of motorization rate. This must be a vector of type ‘motorization rate’.
