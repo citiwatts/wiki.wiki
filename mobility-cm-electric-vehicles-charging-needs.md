@@ -98,7 +98,7 @@ The inputs for designing the scenario are “work”, “work from home” and �
 9. Daily driven distance for leisure (round trip, on weekdays)
     - The default input is 7 km.
     - This distance is added to the VKT for commuting for all the cars. It is advised to use an average distance for weekdays only.
-10. Share of the workweek where commuters are working from home
+10. Share of the workweek where homeworking commuters are working from home
     - The default input is 40%.
     - This parameter is used to define the charging scenario.
 
