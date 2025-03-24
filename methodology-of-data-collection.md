@@ -26,7 +26,7 @@ NA
 **[Go To Top](#top)**
 
 ## Authors And Reviewers
-Alejandro Pena-Bello - HEVS - [alejandro.penabello@hevs.ch](mailto:alejandro.penabello@hevs.ch)
+Alejandro Pena-Bello - HES-SO VS - [alejandro.penabello@hevs.ch](mailto:alejandro.penabello@hevs.ch)
 
 **[Go To Top](#top)**
 
