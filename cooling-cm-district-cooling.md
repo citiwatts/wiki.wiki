@@ -202,7 +202,7 @@ Under the defined scenario for Vienna, almost 12% of the cooling need can be sup
 <a id="ref-1"></a>
 [1] Mitterrutzner B, Callegher CZ, Fraboni R, Wilczynski E, Pezzutto S. Review of heating and cooling technologies for buildings: A techno-economic case study of eleven European countries. *Energy* 2023;284:129252. DOI: [10.1016/j.energy.2023.129252](https://doi.org/10.1016/j.energy.2023.129252)
 
-
+<a id="ref-2"></a>
 [2] Malla, Aadit; Kranzl, Lukas. Strategic planning and viability assessment for implementing district cooling networks. *Energy* 2025;319:134846. DOI: [10.1016/j.energy.2025.134846](https://doi.org/10.1016/j.energy.2025.134846)
 
 
