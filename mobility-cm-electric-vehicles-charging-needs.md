@@ -12,7 +12,7 @@ This calculation modules generates the driven distance and charging needs of an 
 
 The mobility model estimates the average vehicle driven kilometers from the distance to the workplaces. Two models for commuting distance are available: the 'gravity model' and the 'isodistance' model. The gravity model is based on the attractivity of the LAU2s relative to the other LAU2s, defined by their ratio population/distance to the each LAU2s within a certain range. Using default parameters, the equation is:
 
-$VKT$ = $\times$ $d_{gravity}$  * $d_{leisure&shopping}$
+$VKT$ = $d_{gravity}$  * $d_{leisure&shopping}$
 
 $VKT$: Vehicle kilometer travelled 
 
@@ -174,13 +174,13 @@ Choose an isodistance layer for additional cities.
 
 The charging needs at different places are stacked together.
 
-1. Charging need for commuters at home (outside of work hour)
+1. Charging need for commuters at home (during the day and outside of work hour)
     - The time evolution profile is from Ref. [5].
-2. Charging need for commuters at home (during home office)
-3. Charging need for commuters at workplace
+2. Charging need for commuters at workplace
     - The time evolution profile is from Ref. [2].
-4. Charging need for commuters at points of interest
+3. Charging need for commuters at points of interest
     - The time evolution profile is from a study of Swiss charging infrastructure occupation [3].
+4. The total charging needs (sum of the three previous components) 
 
 **Layer:** 
 
@@ -206,7 +206,17 @@ The energy consumption of the vehicles is directly related to their VKT.
 
 A: Gravity model 
 
-The gravity model aims to quantify the commuting flows between two areas (G_{start}^{dest}), from their populations (P_{start},\ P_{dest}), the distance between the two locations ({d_{start\rightarrow d e s t}}^\ ) and a parameter (β).  Equation 1 shows the core equation of the gravity model. 
+The gravity model aims to quantify the commuting flows between two areas ( $A_{start}^{dest}$ ), from their populations ( $P_{start}$ , $P_{dest}$ ), the distance between the two locations ( $d_{start->dest}$ ) and a parameter (β).  
+
+$A_{start}^{dest}$ = $P_{dest}$ $\times$ $d_{start->dest}^{-\beta}$
+
+The parameter β is calculated using the method of Lenormand et al. [1], from the average area of the LAU2 in each country (A), as shown in Equation 2. 
+
+$\beta$ = 0.3 $\times$ $A^{-0.17}$ 
+
+For each LAU2, the attractivity of all the LAU2 in a range of 45 km is calculated, normalized and used as weights to split the commuters to the surrounding LAU2. The average VKT of a 'start' LAU2 is computed by summing the normalized all the 'dest' attractivity multiplied by the distance between 'start' and 'dest'.
+
+[1] M. Lenormand, A. Bassolas, and J. J. Ramasco, ‘Systematic comparison of trip distribution laws and models’, J. Transp. Geogr., vol. 51, pp. 158–169, Feb. 2016, doi: 10.1016/j.jtrangeo.2015.12.008.
 
 B: Isodistance model 
 
