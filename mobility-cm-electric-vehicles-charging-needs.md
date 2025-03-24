@@ -317,9 +317,6 @@ In the layer of POIs collected from Open Street Map, the $W_k$ are the number of
 
 **[Go To Top](#top)**
 
-## Sample Run
-
-**[Go To Top](#top)**
 
 ## References
 
