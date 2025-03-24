@@ -12,17 +12,17 @@ This calculation modules generates the driven distance and charging needs of an 
 
 The mobility model estimates the average vehicle driven kilometers from the distance to the workplaces. Two models for commuting distance are available: the 'gravity model' and the 'isodistance' model. The gravity model is based on the attractivity of the LAU2s relative to the other LAU2s, defined by their ratio population/distance to the each LAU2s within a certain range. Using default parameters, the equation is:
 
-$VKT$ = $d_{gravity}$  * $d_{leisure\&shopping}$
+$VKT$ = $d_{gravity}$  * $d_{leisure+shopping}$
 
 $VKT$: Vehicle kilometer travelled 
 
 $d_{gravity}$: distance obtained from the gravity model
 
-$d_{leisure\&shopping}$: distance for leisure and shopping
+$d_{leisure+shopping}$: distance for leisure and shopping
 
 The isodistance model estimates the distances driven by commuters living in the hectare cells of a studied area, by the distance to the closest large city (here called Eurostat city) and to the closest smaller city are considered and combined with each other (by default 70:30) when both are available. Besides, these two distances are both individually combined with a default work-related distance (here: 34 km by default or a user-defined value) with a default ratio of 80:20 (or user-defined), in order to allow the consideration of available information. Using default parameters, the equation is: 
 
-$VKT$ = 0.7 $\times$ (0.8 $\times$ $d_{EC}$ + 0.2 $\times$ 34 $km^2$) + 0.3 $\times$ (0.8 $\times$ $d_{AC}$+ 0.2 $\times$ 34 $km^2$ * ) + $d_{leisure\&shopping}$
+$VKT$ = 0.7 $\times$ (0.8 $\times$ $d_{EC}$ + 0.2 $\times$ 34 $km^2$) + 0.3 $\times$ (0.8 $\times$ $d_{AC}$+ 0.2 $\times$ 34 $km^2$ * ) + $d_{leisure+shopping}$
 
 $VKT$: Vehicle kilometer travelled 
 
@@ -30,7 +30,7 @@ $d_{EC}$: Eurostat city distance
 
 $d_{AC}$: Additionall city distance, max. 30km 
 
-$d_{leisure\&shopping}$: distance for leisure and shopping
+$d_{leisure+shopping}$: distance for leisure and shopping
 
  **default distance*
 
