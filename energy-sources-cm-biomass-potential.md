@@ -2,6 +2,8 @@
 title: "Energy Sources CM: Biomass Potential"
 ---
 
+Previous wiki: https://wiki.hotmaps.eu/en/CM-Biomass-potential
+
 ## In A Glance
 
 **[Go To Top](#top)**
