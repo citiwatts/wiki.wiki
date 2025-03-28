@@ -2,6 +2,8 @@
 title: "Heat CM: District Heating Supply"
 ---
 
+Previous wiki: https://wiki.hotmaps.eu/en/CM-District-heating-supply-dispatch
+
 ## In A Glance
 
 **[Go To Top](#top)**
