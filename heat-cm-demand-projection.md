@@ -2,6 +2,8 @@
 title: "Heat CM: Demand Projection"
 ---
 
+Previous wiki: https://wiki.hotmaps.eu/en/CM-Demand-projection
+
 ## In A Glance
 
 **[Go To Top](#top)**
