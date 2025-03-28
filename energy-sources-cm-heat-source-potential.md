@@ -2,6 +2,8 @@
 title: "Energy Sources CM: Heat Source Potential"
 ---
 
+Previous wiki: https://wiki.hotmaps.eu/en/CM-Heat-source-potential
+
 ## In A Glance
 
 **[Go To Top](#top)**
