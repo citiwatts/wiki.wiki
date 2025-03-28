@@ -2,6 +2,8 @@
 title: "Energy Sources CM: Solar Thermal And Pv Potential"
 ---
 
+Previous wiki: https://wiki.hotmaps.eu/en/CM-Solar-thermal-and-PV-potential
+
 ## In A Glance
 
 **[Go To Top](#top)**
