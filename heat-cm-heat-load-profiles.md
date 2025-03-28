@@ -2,6 +2,8 @@
 title: "Heat CM: Heat Load Profiles"
 ---
 
+Previous wiki: https://wiki.hotmaps.eu/en/CM-Heat-load-profiles
+
 ## In A Glance
 
 **[Go To Top](#top)**
