@@ -2,6 +2,8 @@
 title: "Energy Sources CM: Wind Potential"
 ---
 
+Previous wiki: https://wiki.hotmaps.eu/en/CM-Wind-potential
+
 ## In A Glance
 
 **[Go To Top](#top)**
