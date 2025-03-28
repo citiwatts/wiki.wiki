@@ -2,6 +2,8 @@
 title: "Heat CM: Decentral Heating Supply"
 ---
 
+Previous wiki: https://wiki.hotmaps.eu/en/CM-Decentral-heating-supply
+
 ## In A Glance
 
 **[Go To Top](#top)**
