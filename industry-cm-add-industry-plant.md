@@ -2,6 +2,8 @@
 title: "Industry CM: Add Industry Plant"
 ---
 
+Previous wiki: https://wiki.hotmaps.eu/en/CM-Add-industry-plant
+
 ## In A Glance
 
 **[Go To Top](#top)**
