@@ -2,6 +2,8 @@
 title: "Heat CM: District Heating Potential Areas: User-Defined Thresholds"
 ---
 
+Previous wiki: https://wiki.hotmaps.eu/en/CM-District-heating-potential-areas-user-defined-thresholds
+
 ## In A Glance
 
 **[Go To Top](#top)**
