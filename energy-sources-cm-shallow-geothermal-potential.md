@@ -2,6 +2,8 @@
 title: "Energy Sources CM: Shallow Geothermal Potential"
 ---
 
+Previous wiki: https://wiki.hotmaps.eu/en/CM-Shallow-geothermal-potential
+
 ## In A Glance
 
 **[Go To Top](#top)**
