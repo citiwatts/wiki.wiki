@@ -1,6 +1,7 @@
 ---
 title: "Heat CM: Scale Heat And Cool Density Maps"
 ---
+Previous wiki: https://wiki.hotmaps.hevs.ch/en/CM-Scale-heat-and-cool-density-maps
 
 ## In A Glance
 
