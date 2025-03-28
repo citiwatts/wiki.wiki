@@ -2,6 +2,8 @@
 title: "Heat CM: Scenario Assessment"
 ---
 
+Previous wiki: https://wiki.hotmaps.hevs.ch/en/CM-Scenario-assessment
+
 ## In A Glance
 
 **[Go To Top](#top)**
