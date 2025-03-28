@@ -2,6 +2,8 @@
 title: "Energy Sources CM: Excess Heat Transport Potential"
 ---
 
+Previous wiki: https://wiki.hotmaps.eu/en/CM-Excess-heat-transport-potential
+
 ## In A Glance
 
 **[Go To Top](#top)**
