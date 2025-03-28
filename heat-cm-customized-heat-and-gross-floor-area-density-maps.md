@@ -2,6 +2,8 @@
 title: "Heat CM: Customized Heat And Gross Floor Area Density Maps"
 ---
 
+Previous wiki: https://wiki.hotmaps.eu/en/CM-Customized-heat-and-floor-area-density-maps
+
 ## In A Glance
 
 **[Go To Top](#top)**
