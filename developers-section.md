@@ -505,11 +505,11 @@ New axis label syntax:
 ]
 ```
 
-* vector not custom result:  
+* vector layer default result (no defined `type:`:  
 
   ![image](https://github.com/user-attachments/assets/e4103878-a3a6-4531-a002-676d7f85adcd)
 
-* vector file custom result:
+* vector layer `custom` result:
 
   ![image](https://github.com/user-attachments/assets/5d364e3c-bc74-4f4f-93a3-aac792241cf8)
 
@@ -553,7 +553,7 @@ array of raster layers
     },
     {
         "name": "district heating coherent areas", 
-        "path": output_raster1, 
+        "path": output_raster2, 
         "type": "custom",
         "symbology": [{"red": 250, "green": 159, "blue": 181, "opacity": 0.8, "value": "1", "label": "DH Areas"}]
     }
@@ -561,11 +561,11 @@ array of raster layers
 ```
 
 
-* raster no custom result:
+* raster `heat` result:
 
   ![image](https://github.com/user-attachments/assets/679bd52d-3a65-478e-8a05-0790096d9f0c)
 
-* raster custom result:
+* raster `custom` result:
 
   ![image](https://github.com/user-attachments/assets/89c28113-0f48-4d74-a3a8-29f4526211c2)
 
