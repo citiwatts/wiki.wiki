@@ -505,13 +505,13 @@ New axis label syntax:
 ]
 ```
 
-* vector layer default result (no defined `type:`:  
+* vector layer default result (no defined `type:`):  
 
-  ![image](https://github.com/user-attachments/assets/e4103878-a3a6-4531-a002-676d7f85adcd)
+  ![image](https://github.com/user-attachments/assets/02f7ea95-1e4f-4a9c-a38f-95603d923495)
 
 * vector layer `custom` result:
 
-  ![image](https://github.com/user-attachments/assets/5d364e3c-bc74-4f4f-93a3-aac792241cf8)
+  ![image](https://github.com/user-attachments/assets/0038c8e5-6b2c-44e9-a0b5-fb41d517386a)
 
 ### `raster_layers`
 array of raster layers
@@ -563,11 +563,11 @@ array of raster layers
 
 * raster `heat` result:
 
-  ![image](https://github.com/user-attachments/assets/679bd52d-3a65-478e-8a05-0790096d9f0c)
+  ![image](https://github.com/user-attachments/assets/6fd84304-9915-4fbc-b9b8-a2ea6d0e60ac)
 
 * raster `custom` result:
 
-  ![image](https://github.com/user-attachments/assets/89c28113-0f48-4d74-a3a8-29f4526211c2)
+  ![image](https://github.com/user-attachments/assets/bcdc3991-407a-4ba9-9244-e4d4c5bf649d)
 
 ### `extra_zip_files`
   How to return a .zip file:
