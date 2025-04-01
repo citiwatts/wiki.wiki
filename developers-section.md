@@ -491,7 +491,7 @@ New axis label syntax:
     },
     {
         "name": "District Cooling areas and there potentials - shapefile", 
-        "path": output_shp, 
+        "path": output_shp2, 
         "type": "custom",
         "symbology": [
             {"red": 254, "green": 237, "blue": 222, "opacity": 0.5, "value": symbol_vals_str[0], "label": symbol_vals_str[0] + " GWh"},
@@ -511,7 +511,8 @@ New axis label syntax:
 
 * vector layer `custom` result:
 
-  ![image](https://github.com/user-attachments/assets/0038c8e5-6b2c-44e9-a0b5-fb41d517386a)
+  ![image](https://github.com/user-attachments/assets/6897045a-430d-4d00-9aa6-ef574ae1eaf4)
+
 
 ### `raster_layers`
 array of raster layers
@@ -552,11 +553,17 @@ array of raster layers
         "layer":"heat_tot_curr_density"
     },
     {
-        "name": "district heating coherent areas", 
-        "path": output_raster2, 
+        "name": "layer of charging needs",
+        "path": output_raster2,
         "type": "custom",
-        "symbology": [{"red": 250, "green": 159, "blue": 181, "opacity": 0.8, "value": "1", "label": "DH Areas"}]
-    }
+        "symbology": [
+            {"red": 254, "green": 237, "blue": 222, "opacity": 0, "value": "1", "label": "<1 kWh/ha"},
+            {"red": 253, "green": 208, "blue": 162, "opacity": 0.8, "value": "100", "label": "100 kWh/ha"},
+            {"red": 253, "green": 174, "blue": 107, "opacity": 0.8, "value": "200", "label": "200 kWh/ha"},
+            {"red": 253, "green": 141, "blue": 60, "opacity": 0.8, "value": "400", "label": "400 kWh/ha"},
+            {"red": 230, "green": 85, "blue": 13, "opacity": 0.8, "value": "600", "label": "600 kWh/ha"},
+            {"red": 166, "green": 54, "blue": 3, "opacity": 0.8, "value": "800", "label": "800 kWh/ha"}]
+     }
 ]
 ```
 
@@ -567,7 +574,8 @@ array of raster layers
 
 * raster `custom` result:
 
-  ![image](https://github.com/user-attachments/assets/bcdc3991-407a-4ba9-9244-e4d4c5bf649d)
+  ![image](https://github.com/user-attachments/assets/ad4cb282-8c40-46d6-a270-dface3c515cf)
+
 
 ### `extra_zip_files`
   How to return a .zip file:
