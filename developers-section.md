@@ -353,7 +353,7 @@ INPUTS_CALCULATION_MODULE = [
 ## 5. Outputs
 
 The Outputs are all the data that the CM will return to the be displayed in the Visualization Tool. Standards have been defined to ensure the frontend can display the data correctly. It can be found in `cm/app/api_v1/calculation_module.py`
-All the outputs should be retunred in the form of a dictionary named `result`. Find below an example:
+All the outputs should be returned in the form of a dictionary named `result`. Find below an example:
 
 ```
 "result":{
@@ -370,10 +370,10 @@ All the outputs should be retunred in the form of a dictionary named `result`. F
 
 
 ### `name`
-Name display at the top of the results in frontend
+Display name of the CM, shown in the frontend
 
 ### `indicator`
-Array of indicators, each item in the array must have:
+Array of indicators shown in the result panel. Each item in the array must have:
 
 * **`unit` (string):** unit of the indicator
 * **`name` (string):** name of the indicator
@@ -412,7 +412,7 @@ Array of graphs, each item in the array is contains the neccessary data to produ
 * <b style="color: red;">deprecated</b> **`xLabel`:** This attribute is not supported by chartjs anymore, to define the text displayed on x-axis, use the new syntax
 * <b style="color: red;">deprecated</b> **`yLabel`:** This attribute is not supported by chartjs anymore, to define the text displayed on y-axis, use the new syntax
     New syntax to specify axis names. (do not add to pie diagrams or it will add axis lines):
-
+New axis label syntax:  
 ```python
     "options": {
         "scales": {
@@ -480,8 +480,8 @@ Array of graphs, each item in the array is contains the neccessary data to produ
 
 * **`name` (string):** Should include "shapefile", name to be displayed on the frontend
 * **`path` (string):** path generated for the geotif file
-* **`type` (string):** type of the layer generated for symbology (legend). If set as custom, `symbology` must be defined. This case is useful for dynamic legend.
-* **`symbology` (array):** legend used for a layer of type `custom`, the symbology defines how the layer will be displayed in the frontend. It only is applied if the type is `custom`. The symbology should contain at least two elements including a case for the value 0 (or the lowest value that should not show on the map), and an opacity of 0, to avoid unwanted visual artifacts.
+* **`type` (string):** type of the layer generated for symbology (legend). If set as custom, `symbology` must be defined. This case is useful for dynamic legends.
+* **`symbology` (array):** legend used for a layer of type `custom`, the symbology defines how the layer will be displayed in the frontend. It only is applied if the type is `custom`. It should not be defined if the type is not `custom`. The symbology should contain at least two elements including a case for the value 0 (or the lowest value that should not show on the map), and an opacity of 0, to avoid unwanted visual artifacts.
 
 ```python
 [
@@ -518,7 +518,7 @@ array of raster layers
 
 * **`name` (string):** name to be displayed on the frontend
 * **`path` (string):** path generated for the geotif file
-* **`type` (string):** type of the layer generated for symbology (legend). If set as `custom`, `symbology` must be defined. This case is useful for dynamic legend.
+* **`type` (string):** type of the layer generated for symbology (legend). If set as `custom`, `symbology` must be defined. This case is useful for dynamic legends.
 * **`symbology` (array):** legend used for a layer of type `custom`, the symbology defines how the layer will be displayed in the frontend. It only is applied if the type is `custom`. The symbology should contain at least two elements including a case for the value 0 (or the lowest value that should not show on the map), and an opacity of 0, to avoid unwanted visual artifacts.
 ``` 
 "type": "custom",
