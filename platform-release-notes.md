@@ -4,7 +4,7 @@ title: "Platform release notes"
 
 CM = calculations modules 
 
-## Release 2.3 - 20.03.2023
+## Release 2.3 - 20.03.2025
 
 ### New:
 - Sharing layer with selected email
