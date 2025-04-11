@@ -4,7 +4,22 @@ title: "Platform release notes"
 
 CM = calculations modules 
 
-## Release 2.3 - 20.03.2025
+## Release 2.3.2 - 11.04.2025
+
+### User experience improvements:
+- Button "Stop CM" no more blinking and better CM shutdown management
+- Zoom and movement allowed during CM run, but deselection blocked
+- No infinite loading of CM in background (could slow down the platform)
+- Unification of layer categories (uppercase, between panels)
+- Version display in navbar and more advanced display in user window (useful for user assistance)
+
+### Bug fixes:
+- Import inputs in CM
+- Links of standalone CM's wiki
+- Auto update of list of layers at upload
+- Results of personal layers disappear when they are unchecked
+
+## Release 2.3.0-06.03.2025 & 2.3.1-20.03.2025
 
 ### New:
 - Sharing layer with selected email
