@@ -7,17 +7,19 @@ CM = calculations modules
 ## Release 2.3.2 - 11.04.2025
 
 ### User experience improvements:
-- Button "Stop CM" no more blinking and better CM shutdown management
-- Zoom and movement allowed during CM run, but deselection blocked
-- No infinite loading of CM in background (could slow down the platform)
+- "Stop CM" blinking button behaviour fixed
+- Improved management of canceling running CM
+- Map zoom and movement allowed when a CM is running, but unselect blocked
+- Found and fixed a backend issues that may have slowed down the platform (improved behaviour of platform for user)
 - Unification of layer categories (uppercase, between panels)
-- Version display in navbar and more advanced display in user window (useful for user assistance)
+- Version displayed in navbar, and more advanced version information displayed in "user" window (useful for user assistance)
 
 ### Bug fixes:
-- Import inputs in CM
-- Links of standalone CM's wiki
-- Auto update of list of layers at upload
-- Results of personal layers disappear when they are unchecked
+- Import of inputs in CM
+- Links to standalone CM's wiki
+- Auto update of list of personal layers upon upload
+- Results of personal layers are removed when layer is unchecked
+- Added a security timeout on GDAL operations in the backend, to prevent potential resource leaks
 
 ## Release 2.3.0-06.03.2025 & 2.3.1-20.03.2025
 
@@ -26,16 +28,16 @@ CM = calculations modules
 - New layers of population
 - New layer VKT form gravity model in mobility section
 - Possibility of returning csv or zip files via CM in addition to the results displayed
-- More charts options in CM
+- More charts options for CMs results
 - Custom legends or no legend allowed for CM layer
-- Popup message before production release
-- Upload of personal geojson layer
+- Popup message to warn users about production release
+- Upload of personal geojson layers
 - Button to access to the website: https://project.citiwatts.eu/
 - Wiki link updated: https://citiwatts.github.io/wiki/welcome-page/
 
 ### User experience improvements:
-- Tooltip showing the available CMS scales
-- Improve list of layer when uploading a file
+- Tooltip showing the available scales for running CMs
+- Improved list of layer when uploading a file, grouped by category
 - Order of calculation module
 - The data for a point of a personal layer of type industrial (excess heat, subsector and emissions) can be viewed by clicking on the map 
 
