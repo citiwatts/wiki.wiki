@@ -13,6 +13,7 @@ CM = calculations modules
 - Found and fixed a backend issues that may have slowed down the platform (improved behaviour of platform for user)
 - Unification of layer categories (uppercase, between panels)
 - Version displayed in navbar, and more advanced version information displayed in "user" window (useful for user assistance)
+- In CMs tab, when a CM is selected, the title of the CM and the "go back" button now stay at the top of the tab
 
 ### Bug fixes:
 - Import of inputs in CM
