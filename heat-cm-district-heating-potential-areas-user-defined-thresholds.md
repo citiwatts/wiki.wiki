@@ -2,8 +2,6 @@
 title: "Heat CM: District Heating Potential Areas: User-Defined Thresholds"
 ---
 
-Previous wiki: https://wiki.hotmaps.eu/en/CM-District-heating-potential-areas-user-defined-thresholds
-
 ## In A Glance
 This calculation module calculates district heating potential within the selected region using 2 threshold values: 1) Minimum heat demand in each hectare, 2) Minimum heat demand in a DH area. Areas within the selected region, which fulfill these conditions are returned as DH areas. Furthermore, the heat demand in these regions are return in form of indicators as DH potential.
 
