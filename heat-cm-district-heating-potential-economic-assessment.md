@@ -2,16 +2,15 @@
 title: "Heat CM: District Heating Potential: Economic Assessment"
 ---
 
+
+## In A Glance
+With this calculation module, you can determine potential district heating (DH) areas based on a simplified assessment of the heat distribution costs. Main inputs to the module are heat demand and gross floor area density maps, development of heat demand and market shares in DH areas, depreciation time, interest rate and a cost ceiling for the heat distribution costs. Outputs of the model are among all, DH areas, heat distribution costs and trench length.
+
+
+**[Go To Top](#top)**
+
 ## Introduction
-
-This calculation module enables users to identify potential district heating (DH) areas through a GIS-based method focused on estimating heat distribution costs. The core functionality is based on heat demand and gross floor area density maps, available for both base and target years.
-
-Users can either rely on the default datasets provided by the toolbox—such as the [heat demand density map](https://gitlab.com/hotmaps/heat/heat_tot_curr_density) and the [gross floor area density map](https://gitlab.com/hotmaps/gfa_tot_curr_density)—or upload their own layers via their Citiwatts account.
-
-The tool estimates DH potential by conducting sensitivity analyses on heat demand densities under user-defined conditions, such as grid cost ceiling, depreciation time, market shares in DH areas, and interest rate. Based on these inputs, the tool generates GIS layers that indicate areas suitable for DH development, accompanied by key output indicators such as heat distribution costs, trench length, and potential DH zones.
-
-This module supports planners and analysts in evaluating how various assumptions impact the feasibility and expansion of district heating networks.
-
+This calculation module uses a heat density map (HDM) of the base and target years and the gross floor area density map of the base year to propose a GIS-based method for determining potential DH areas with a specific focus on district heating (DH) grid costs. In the toolbox, user has the option to use default data set provided by the toolbox, namely [heat demand density map](https://gitlab.com/hotmaps/heat/heat_tot_curr_density) and the [gross floor area density map](https://gitlab.com/hotmaps/gfa_tot_curr_density), or use own layers of the same types that are uploaded to the personal citiwatts account. The DH areas are determined by performing sensitivity analyses on the HDM under consideration of the predefined heat distribution cost ceiling. The outputs are GIS layers that illustrate areas that are potentially suitable for the construction of DH with indicators belonging to each coherent area. The calculation module can be used to study the impact of parameters like grid cost ceiling and market share on the potential and expansion of the DH grids.
 
 **[Go To Top](#top)**
 
