@@ -82,6 +82,7 @@ The objective function aims to minimize the difference between heat generation c
 **[Go To Top](#top)**
 
 ## GitHub Repository Of This Calculation Module
+You can access the open-source code for this calculation module [here](https://vlhtuleap.hevs.ch/plugins/git/git-eranet/dispatch_module).
 
 **[Go To Top](#top)**
 
@@ -94,20 +95,30 @@ The objective function aims to minimize the difference between heat generation c
 **[Go To Top](#top)**
 
 ## How To Cite
-
+Ali Kök, in CitiWatts-Wiki, CM DH Supply.
 **[Go To Top](#top)**
 
 ## Authors And Reviewers
+This page is written by Ali Kök [EEG-TU Wien](https://eeg.tuwien.ac.at/).
+
+This page is reviewed by <Reviewer name> [<Reviewer institution>](<Reviewer institution website>).
 
 **[Go To Top](#top)**
 
 ## License
+Copyright © 2025: Ali Kök
+
+Creative Commons Attribution 4.0 International License
+
+This work is licensed under a Creative Commons CC BY 4.0 International License.
+
+SPDX-License-Identifier: CC-BY-4.0
+
+License-Text: https://spdx.org/licenses/CC-BY-4.0.html
 
 **[Go To Top](#top)**
 
 ## Acknowledgement
-
-**[Go To Top](#top)**
 
 **[Go To Top](#top)**
 
