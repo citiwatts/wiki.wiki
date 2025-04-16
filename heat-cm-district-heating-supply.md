@@ -87,6 +87,24 @@ You can access the open-source code for this calculation module [here](https://v
 **[Go To Top](#top)**
 
 ## Sample Run
+**<ins>WARNING:<ins>** The model does not a have default DH demand assumption. The users should provide it. Otherwise, the model will raise the error: "Notification: The annual DH demand is zero. Please provide a valid demand value".
+
+The "District heating demand (incl. grid losses)" input parameter can be found at the bottom of the "INPUTS" section.
+
+### Step 1: Select the region
+The DH Supply CM works on all geographical levels provided by the platform. Please note that the chosen area will be treated as a single-connected DH system.
+
+Select LAU2 region Vienna for this sample run.
+
+***Figure CM - DH Supply: Selection of the working region (LAU2)***
+<img src="https://github.com/citiwatts/wiki/raw/main/assets/CM-DH-Supply-AreaSelection.png">
+
+### Step 2: Enter the input parameters
+After selecting the region, users should click on the "Calculation Modules" tab located in the left pane. Next, click on "CM - District Heating Supply" to display the input options.
+The inputs are organized into several levels, ranging from the most basic to the most advanced. 
+
+***Figure CM - SAPHEA GEOPHIRES: Selection of the input parameters***
+
 
 **[Go To Top](#top)**
 
