@@ -15,6 +15,7 @@ Key Features:
 - Customisable parameters covering CAPEX/OPEX, efficiencies, lifetimes, CO₂ price, interest rate, and grid temperature limits
 
 Primary Outputs:
+
 - Optimal dispatch schedules and (if enabled) capacity expansions
 - Levelized Cost of Heat (LCOH) and full annual cost breakdown (investment annuity, O&M, fuel, CO₂, ramping)
 - Annual generation volumes (thermal and electrical) and CO₂ emissions
