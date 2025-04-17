@@ -3,12 +3,30 @@ title: "Heat CM: District Heating Supply"
 ---
 
 ## In A Glance
-This module can be run in two modes: 1)dispatch, 2)invest. In the dispatch mode, it calculates the cost-minimal operation of a portfolio of heat supply technologies in a defined district heating system for each hour of the year. The inputs to the module are hourly profiles for the heat demand in the network, for the potential heat supply from different sources and for energy carrier prices. Furthermore, cost and efficiency parameters for each technology are required. The module yields the costs of heat supply, the share of energy carriers used and the implied CO2 emissions. In the investment mode, the module optimises the capacities of installed heat supply technologies to cover heat demand.
+The District Heating Supply Calculation Module (CM) is a web‑based optimisation tool embedded in the Citiwatts Map platform. It helps planners design and operate district heating systems at hourly resolution by balancing technical constraints, operational costs, and investment decisions.
+
+Key Features:
+- Two operating modes
+   - Dispatch only: finds the least‑cost hourly operation of existing capacities
+   - Investment + dispatch: simultaneously selects new capacity additions and their dispatch
+- Hourly resolution for detailed insights into load matching, temperature constraints, and electricity‑price interactions
+- Multi‑technology support (CHP, boilers, heat pumps, waste‑to‑energy, solar thermal, excess heat)
+- Customisable parameters covering CAPEX/OPEX, efficiencies, lifetimes, CO₂ price, interest rate, and grid temperature limits
+
+Primary Outputs:
+- Optimal dispatch schedules and (if enabled) capacity expansions
+- Levelized Cost of Heat (LCOH) and full annual cost breakdown (investment annuity, O&M, fuel, CO₂, ramping)
+- Annual generation volumes (thermal and electrical) and CO₂ emissions
+- Technology share in both investment and dispatch
 
 **[Go To Top](#top)**
 
 ## Introduction
-This module can be run in two modes: 1) dispatch, 2) invest. In the dispatch mode, it calculates the cost-minimal operation of a portfolio of heat supply technologies in a defined district heating system for each hour of the year. The inputs to the module are hourly profiles for the heat demand in the network, for the potential heat supply from different sources and for energy carrier prices. Furthermore, cost and efficiency parameters for each technology are required. The module yields the costs of heat supply, the share of energy carriers used and the implied CO2 emissions. In the investment mode, the module optimises the capacities of installed heat supply technologies to cover heat demand.
+The District Heating Supply calculation module (CM) evaluates how best to meet a region’s district heating (DH) needs using a portfolio of supply technologies, ranging from boilers and heat pumps to CHP, waste‑to‑energy, solar thermal, and excess heat.
+
+In dispatch mode, the module takes pre‑installed capacities and solves an hourly linear optimisation to minimise operating costs (including fuel, electricity, and CO₂ costs) while respecting network temperature constraints.
+
+In investment + dispatch mode, the model simultaneously determines optimal capacity expansions and dispatch schedules to cover the annual load at lowest total cost. Users specify economic assumptions (investment cost, lifetimes, interest rate, CO₂ price) alongside demand and price profiles.
 
 <img src="https://github.com/citiwatts/wiki/raw/main/assets/concept.png">
 
