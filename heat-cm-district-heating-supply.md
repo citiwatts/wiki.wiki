@@ -5,12 +5,12 @@ title: "Heat CM: District Heating Supply"
 Previous wiki: https://wiki.hotmaps.eu/en/CM-District-heating-supply-dispatch
 
 ## In A Glance
-This module can be run in two modes: 1)dispatch, 2)invest. In the dispatch mode, it calculates the cost-minimal operation of a portfolio of heat supply technologies in a defined district heating system for each hour of the year. The inputs to the module are hourly profiles for the heat demand in the network, for the potential heat supply from different sources and for energy carrier prices. Furthermore, cost and efficiency parameters for each technology are required. The module yields the costs of heat supply, the share of energy carriers used and the implied CO2 emissions. In the invest mode, the module optimizes the capacities of installed heat supply technologies to cover heat demand.
+This module can be run in two modes: 1)dispatch, 2)invest. In the dispatch mode, it calculates the cost-minimal operation of a portfolio of heat supply technologies in a defined district heating system for each hour of the year. The inputs to the module are hourly profiles for the heat demand in the network, for the potential heat supply from different sources and for energy carrier prices. Furthermore, cost and efficiency parameters for each technology are required. The module yields the costs of heat supply, the share of energy carriers used and the implied CO2 emissions. In the investment mode, the module optimises the capacities of installed heat supply technologies to cover heat demand.
 
 **[Go To Top](#top)**
 
 ## Introduction
-This module can be run in two modes: 1) dispatch, 2) invest. In the dispatch mode, it calculates the cost-minimal operation of a portfolio of heat supply technologies in a defined district heating system for each hour of the year. The inputs to the module are hourly profiles for the heat demand in the network, for the potential heat supply from different sources and for energy carrier prices. Furthermore, cost and efficiency parameters for each technology are required. The module yields the costs of heat supply, the share of energy carriers used and the implied CO2 emissions. In the invest mode, the module optimizes the capacities of installed heat supply technologies to cover heat demand.
+This module can be run in two modes: 1) dispatch, 2) invest. In the dispatch mode, it calculates the cost-minimal operation of a portfolio of heat supply technologies in a defined district heating system for each hour of the year. The inputs to the module are hourly profiles for the heat demand in the network, for the potential heat supply from different sources and for energy carrier prices. Furthermore, cost and efficiency parameters for each technology are required. The module yields the costs of heat supply, the share of energy carriers used and the implied CO2 emissions. In the investment mode, the module optimises the capacities of installed heat supply technologies to cover heat demand.
 
 <img src="https://github.com/citiwatts/wiki/raw/main/assets/concept.png">
 
@@ -108,6 +108,8 @@ The main output indicators of the calculation module are:
 
 ### Platform Indicators
 Within the Citiwatts platform, key performance indicators (KPIs) are presented to offer a quick overview of the simulation results:
+
+<a id="table-outputs"></a>
 
 | Indicator                                               | Unit        | Description                                                                                               |
 |---------------------------------------------------------|-------------|-----------------------------------------------------------------------------------------------------------|
@@ -224,6 +226,8 @@ Select the LAU2 region Vienna for this sample run.
 ***Figure CM - District Heating Supply: Selection of the working region (LAU2)***
 <img src="https://github.com/citiwatts/wiki/raw/main/assets/CM-DH-Supply-AreaSelection.png">
 
+**[Go To Top](#top)**
+
 ### Step 2: Enter the input parameters
 After selecting the region, users should click on the "Calculation Modules" tab located in the left pane. Next, click on "CM - District Heating Supply" to display the input options.
 
@@ -234,6 +238,8 @@ The inputs are organised into several levels, ranging from the most basic to the
 ***Figure CM - District Heating Supply: Selection of the input parameters***
 <img src="https://github.com/citiwatts/wiki/raw/main/assets/CM-DH-Supply-Inputs.png">
 
+**[Go To Top](#top)**
+
 ### Step 3 (optional): Enter the basic input parameters
 
 After scrolling down in the inputs section, users will find the "Basic Inputs" category. The full list of parameters in this category, along with their default, maximum, and minimum values and descriptions, can be found in [Table: Basic Inputs](#table-basic-inputs).
@@ -241,19 +247,57 @@ After scrolling down in the inputs section, users will find the "Basic Inputs" c
 ***Figure CM - District Heating Supply: Selection of the basic input parameters***
 <img src="https://github.com/citiwatts/wiki/raw/main/assets/CM-DH-Supply-BasicInputs.png">
 
+**[Go To Top](#top)**
+
 ### Step 4 (optional): Enter the advanced input parameters (level 1)
 
-After further scrolling down in the inputs section, the user will find the "ADVANCED INPUTS: (LEVEL 1)" category. The full list of parameters in this category, along with their default, maximum, and minimum values and descriptions, can be found in [Table: Advanced Inputs](#table-advanced-inputs-1).
+After further scrolling down in the inputs section, the user will find the "ADVANCED INPUTS: (LEVEL 1)" category. The full list of parameters in this category, along with their default, maximum, and minimum values and descriptions, can be found in [Table: Advanced Inputs (level 1)](#table-advanced-inputs-1).
 
-***Figure CM -  District Heating Supply: Selection of the advanced input parameters (level 1)***
+***Figure CM - District Heating Supply: Selection of the advanced input parameters (level 1)***
 <img src="https://github.com/citiwatts/wiki/raw/main/assets/CM-DH-Supply-AdvancedInputsLvl1.png">
+
+**[Go To Top](#top)**
 
 ### Step 5 (optional): Enter the advanced input parameters (level 2)
 
-After further scrolling down in the inputs section, the user will find the "ADVANCED INPUTS: (LEVEL 2)" category. The full list of parameters in this category, along with their default, maximum, and minimum values and descriptions, can be found in [Table: Advanced Inputs](#table-advanced-inputs-2).
+After further scrolling down in the inputs section, the user will find the "ADVANCED INPUTS: (LEVEL 2)" category. The full list of parameters in this category, along with their default, maximum, and minimum values and descriptions, can be found in [Table: Advanced Inputs (level 2)](#table-advanced-inputs-2).
 
-***Figure CM -  District Heating Supply: Selection of the advanced input parameters (level 2)***
+***Figure CM - District Heating Supply: Selection of the advanced input parameters (level 2)***
 <img src="https://github.com/citiwatts/wiki/raw/main/assets/CM-DH-Supply-AdvancedInputsLvl2.png">
+
+**[Go To Top](#top)**
+
+### Step 6: Run the CM and retrieve the results
+
+#### Indicators
+Users can start the calculation by scrolling down to the bottom of the inputs section and clicking on the "RUN CM" button. The calculation might take from a few seconds to up to a few minutes, depending on the complexity of the problem. Then, a results tab will appear on the right-hand side of the screen. In this tab, the main indicators are displayed to offer a quick overview of the simulation results. The full list of indicators, alongside their units and descriptions, is available in [Table: Platform Indicators](#table-outputs).
+
+***Figure CM - District Heating Supply: Indicators displayed on the platform***
+<img src="https://github.com/citiwatts/wiki/raw/main/assets/CM-DH-Supply-Results.png">
+
+The users also have the option to export results. The buttons to export results are located at the bottom of the **INDICATORS** section. There are two methods available for exporting the results:
+
+**1. Exporting indicators**
+Click EXPORT INDICATORS to download a CSV file containing all of the summary indicators shown on the platform (LCOH, total costs, generation volumes, etc.).
+
+**2. Exporting detailed results**
+Click EXPORT EXTRA FILES to download a ZIP archive with two files:
+
+   - Excel Report (.xlsx)
+   Contains four worksheets—Load Profile, Electricity Price Profile, Sale Electricity Price Profile, and Thermal Generation Mix—so you can explore the full time‑series and breakdowns in your spreadsheet tool of choice.
+
+   - Load Duration Curve Plot (.png)
+   A high‑resolution image of the sorted hourly heating load by technology for quick inclusion in presentations or reports.
+
+**[Go To Top](#top)**
+
+#### Charts
+By clicking on "CHARTS" (just next to the "INDICATORS"), users can display the charts generated by the CM.
+
+The users also have the option to download the underlying data behind the charts. The buttons to export charts are located at the bottom of the **CHARTS** section.
+
+***Figure CM - District Heating Supply: Charts on the platform***
+<img src="https://github.com/citiwatts/wiki/raw/main/assets/CM-DH-Supply-Charts.png">
 
 **[Go To Top](#top)**
 
