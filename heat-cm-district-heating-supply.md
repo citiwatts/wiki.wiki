@@ -7,7 +7,6 @@ title: "Heat CM: District Heating Supply"
 The District Heating Supply Calculation Module (CM) is a web‑based optimisation tool embedded in the Citiwatts Map platform. It helps planners design and operate district heating systems at hourly resolution by balancing technical constraints, operational costs, and investment decisions.
 
 Key Features:
-
 * Two operating modes:
 1. Dispatch only: finds the least‑cost hourly operation of existing capacities
 2. Investment + dispatch: simultaneously selects new capacity additions and their dispatch
