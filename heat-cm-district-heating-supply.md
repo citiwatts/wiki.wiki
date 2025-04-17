@@ -2,8 +2,6 @@
 title: "Heat CM: District Heating Supply"
 ---
 
-Previous wiki: https://wiki.hotmaps.eu/en/CM-District-heating-supply-dispatch
-
 ## In A Glance
 This module can be run in two modes: 1)dispatch, 2)invest. In the dispatch mode, it calculates the cost-minimal operation of a portfolio of heat supply technologies in a defined district heating system for each hour of the year. The inputs to the module are hourly profiles for the heat demand in the network, for the potential heat supply from different sources and for energy carrier prices. Furthermore, cost and efficiency parameters for each technology are required. The module yields the costs of heat supply, the share of energy carriers used and the implied CO2 emissions. In the investment mode, the module optimises the capacities of installed heat supply technologies to cover heat demand.
 
