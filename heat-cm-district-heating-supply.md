@@ -27,6 +27,8 @@ District Heating Supply CM relies on various inputs. Some inputs are provided di
 
 The inputs are organized into several levels, ranging from the most basic to the most advanced. The following subsections give an complete list of inputs by their level.
 
+**[Go To Top](#top)**
+
 ### 1. Inputs
 The first level of input parameters is referred to as "INPUTS," which consists of the fundamental input parameters.
 
@@ -39,6 +41,8 @@ The first level of input parameters is referred to as "INPUTS," which consists o
 | **Mode of operation**                                                 | Investment + dispatch | – |  –             | Investment + dispatch, Dispatch only | “Investment + dispatch” allows new capacity investments; “Dispatch only” runs existing capacities.          |
 | **District heating demand** (incl. grid losses) (MWh)                 | 0           | 0       | 1e+102         |                                     | Total heating demand including network losses.                                                            |
 | **Average electricity price** (EUR/MWh)                               | 100         | -1e+102| 1e+102         |                                     | Used with the default hourly profile.                                                                     |
+
+**[Go To Top](#top)**
 
 ### 2. Basic Inputs
 
@@ -53,6 +57,8 @@ The first level of input parameters is referred to as "INPUTS," which consists o
 | **Lifetime** (years)                                                  | varies      | 0       | 100     |                                                                                    | *(Per technology)* e.g. CHP 28 a, Heat Pump 25 a, Excess Heat 20 a.                                          |
 | **Energy carrier**                                                    | –           | –       |         | wood pellets; electricity; bio gas; waste; radiation; excess heat; various       | *(Per technology)* Select each technology’s fuel/input.                                                     |
 
+**[Go To Top](#top)**
+
 ### 3. Advanced Inputs (Level 1)
 
 The table below lists the inputs in the Advanced Inputs (Level 1) category, which include emissions, energy carrier prices, and electricity pricing.
@@ -66,6 +72,7 @@ The table below lists the inputs in the Advanced Inputs (Level 1) category, whic
 | **Sale electricity price (select)**                                   | hotmaps default hourly profile | – |           | hotmaps default hourly profile; fix               | *(Per technology with export)* Method for sale price.                                                    |
 | **Fixed sale electricity price** (EUR/MWh)                            | 45          | -1e+102   | 1e+102    |                                                    | *(Per technology if “fix”)* Fixed sale price.                                                            |
 
+**[Go To Top](#top)**
 
 ### 4. Advanced Inputs (Level 2)
 The table below lists the inputs in the Advanced Inputs (Level 2) category, which include investment & operational cost parameters.
@@ -77,6 +84,7 @@ The table below lists the inputs in the Advanced Inputs (Level 2) category, whic
 | **OPEX var** (EUR/MWh)                                                | varies      | 0       | 1e+102          |             | *(Per technology)* Variable cost per MWh.                                                                 |
 | **Ramping cost** (EUR/MWh)                                            | varies      | 0       | 1e+102          |             | *(Per technology with ramp constraints)* Applicable to CHP and waste incineration.                              |
 
+**[Go To Top](#top)**
 
 ### Main outputs
 The main output indicators of the calculation module are:
