@@ -9,6 +9,7 @@ The District Heating Supply Calculation Module (CM) is a web‑based optimisatio
 Key Features:
 
 * Two operating modes
+
    * Dispatch only: finds the least‑cost hourly operation of existing capacities
    * Investment + dispatch: simultaneously selects new capacity additions and their dispatch
 * Hourly resolution for detailed insights into load matching, temperature constraints, and electricity‑price interactions
