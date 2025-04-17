@@ -14,18 +14,69 @@ This module can be run in two modes: 1) dispatch, 2) invest. In the dispatch mod
 
 <img src="https://github.com/citiwatts/wiki/raw/main/assets/concept.png">
 
-The method described here is to be understood as a first concept and can deviate from the actual implementation (model complexity, inputs and outputs, etc. must be seen from this point of view). This wiki page explains the version of the calculation module that is integrated into the toolbox. A **stand-alone version** of the calculation module is much more comprehensive and can be downloaded from **[here](https://github.com/tuw-eeg/hotmapsDispatch)**. This version requires, however, basic knowledge of Python programming. The **documentation** of the stand-alone version can be found **[here](https://hotmapsdispatch.readthedocs.io/en/latest/)**.
+The method described here is to be understood as a first concept and can deviate from the actual implementation (model complexity, inputs and outputs, etc., must be seen from this point of view). This wiki page explains the version of the calculation module that is integrated into the toolbox. A **stand-alone version** of the calculation module is much more comprehensive and can be downloaded from **[here](https://github.com/tuw-eeg/hotmapsDispatch)**. This version requires, however, basic knowledge of Python programming. The **documentation** of the stand-alone version can be found **[here](https://hotmapsdispatch.readthedocs.io/en/latest/)**.
 
 **[Go To Top](#top)**
 
-## Inputs And Outputs
+## Inputs
+District Heating Supply CM relies on various inputs. Some inputs are provided directly by the platform through its layers, while others come with default values that can be modified by users. Below is the summary of the main input parameters used by the model:
+- District heating demand of the grid (selected region)
+- Installed capacities of heat generators
+- Technical (efficiencies) and financial parameters(OPEX, CAPEX, lifetime) of heat generators
+- Profiles (time series of the heat demand, solar radiation, temperature, electricity prices, etc.)
 
-### Main inputs
-The module requires a long array of input parameters. The main input parameters are however:
-- Heat demand of the grid (selected region)
-- Installed capacities of heat generators/storage
-- Technical(en-efficiencies) and financial parameters(opex,capex,lifetime) of heat generators/storages
-- Profiles (time series of the heat demand, solar radiation, temperature, electricity prices, etc..)
+The inputs are organized into several levels, ranging from the most basic to the most advanced. The following subsections give an complete list of inputs by their level.
+
+### 1. Inputs
+The first level of input parameters is referred to as "INPUTS," which consists of the fundamental input parameters.
+
+| **Input Name**                                                        | **Default** | **Min** | **Max**        | **Options**                         | **Description**                                                                                           |
+|-----------------------------------------------------------------------|-------------|---------|----------------|-------------------------------------|-----------------------------------------------------------------------------------------------------------|
+| **Thermal output capacity**                                           | 0           | 0       | 1e+102 MW_th   |                                     | *(Per technology)* Existing installed capacity.                                                           |
+| **Max. installed capacity in investment mode**                        | 0           | 0       | 1e+102 MW_th   |                                     | *(Per technology)* Maximum investment capacity (0 = no limit).                                            |
+| **CO₂ Price** (EUR/tCO₂)                                              | 150         | 0       | 1e+102         |                                     | Sets the CO₂ emission cost factor.                                                                        |
+| **Interest rate** (%)                                                 | 4           | 0       | 100            |                                     | Used to calculate the annuity factor.                                                                     |
+| **Mode of operation**                                                 | Investment + dispatch | – |  –             | Investment + dispatch, Dispatch only | “Investment + dispatch” allows new capacity investments; “Dispatch only” runs existing capacities.          |
+| **District heating demand** (incl. grid losses) (MWh)                 | 0           | 0       | 1e+102         |                                     | Total heating demand including network losses.                                                            |
+| **Average electricity price** (EUR/MWh)                               | 100         | -1e+102| 1e+102         |                                     | Used with the default hourly profile.                                                                     |
+
+### 2. Basic Inputs
+
+| **Input Name**                                                        | **Default** | **Min** | **Max** | **Options**                                                                        | **Description**                                                                                           |
+|-----------------------------------------------------------------------|-------------|---------|---------|------------------------------------------------------------------------------------|-----------------------------------------------------------------------------------------------------------|
+| **Max. flow temperature** (°C)                                        | 70          | 0       | 150     |                                                                                    | Maximum flow temperature of the district heating network.                                                 |
+| **Min. flow temperature** (°C)                                        | 60          | 0       | 150     |                                                                                    | Minimum flow temperature of the district heating network.                                                 |
+| **Max. return temperature** (°C)                                      | 45          | 0       | 150     |                                                                                    | Maximum return temperature of the district heating network.                                               |
+| **Min. return temperature** (°C)                                      | 40          | 0       | 150     |                                                                                    | Minimum return temperature of the district heating network.                                               |
+| **Thermal efficiency**                                                | varies      | 0       | 1.0     |                                                                                    | *(Per technology)* e.g. CHP 0.76, Boiler 0.875, Solar 1.                                                     |
+| **Electrical efficiency**                                             | varies      | 0       | 1.0     |                                                                                    | *(Per technology with electricity output)* e.g. CHP 0.14, Incineration 0.2.                                 |
+| **Lifetime** (years)                                                  | varies      | 0       | 100     |                                                                                    | *(Per technology)* e.g. CHP 28 a, Heat Pump 25 a, Excess Heat 20 a.                                          |
+| **Energy carrier**                                                    | –           | –       |         | wood pellets; electricity; bio gas; waste; radiation; excess heat; various       | *(Per technology)* Select each technology’s fuel/input.                                                     |
+
+### 3. Advanced Inputs (Level 1)
+
+The table below lists the inputs in the Advanced Inputs (Level 1) category, which include emissions, energy carrier prices, and electricity pricing.
+
+| **Input Name**                                                        | **Default** | **Min**   | **Max**   | **Options**                                        | **Description**                                                                                           |
+|-----------------------------------------------------------------------|-------------|-----------|-----------|----------------------------------------------------|-----------------------------------------------------------------------------------------------------------|
+| **Emission factor** (tCO₂/MWh)                                        | varies      | -1e+102   | 1e+102    |                                                    | *(Per energy carrier)* e.g. bio gas 0.126, electricity 0.025, others as specified.                        |
+| **Energy carrier price** (EUR/MWh)                                    | varies      | -1e+102   | 1e+102    |                                                    | *(Per energy carrier)* e.g. waste 3; wood pellets 44; bio gas 40; excess heat 5; various 22.              |
+| **Electricity price (select)**                                        | hotmaps default hourly profile | – |           | hotmaps default hourly profile; fix               | *(Per technology)* Method for purchase price.                                                            |
+| **Fixed electricity price** (EUR/MWh)                                 | 45          | -1e+102   | 1e+102    |                                                    | *(Per technology if “fix”)* Fixed purchase price.                                                        |
+| **Sale electricity price (select)**                                   | hotmaps default hourly profile | – |           | hotmaps default hourly profile; fix               | *(Per technology with export)* Method for sale price.                                                    |
+| **Fixed sale electricity price** (EUR/MWh)                            | 45          | -1e+102   | 1e+102    |                                                    | *(Per technology if “fix”)* Fixed sale price.                                                            |
+
+
+### 4. Advanced Inputs (Level 2)
+The table below lists the inputs in the Advanced Inputs (Level 2) category, which include investment & operational cost parameters.
+
+| **Input Name**                                                        | **Default** | **Min** | **Max / Units** | **Options** | **Description**                                                                                           |
+|-----------------------------------------------------------------------|-------------|---------|-----------------|-------------|-----------------------------------------------------------------------------------------------------------|
+| **Investment cost** (EUR/MW_th)                                       | varies      | 0       | 1e+102          |             | *(Per technology)* e.g. CHP 1 055 000; Incineration 3 200 000; Boiler 107 000; etc.                         |
+| **OPEX fix** (EUR/(MW·yr))                                            | varies      | 0       | 1e+102          |             | *(Per technology)* Annual fixed operational cost.                                                         |
+| **OPEX var** (EUR/MWh)                                                | varies      | 0       | 1e+102          |             | *(Per technology)* Variable cost per MWh.                                                                 |
+| **Ramping cost** (EUR/MWh)                                            | varies      | 0       | 1e+102          |             | *(Per technology with ramp constraints)* Applicable to CHP and waste incineration.                              |
+
 
 ### Main outputs
 The main output indicators of the calculation module are:
@@ -33,7 +84,7 @@ The main output indicators of the calculation module are:
 - Investment, operation and fuel costs
 - Heat generation mix per heat generator
 - CO2 Emissions
-- Full Load Hours,
+- Full Load Hours
 
 **[Go To Top](#top)**
 
