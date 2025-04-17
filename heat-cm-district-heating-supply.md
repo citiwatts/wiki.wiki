@@ -32,6 +32,8 @@ The inputs are organized into several levels, ranging from the most basic to the
 ### 1. Inputs
 The first level of input parameters is referred to as "INPUTS," which consists of the fundamental input parameters.
 
+<a id="table-inputs"></a>
+
 | **Input Name**                                                        | **Default** | **Min** | **Max**        | **Options**                         | **Description**                                                                                           |
 |-----------------------------------------------------------------------|-------------|---------|----------------|-------------------------------------|-----------------------------------------------------------------------------------------------------------|
 | **Thermal output capacity**                                           | 0           | 0       | 1e+102 MW_th   |                                     | *(Per technology)* Existing installed capacity.                                                           |
@@ -45,6 +47,8 @@ The first level of input parameters is referred to as "INPUTS," which consists o
 **[Go To Top](#top)**
 
 ### 2. Basic Inputs
+
+<a id="table-basic-inputs"></a>
 
 | **Input Name**                                                        | **Default** | **Min** | **Max** | **Options**                                                                        | **Description**                                                                                           |
 |-----------------------------------------------------------------------|-------------|---------|---------|------------------------------------------------------------------------------------|-----------------------------------------------------------------------------------------------------------|
@@ -63,6 +67,8 @@ The first level of input parameters is referred to as "INPUTS," which consists o
 
 The table below lists the inputs in the Advanced Inputs (Level 1) category, which include emissions, energy carrier prices, and electricity pricing.
 
+<a id="table-advanced-inputs-1"></a>
+
 | **Input Name**                                                        | **Default** | **Min**   | **Max**   | **Options**                                        | **Description**                                                                                           |
 |-----------------------------------------------------------------------|-------------|-----------|-----------|----------------------------------------------------|-----------------------------------------------------------------------------------------------------------|
 | **Emission factor** (tCO₂/MWh)                                        | varies      | -1e+102   | 1e+102    |                                                    | *(Per energy carrier)* e.g. bio gas 0.126, electricity 0.025, others as specified.                        |
@@ -77,6 +83,8 @@ The table below lists the inputs in the Advanced Inputs (Level 1) category, whic
 ### 4. Advanced Inputs (Level 2)
 The table below lists the inputs in the Advanced Inputs (Level 2) category, which include investment & operational cost parameters.
 
+<a id="table-advanced-inputs-2"></a>
+
 | **Input Name**                                                        | **Default** | **Min** | **Max / Units** | **Options** | **Description**                                                                                           |
 |-----------------------------------------------------------------------|-------------|---------|-----------------|-------------|-----------------------------------------------------------------------------------------------------------|
 | **Investment cost** (EUR/MW_th)                                       | varies      | 0       | 1e+102          |             | *(Per technology)* e.g. CHP 1 055 000; Incineration 3 200 000; Boiler 107 000; etc.                         |
@@ -86,7 +94,9 @@ The table below lists the inputs in the Advanced Inputs (Level 2) category, whic
 
 **[Go To Top](#top)**
 
-### Main outputs
+## Outputs
+Upon completion of a simulation, the District Heating Supply CM generates a comprehensive set of outputs that provide insights into the technical and economic performance of the DH system. These outputs are accessible through the Citiwatts platform and are also available for download in various formats.
+
 The main output indicators of the calculation module are:
 - Heat generation costs
 - Investment, operation and fuel costs
@@ -96,9 +106,65 @@ The main output indicators of the calculation module are:
 
 **[Go To Top](#top)**
 
+### Platform Indicators
+Within the Citiwatts platform, key performance indicators (KPIs) are presented to offer a quick overview of the simulation results:
+
+| Indicator                                               | Unit        | Description                                                                                               |
+|---------------------------------------------------------|-------------|-----------------------------------------------------------------------------------------------------------|
+| Total LCOH                                              | EUR/MWh     | Levelized Cost of Heat: the average cost per megawatt‑hour of thermal energy produced.                   |
+| Annual Total Costs                                      | EUR/yr      | Sum of all annual costs (investment annuity, O&M, fuel, CO₂, ramping).                                    |
+| Total Revenue From Electricity                          | EUR/yr      | Total revenue earned from electricity sales.                                                              |
+| Total Thermal Generation                                | MWh/yr      | Total thermal energy produced in one year.                                                                |
+| Total Electricity Generation                            | MWh/yr      | Total electrical energy produced in one year.                                                             |
+| Total Investment Costs                                  | EUR/yr      | Annualized investment cost across all technologies.                                                       |
+| Total O&M Costs                                         | EUR/yr      | Total fixed and variable operation & maintenance costs per year.                                          |
+| Total Fuel Costs                                        | EUR/yr      | Total annual cost of all fuel inputs.                                                                     |
+| Total CO₂ Costs                                         | EUR/yr      | Annual cost associated with CO₂ emissions (at the chosen CO₂ price).                                       |
+| Total Ramping Costs                                     | EUR/yr      | Annual cost incurred by ramping up/down dispatchable units.                                               |
+| Total CO₂ Emissions                                     | t/yr        | Total CO₂ emitted per year by all technologies.                                                           |
+| Total Heat Demand                                       | MWh/yr      | Annual district heating demand (including grid losses).                                                   |
+| Total Final Energy Demand                               | MWh/yr      | Total energy used (input) to satisfy the DH demand.                                            |
+| NUTS‑level profiles used                                | –           | Regions used for heat‑load and electricity‑price time series.                              |
+| Peak heat load                                          | MW          | Maximum instantaneous heat load in the district heating network.                                          |
+
+
+**[Go To Top](#top)**
+
+### Charts
+
+In addition to the indicators, several charts are available in the "Charts" tab. These charts provide a breakdown of the overall system-level indicators by technology or energy carrier, allowing for a more detailed comparison.
+
+**[Go To Top](#top)**
+
+## Additional Output Files
+Beyond the summary indicators shown on the platform, the module generates a ZIP archive containing a load duration curve plot in PNG format and an Excel workbook with detailed outputs. This workbook allows you to dig deeper into time‑series data and technology breakdowns:
+
+- Load Duration Curve Plot (.png)
+A high‑resolution image of the sorted hourly district‑heating load (stacked by technology).
+
+- Excel Report (.xlsx)
+A multi‑sheet workbook with:
+
+   - Load Profile
+   Hourly district‑heating load sorted into a duration curve.
+
+   - Electricity Price Profile
+   Time series of the purchase price used for each hour (default hourly profile or your fixed value).
+
+   - Sale Electricity Price Profile
+   Time series of the sale price used for each hour (default hourly profile or your fixed value).
+
+   - Thermal Generation Mix
+   Hourly split of thermal generation by technology.
+
+Users can use these outputs for detailed plots, custom analysis, and integration with your own tools.
+
+
+**[Go To Top](#top)**
+
 ## Method
 The module is implemented as a linear program and can be used on the one hand as a pure dispatch model and on the other hand for investment planning to cover a load profile.
-The objective function aims to minimize the difference between heat generation costs and electricity production revenues.
+The objective function aims to minimise the difference between heat generation costs and electricity production revenues.
 
 ### Equation fragments of the linear program:
 
@@ -153,17 +219,41 @@ The "District heating demand (incl. grid losses)" input parameter can be found a
 ### Step 1: Select the region
 The DH Supply CM works on all geographical levels provided by the platform. Please note that the chosen area will be treated as a single-connected DH system.
 
-Select LAU2 region Vienna for this sample run.
+Select the LAU2 region Vienna for this sample run.
 
-***Figure CM - DH Supply: Selection of the working region (LAU2)***
+***Figure CM - District Heating Supply: Selection of the working region (LAU2)***
 <img src="https://github.com/citiwatts/wiki/raw/main/assets/CM-DH-Supply-AreaSelection.png">
 
 ### Step 2: Enter the input parameters
 After selecting the region, users should click on the "Calculation Modules" tab located in the left pane. Next, click on "CM - District Heating Supply" to display the input options.
-The inputs are organized into several levels, ranging from the most basic to the most advanced. 
 
-***Figure CM - SAPHEA GEOPHIRES: Selection of the input parameters***
+The inputs are organised into several levels, ranging from the most basic to the most advanced. The first level of input parameters is referred to as "INPUTS," which consists of the fundamental input parameters. The full list of parameters in this category, along with their default, maximum, and minimum values and descriptions, can be found in [Table: Inputs](#table-inputs).
 
+**Enter the DH Demand parameter of 3000000 MWh for this sample run.**
+
+***Figure CM - District Heating Supply: Selection of the input parameters***
+<img src="https://github.com/citiwatts/wiki/raw/main/assets/CM-DH-Supply-Inputs.png">
+
+### Step 3 (optional): Enter the basic input parameters
+
+After scrolling down in the inputs section, users will find the "Basic Inputs" category. The full list of parameters in this category, along with their default, maximum, and minimum values and descriptions, can be found in [Table: Basic Inputs](#table-basic-inputs).
+
+***Figure CM - District Heating Supply: Selection of the basic input parameters***
+<img src="https://github.com/citiwatts/wiki/raw/main/assets/CM-DH-Supply-BasicInputs.png">
+
+### Step 4 (optional): Enter the advanced input parameters (level 1)
+
+After further scrolling down in the inputs section, the user will find the "ADVANCED INPUTS: (LEVEL 1)" category. The full list of parameters in this category, along with their default, maximum, and minimum values and descriptions, can be found in [Table: Advanced Inputs](#table-advanced-inputs-1).
+
+***Figure CM -  District Heating Supply: Selection of the advanced input parameters (level 1)***
+<img src="https://github.com/citiwatts/wiki/raw/main/assets/CM-DH-Supply-AdvancedInputsLvl1.png">
+
+### Step 5 (optional): Enter the advanced input parameters (level 2)
+
+After further scrolling down in the inputs section, the user will find the "ADVANCED INPUTS: (LEVEL 2)" category. The full list of parameters in this category, along with their default, maximum, and minimum values and descriptions, can be found in [Table: Advanced Inputs](#table-advanced-inputs-2).
+
+***Figure CM -  District Heating Supply: Selection of the advanced input parameters (level 2)***
+<img src="https://github.com/citiwatts/wiki/raw/main/assets/CM-DH-Supply-AdvancedInputsLvl2.png">
 
 **[Go To Top](#top)**
 
