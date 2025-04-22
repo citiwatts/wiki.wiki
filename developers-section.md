@@ -184,7 +184,7 @@ Category of the calculation module. It is used to group CMs in the left panel of
 Url of the page in the wiki
 
 ### `cm_url`
-<b style="color: red;">@todo analyse utililty of this</b>  
+(A remnant of the past, left empty.)
 
 ### `cm_description`
 Description shown in the frontend, must be completed by CM developer
@@ -197,7 +197,7 @@ Can be empty/not defined. If specified, this parameter will disable all scales n
 Different scales allowed: NUTS 0, NUTS 1, NUTS 2, NUTS 3, LAU 2, Hectare. Example: `"authorized_scale":["NUTS 3", "LAU 2", "Hectare"],`
 
 ### `layers_needed`
-<b style="color: red;">@todo check what it is used for, if it is even used. This field is most likely deprecated, investigation is under way.</b>
+(A remnant of the past, left empty.)
 
 ### `type_layer_needed`
 Raster layers needed to run the calculation module.
