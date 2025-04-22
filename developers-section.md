@@ -664,9 +664,9 @@ Once connected to the SFTP server, the user can view a folder by module calculat
 
 ## 7. Development guidelines & Helper functions
 <b style="color: red;">@todo</b> 
-* Where to code the calculation logic of the CM? -> see [signature and inputs](#signature-and-inputs)
-* How to retrieve the fields and the layers
-* Helper functions
+  * Where to code the calculation logic of the CM? -> see [signature and inputs](#signature-and-inputs)
+  * How to retrieve the fields and the layers
+  * Helper functions
 
 **[Go To Top](#top)**
 
