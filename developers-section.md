@@ -52,8 +52,8 @@ Navigate to the layer/CM list: Your newly added CM should be visible as an optio
 
 ### Start working on your CM
 All new CMs are based on the Scale heat and cool density maps, also known as the Base CM. The Base CM has two purpose:
-- 1. An actual CM, it takes a heat demand layer and a multiplication factor, and it returns a heat demand layer multiplied by the factor
-- 2. A basic and documented example to help in the development of other CMs
+1. An actual CM, it takes a heat demand layer and a multiplication factor, and it returns a heat demand layer multiplied by the factor
+2. A basic and documented example to help in the development of other CMs
 
 #### Change the inputs
 
