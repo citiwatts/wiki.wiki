@@ -5,7 +5,7 @@ title: "Develop CMs"
 ## 1. Calculation Modules
 
 A Calculation Module is a plug-in application that expends the Visualization Tool. They are used to perform calculations on georeferenced data.  
-In this documentation, we refer to a Calcuation Module as a **CM**. List of existing calculation module can be found on the main [Readme](https://vlhtuleap.hevs.ch/plugins/git/git-eranet/Visualization_tool)
+In this documentation, we refer to a Calculation Module as a **CM**. List of existing calculation module can be found on the main [Readme](https://vlhtuleap.hevs.ch/plugins/git/git-eranet/Visualization_tool)
 
 This documentation is meant for the CM developers, who write the calculation logic.
 
@@ -20,7 +20,7 @@ Meaning, to work on the development of a CM, the Visualization Tool is needed fo
 
 Follow the steps from the main [Readme](https://vlhtuleap.hevs.ch/plugins/git/git-eranet/Visualization_tool) to run it locally on your machine.
 
-To acces to the logs, see chapter [logs](#6-logs)
+To access to the logs, see chapter [logs](#6-logs)
 
 ### Adding a new CM
 1. Contact citiwatts@hevs.ch to create a new git for your CM. Please specify a name, a repo name (no space, lower case) and which [vlhtuleap](https://vlhtuleap.hevs.ch) accounts need access to it.
@@ -38,6 +38,32 @@ To acces to the logs, see chapter [logs](#6-logs)
     ```
     
     All link of CM can be found on the main [Readme](https://vlhtuleap.hevs.ch/plugins/git/git-eranet/Visualization_tool)
+
+### Visual Checkpoint: What You Should See
+At this point, you should verify that your local development environment is running correctly.
+
+Open Docker Desktop: You should see running containers for the Visualization Tool and its components:  
+![image](https://github.com/user-attachments/assets/772eeead-951b-4fef-8acc-363f3a97d7e0)
+
+Open your browser to http://localhost:4200 : The Visualization Tool UI should load.
+
+Navigate to the layer/CM list: Your newly added CM should be visible as an option:  
+![image](https://github.com/user-attachments/assets/3c282e01-80c8-4b6f-80b8-7e48a63c0693)
+
+### Start working on your CM
+All new CMs are based on the Scale heat and cool density maps, also known as the Base CM. The Base CM has two purpose:
+- 1. An actual CM, it takes a heat demand layer and a multiplication factor, and it returns a heat demand layer multiplied by the factor
+- 2. A basic and documented example to help in the development of other CMs
+
+#### Change the inputs
+
+#### Modify the calculation logic
+
+#### Change the outputs
+
+#### Update the tests for the pipeline
+
+#### Pushing the code on Git
 
 **[Go To Top](#top)**
 
