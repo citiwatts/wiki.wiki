@@ -56,22 +56,28 @@ All new CMs are based on the Scale heat and cool density maps, also known as the
 2. A basic and documented example to help in the development of other CMs
 
 #### Change the inputs
-Since your CM starts as a duplicate of the Base CM, the first element you will want to change is the inputs. See the chapter https://github.com/citiwatts/wiki/wiki/developers-section#4-signature--inputs to learn what type of inputs are available and how to change them. 
+Since your CM starts as a duplicate of the Base CM, the first element you will want to change is the inputs. See the chapter [Signature & Inputs](#4-signature--inputs) to learn what type of inputs are available and how to change them. 
 After modifying the code of the CM, save the files and restart the dockers as explained in the VisualizationTool README.
 
 #### Modify the calculation logic
 The calculation happens in `calculation_modules\base_calculation_module\cm\app\api_v1\calculation_module.py` in the `def calculation()` method. 
-See the Base CM or your own CM documentation for a detailed documentation of the process. No other files in the CMs should be modified to implement the calculation logic.  
+See the Base CM, or your own CM documentation, for a detailed documentation of the process. No other files in the CMs should be modified to implement the calculation logic.  
 
 If you need additional files, or if you wish to split the logic into dedicated functions in dedicated files, you can add them to the `calculation_modules\base_calculation_module\cm\app\api_v1\my_calculation_module_directory` folder.  
 
 For the generation of layers that will be returned by the CM, you will find helper functions in the `calculation_modules\base_calculation_module\cm\app\helper.py` file.
 
 #### Change the outputs
+The outputs are all the information that the CM will return to the VisualizationTool. Those can be key-values (indicators), csv and zip files, and all the layers to be displayed. The outputs are returned by the `return` statement of the `def calculation()` method. 
+See the chapter [Outputs](#5-outputs) for more informations on what data can be returned as output and how to format them.
 
 #### Update the tests for the pipeline
+Unit testing is used to ensure code quality in the CM, and to avoid regression during development. Tests must be set-up and kept up-to-date for the CM to be accepted for development and production deployment.  
+See the chapter [Tests](#8-tests) for more informations on what data can be returned as output and how to format them.
 
-#### Pushing the code on Git
+#### Git and version control
+The `main` branch is managed by the HES-SO, so all development work should be done on the `develop` branch, or parallel branches that get merged into develop.
+
 
 **[Go To Top](#top)**
 
