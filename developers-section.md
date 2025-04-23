@@ -702,15 +702,7 @@ Once connected to the SFTP server, the user can view a folder by module calculat
 
 **[Go To Top](#top)**
 
-## 7. Development guidelines & Helper functions
-<b style="color: red;">@todo</b> 
-  * Where to code the calculation logic of the CM? -> see [signature and inputs](#signature-and-inputs)
-  * How to retrieve the fields and the layers
-  * Helper functions
-
-**[Go To Top](#top)**
-
-## 8. Tests
+## 7. Tests
 CM developers are encouraged to utilize Unit Tests to enhance the quality of their CM code. By identifying bugs early, ensuring expected functionality, and automating testing, Unit Tests streamline development. They also make refactoring safer, improve code structure, and simplify debugging.
 
 ### Reminder
