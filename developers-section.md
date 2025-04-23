@@ -56,8 +56,16 @@ All new CMs are based on the Scale heat and cool density maps, also known as the
 2. A basic and documented example to help in the development of other CMs
 
 #### Change the inputs
+Since your CM starts as a duplicate of the Base CM, the first element you will want to change is the inputs. See the chapter https://github.com/citiwatts/wiki/wiki/developers-section#4-signature--inputs to learn what type of inputs are available and how to change them. 
+After modifying the code of the CM, save the files and restart the dockers as explained in the VisualizationTool README.
 
 #### Modify the calculation logic
+The calculation happens in `calculation_modules\base_calculation_module\cm\app\api_v1\calculation_module.py` in the `def calculation()` method. 
+See the Base CM or your own CM documentation for a detailed documentation of the process. No other files in the CMs should be modified to implement the calculation logic.  
+
+If you need additional files, or if you wish to split the logic into dedicated functions in dedicated files, you can add them to the `calculation_modules\base_calculation_module\cm\app\api_v1\my_calculation_module_directory` folder.  
+
+For the generation of layers that will be returned by the CM, you will find helper functions in the `calculation_modules\base_calculation_module\cm\app\helper.py` file.
 
 #### Change the outputs
 
