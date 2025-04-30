@@ -87,7 +87,7 @@ Current DH market share in DH areas | % | 30
 Expected DH market share in DH areas at the end of the investment period | % | 60
 Min. heat demand to be supplied to DH areas by DH system at the end of the investment period | GWh | 3
 Min. heat demand in each hectare of DH areas at the target year. Change if it's absolutely necessary. | MWh | 20
-DH grid cost ceiling - Avg. DH grid cost in a DH area may not exceed this value | - | 25
+DH grid cost ceiling - Avg. DH grid cost in a DH area may not exceed this value | - | 45
 Depreciation time | years | 30
 Discount rate | % | 5
 Supply temperature | °C | 80
