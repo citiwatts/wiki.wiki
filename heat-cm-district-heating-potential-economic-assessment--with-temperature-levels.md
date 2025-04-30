@@ -68,9 +68,51 @@ The input layers and parameters, as well as output layers and parameters for the
 
 ## GitHub Repository Of This Calculation Module
 The most recent development of this calculation module is available [Here](https://vlhtuleap.hevs.ch/plugins/git/git-eranet/dh_temperature_level).
+
 **[Go To Top](#top)**
 
 ## Sample Run
+To run the calculation module, select the city of **Offenbach am Main** in Germany. Use the navigation bar to quickly zoom into the city. Use the boundary selection at the LAU2 level.
+![Screenshot 2025-04-30 134557](https://github.com/user-attachments/assets/38a90462-971d-4aa7-92dd-70cb8d7f11e8)
+
+Go to the calculation module tab and select the CM "district heating temperature level". Below you find the list of the input parameters that you can enter. As input layers, we use the default layers. However, it is possible to use your own layers from the user account if you have such layers. Furthermore, it is possible to use CM "Scale heat and cool density maps" or CM "Demand projection" to calculate future heat demand densities. 
+
+Parameter | Unit | Value
+-- | -- | --
+Country - Construction cost constant and coefficient | - | DE: (349, 4273)
+First year of investment | - | 2025
+Last year of investment | - | 2045
+Current DH market share in DH areas | % | 30
+Expected DH market share in DH areas at the end of the investment period | % | 60
+Min. heat demand to be supplied to DH areas by DH system at the end of the investment period | GWh | 3
+Min. heat demand in each hectare of DH areas at the target year. Change if it's absolutely necessary. | MWh | 20
+DH grid cost ceiling - Avg. DH grid cost in a DH area may not exceed this value | - | 45
+Depreciation time | years | 30
+Discount rate | % | 4
+Max. allowed   trench length constructed additionally per year | km | 100000000
+Existing trench length. Accurate value is required if annual additional trench length should be limited. | km | 100000000
+Use country-specific construction cost values? If not, provide them separately under the   BASIC INPUTS. | - | Yes
+
+
+Run the calculation module and wait until the calculation is over. Below you find the list of the indicators and identified DH areas.
+
+
+indicator | value | unit
+-- | -- | --
+Country | DE | DE
+Total demand in selected region in the   first year of investment | 982.41 | GWh
+Total demand in selected region in the   last year of investment | 982.41 | GWh
+Total DH potential in selected region in   the first year of investment | 293.54 | GWh
+Total DH potential in selected region in   the last year of investment | 587.08 | GWh
+Absolute DH grid costs at start year   (2025) | 346.3 | Mio. EUR
+DH grid costs per unit of energy | 41.76 | EUR/MWh
+DH distribution pipe costs per unit of   energy | 26.26 | EUR/MWh
+DH service pipe costs per unit of energy | 15.5 | EUR/MWh
+DH distribution pipe costs per meter of   trench | 723.42 | EUR/m
+DH service pipe costs per meter of trench | 475.24 | EUR/m
+Total distribution pipe trench length | 301.03 | km
+Total service pipe trench length | 270.45 | km
+Total number of coherent areas | 1 |  
 
 **[Go To Top](#top)**
 
