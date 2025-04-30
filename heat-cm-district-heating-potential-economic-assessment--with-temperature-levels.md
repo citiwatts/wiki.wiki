@@ -131,6 +131,8 @@ Operational & Maintenance costs for reference supply/return temperature (90°C/6
 
 ## How To Cite
 
+
+
 **[Go To Top](#top)**
 
 ## Authors And Reviewers
@@ -142,6 +144,8 @@ Operational & Maintenance costs for reference supply/return temperature (90°C/6
 **[Go To Top](#top)**
 
 ## Acknowledgement
+
+This project has received funding in the framework of the joint programming initiative ERA-Net Smart Energy Systems's focus initiative Digital Transformation for the Energy Transition, with support from the European Unions's Horizon 2020 research and innovation programme grant agreement No 883973.
 
 **[Go To Top](#top)**
 
