@@ -28,9 +28,9 @@ The input layers and parameters, as well as output layers and parameters for the
   * DH grid cost ceiling - Avg. DH grid cost in a DH area may not exceed this value [EUR/MWh]
   * Depreciation time [years]
   * Discount rate [%]
-  * Discount rate [%]
-  * Discount rate [%]
-
+  * Supply temperature [°C]
+  * Return temperature [°C]
+  * Full load hours
   * Max. allowed trench length constructed additionally per year [km/year]
   * Existing trench length. Accurate value is required if annual additional trench length should be limited. [km]
   * Use country-specific construction cost values? If not, provide them separately under the BASIC INPUTS.
@@ -52,18 +52,13 @@ The input layers and parameters, as well as output layers and parameters for the
   * Total demand in the selected region in the last year of investment [GWh]
   * Total DH potential in the selected region in the first year of investment [GWh]
   * Total DH potential in the selected region in the last year of investment [GWh]
-  * Absolute DH grid costs at the start year (YYYY) [Mio. EUR]
-  * DH grid costs per unit of energy [EUR/MWh]
-  * DH distribution pipe costs per unit of energy [EUR/MWh]
-  * DH service pipe costs per unit of energy [EUR/MWh]
-  * DH distribution pipe costs per meter of trench [EUR/m]
-  * DH service pipe costs per meter of trench [EUR/m]
   * Total distribution pipe trench length [km]
-  * Total service pipe trench length [km]
   * Total number of coherent areas
-
-* Output layer:
-  * Potential DH areas - Shapefile: containing indicators for each identified coherent area
+  * Reference supply/return temperature
+  * Heat distribution costs for user-defined supply/return temperature (without service pipes)
+  * Heat distribution costs for reference supply/return temperature (90°C/60°C) (without service pipes)
+  * Operational & Maintenance costs for user-defined supply/return temperature in 2030
+  * Operational & Maintenance costs for reference supply/return temperature (90°C/60°C) in 2030
 
 **[Go To Top](#top)**
 
@@ -72,6 +67,7 @@ The input layers and parameters, as well as output layers and parameters for the
 **[Go To Top](#top)**
 
 ## GitHub Repository Of This Calculation Module
+[Here](https://vlhtuleap.hevs.ch/plugins/git/git-eranet/dh_temperature_level) you get the bleeding-edge development for this calculation module.
 
 **[Go To Top](#top)**
 
