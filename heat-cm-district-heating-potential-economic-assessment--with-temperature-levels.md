@@ -3,14 +3,67 @@ title: "Heat CM: District Heating Potential: Economic Assessment - With Temperat
 ---
 
 ## In A Glance
+With this calculation module, you can perform an economic assessment of district-heating (DH) potential and the associated grid investments while explicitly accounting for different supply- and return-temperature levels. Main inputs to the module are heat-demand and gross-floor-area density maps, projected heat-demand and DH-market-share trajectories, user-defined supply/return temperature pairs, country-specific pipe-cost coefficients, depreciation time, discount rate, and a cost ceiling for average heat-distribution costs. Outputs of the model are among all, DH areas, temperature-specific heat-distribution costs, required trench length, and associated operation-and-maintenance expenses.
 
 **[Go To Top](#top)**
 
 ## Introduction
+This calculation module uses a heat density map (HDM) of the base and target years and the gross floor area density map of the base year to propose a GIS-based method for determining potential DH areas, with a special emphasis on how the chosen supply- and return-temperature levels influence DH-grid costs. In the toolbox, user has the option to use default data set provided by the toolbox, namely [heat demand density map](https://gitlab.com/hotmaps/heat/heat_tot_curr_density) and the [gross floor area density map](https://gitlab.com/hotmaps/gfa_tot_curr_density), or use own layers of the same types that are uploaded to the personal citiwatts account. The DH areas are determined by performing sensitivity analyses on the HDM under consideration of the predefined heat distribution cost ceiling. The resulting outputs are temperature-specific indicators such as change in distribution-grid cost, trench length, and operation-and-maintenance (O&M) expenses.
 
 **[Go To Top](#top)**
 
 ## Inputs And Outputs
+The input layers and parameters, as well as output layers and parameters for the CM, are as follows:
+
+**Input parameters and layers are:**
+
+* Input Parameters
+  * Country - Construction cost constant and coefficient: Default values
+  * First year of investment
+  * Last year of investment
+  * Current DH market share in DH areas [%]
+  * Expected DH market share in DH areas at the end of the investment period [%]
+  * Min. heat demand to be supplied to DH areas by DH system at the end of the investment period [GWh]
+  * Min. heat demand in each hectare of DH areas at the target year. Change if it's absolutely necessary. [MWh]
+  * DH grid cost ceiling - Avg. DH grid cost in a DH area may not exceed this value [EUR/MWh]
+  * Depreciation time [years]
+  * Discount rate [%]
+  * Discount rate [%]
+  * Discount rate [%]
+
+  * Max. allowed trench length constructed additionally per year [km/year]
+  * Existing trench length. Accurate value is required if annual additional trench length should be limited. [km]
+  * Use country-specific construction cost values? If not, provide them separately under the BASIC INPUTS.
+  * Construction cost constant [EUR/m]
+  * Construction cost coefficient [EUR/m²]
+
+* Input layers:
+
+  * Heat density map of the base and target years as well as the gross floor area density map of the base year: default maps are provided in the toolbox; own uploaded maps can also be used in the CM
+    * in raster format (*.tif)
+    * with 1-hectare resolution
+    * demand densities in MWh/(ha*a) and gross floor area densities in m2/ha
+
+
+**Output indicators and layers are:**
+
+* Output indicators:
+  * Total demand in the selected region in the first year of investment [GWh]
+  * Total demand in the selected region in the last year of investment [GWh]
+  * Total DH potential in the selected region in the first year of investment [GWh]
+  * Total DH potential in the selected region in the last year of investment [GWh]
+  * Absolute DH grid costs at the start year (YYYY) [Mio. EUR]
+  * DH grid costs per unit of energy [EUR/MWh]
+  * DH distribution pipe costs per unit of energy [EUR/MWh]
+  * DH service pipe costs per unit of energy [EUR/MWh]
+  * DH distribution pipe costs per meter of trench [EUR/m]
+  * DH service pipe costs per meter of trench [EUR/m]
+  * Total distribution pipe trench length [km]
+  * Total service pipe trench length [km]
+  * Total number of coherent areas
+
+* Output layer:
+  * Potential DH areas - Shapefile: containing indicators for each identified coherent area
 
 **[Go To Top](#top)**
 
