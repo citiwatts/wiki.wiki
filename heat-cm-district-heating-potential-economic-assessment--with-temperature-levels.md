@@ -111,15 +111,15 @@ indicator | value | unit
 Country | DE | DE
 Total demand in selected region in the   first year of investment | 982.41 | GWh
 Total demand in selected region in the   last year of investment | 982.41 | GWh
-Total DH potential in selected region in   the first year of investment | 68,36 | GWh
-Total DH potential in selected region in   the last year of investment | 136,73 | GWh
-Total distribution pipe trench length | 35,17 | km
-Total number of coherent areas | 1 |  
+Total DH potential in selected region in   the first year of investment | 276,32 | GWh
+Total DH potential in selected region in   the last year of investment | 552,64 | GWh
+Total distribution pipe trench length | 261,78 | km
+Total number of coherent areas | 2 |  
 Reference supply/return temperature | 90/60 | °C
-Heat distribution costs for user-defined supply/return temperature (80°C/45°C) (without service pipes) | 12,59 | EUR/MWh
-Heat distribution costs for reference supply/return temperature (90°C/60°C) (without service pipes) | 12,99 | EUR/MWh
-Operational & Maintenance costs for user defined supply/return temperature (80°C/45°C) in 2045 | 3,88| EUR/MWh
-Operational & Maintenance costs for reference supply/return temperature (90°C/60°C) in 2045 | 4,93 | EUR/MWh
+Heat distribution costs for user-defined supply/return temperature (80°C/45°C) (without service pipes) | 21,03 | EUR/MWh
+Heat distribution costs for reference supply/return temperature (90°C/60°C) (without service pipes) | 21,49 | EUR/MWh
+Operational & Maintenance costs for user defined supply/return temperature (80°C/45°C) in 2045 | 6,2 | EUR/MWh
+Operational & Maintenance costs for reference supply/return temperature (90°C/60°C) in 2045 | 7,86 | EUR/MWh
 
 **[Go To Top](#top)**
 
