@@ -67,8 +67,7 @@ The input layers and parameters, as well as output layers and parameters for the
 **[Go To Top](#top)**
 
 ## GitHub Repository Of This Calculation Module
-[Here](https://vlhtuleap.hevs.ch/plugins/git/git-eranet/dh_temperature_level) you get the bleeding-edge development for this calculation module.
-
+The most recent development of this calculation module is available [Here](https://vlhtuleap.hevs.ch/plugins/git/git-eranet/dh_temperature_level).
 **[Go To Top](#top)**
 
 ## Sample Run
