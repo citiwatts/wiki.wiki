@@ -73,6 +73,7 @@ The most recent development of this calculation module is available [Here](https
 
 ## Sample Run
 To run the calculation module, select the city of **Offenbach am Main** in Germany. Use the navigation bar to quickly zoom into the city. Use the boundary selection at the LAU2 level.
+
 ![Screenshot 2025-04-30 134557](https://github.com/user-attachments/assets/38a90462-971d-4aa7-92dd-70cb8d7f11e8)
 
 Go to the calculation module tab and select the CM "district heating temperature level". Below you find the list of the input parameters that you can enter. As input layers, we use the default layers. However, it is possible to use your own layers from the user account if you have such layers. Furthermore, it is possible to use CM "Scale heat and cool density maps" or CM "Demand projection" to calculate future heat demand densities. 
@@ -86,13 +87,21 @@ Current DH market share in DH areas | % | 30
 Expected DH market share in DH areas at the end of the investment period | % | 60
 Min. heat demand to be supplied to DH areas by DH system at the end of the investment period | GWh | 3
 Min. heat demand in each hectare of DH areas at the target year. Change if it's absolutely necessary. | MWh | 20
-DH grid cost ceiling - Avg. DH grid cost in a DH area may not exceed this value | - | 45
+DH grid cost ceiling - Avg. DH grid cost in a DH area may not exceed this value | - | 25
 Depreciation time | years | 30
-Discount rate | % | 4
+Discount rate | % | 5
+Supply temperature | °C | 80
+Return temperature | °C | 45
+Full load hours | h | 2000
 Max. allowed   trench length constructed additionally per year | km | 100000000
 Existing trench length. Accurate value is required if annual additional trench length should be limited. | km | 100000000
 Use country-specific construction cost values? If not, provide them separately under the   BASIC INPUTS. | - | Yes
-
+Electricity price | ct/kWh | 20
+Fuel price | ct/kWh | 20
+Maintenance fraction | % | 0
+Electric pump efficiency | % | 90
+Hydraulic pump efficiency | % | 80
+Heat generation efficiency | % | 85
 
 Run the calculation module and wait until the calculation is over. Below you find the list of the indicators and identified DH areas.
 
@@ -102,17 +111,15 @@ indicator | value | unit
 Country | DE | DE
 Total demand in selected region in the   first year of investment | 982.41 | GWh
 Total demand in selected region in the   last year of investment | 982.41 | GWh
-Total DH potential in selected region in   the first year of investment | 293.54 | GWh
-Total DH potential in selected region in   the last year of investment | 587.08 | GWh
-Absolute DH grid costs at start year   (2025) | 346.3 | Mio. EUR
-DH grid costs per unit of energy | 41.76 | EUR/MWh
-DH distribution pipe costs per unit of   energy | 26.26 | EUR/MWh
-DH service pipe costs per unit of energy | 15.5 | EUR/MWh
-DH distribution pipe costs per meter of   trench | 723.42 | EUR/m
-DH service pipe costs per meter of trench | 475.24 | EUR/m
-Total distribution pipe trench length | 301.03 | km
-Total service pipe trench length | 270.45 | km
+Total DH potential in selected region in   the first year of investment | 68,36 | GWh
+Total DH potential in selected region in   the last year of investment | 136,73 | GWh
+Total distribution pipe trench length | 35,17 | km
 Total number of coherent areas | 1 |  
+Reference supply/return temperature | 90/60 | °C
+Heat distribution costs for user-defined supply/return temperature (80°C/45°C) (without service pipes) | 12,59 | EUR/MWh
+Heat distribution costs for reference supply/return temperature (90°C/60°C) (without service pipes) | 12,99 | EUR/MWh
+Operational & Maintenance costs for user defined supply/return temperature (80°C/45°C) in 2045 | 3,88| EUR/MWh
+Operational & Maintenance costs for reference supply/return temperature (90°C/60°C) in 2045 | 4,93 | EUR/MWh
 
 **[Go To Top](#top)**
 
