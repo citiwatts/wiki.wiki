@@ -121,6 +121,8 @@ Heat distribution costs for reference supply/return temperature (90°C/60°C) (w
 Operational & Maintenance costs for user defined supply/return temperature (80°C/45°C) in 2045 | 6,2 | EUR/MWh
 Operational & Maintenance costs for reference supply/return temperature (90°C/60°C) in 2045 | 7,86 | EUR/MWh
 
+![Screenshot 2025-04-30 154508](https://github.com/user-attachments/assets/82169b72-a858-45fa-8705-1dc03d57b8ce)
+
 **[Go To Top](#top)**
 
 ## References
