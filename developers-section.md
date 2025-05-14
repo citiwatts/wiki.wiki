@@ -237,7 +237,7 @@ Can be empty/not defined. If specified, this parameter will disable all scales n
 Different scales allowed: NUTS 0, NUTS 1, NUTS 2, NUTS 3, LAU 2, Hectare. Example: `"authorized_scale":["NUTS 3", "LAU 2", "Hectare"],`
 
 ### `layers_needed`
-(A remnant of the past, left empty.)
+**To left empty.** Used for communication with other part of the code.
 
 ### `type_layer_needed`
 Raster layers needed to run the calculation module.
