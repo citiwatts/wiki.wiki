@@ -49,7 +49,7 @@ Then, mobility for leisure and shopping is added to the estimation of both model
 
 ## Introduction
 
-The energy needs for electric vehicle charging depend on the distance driven by the cars, which is different for urban, peri-urban and rural areas. The load curves of EV charging depend on the charging behaviour of the drivers. Charging at home, workplace, or point of interest will result in different timeframes and locations of charging. This calculation module uses a geographical approach to compute the mobility needs of the cars, from their distance to cities. Then, scenarios can be chosen to generate load curves and maps of charging needs from open data. 
+The energy needs for electric vehicle charging depend on the distance driven by the cars, which is different for urban, peri-urban and rural areas. The load curves of EV charging depend on the charging behaviour of the drivers. Charging at home, workplace, or point of interest will result in different timeframes and locations of charging. This calculation module uses a geographical approach to compute the charging needs of the cars, from their distance to cities. Then, scenarios can be chosen to generate load curves and maps of charging needs from open data. 
 
 **[Go To Top](#top)**
 
