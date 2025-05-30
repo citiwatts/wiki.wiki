@@ -124,17 +124,17 @@ The inputs for designing the scenario are “work”, “work from home” and �
 
 1. VKT layer 
 
-a) For the Gravity model: 
+1.1 For the Gravity model: 
 
-    - Choose the layer "VKT from Gravity model" as first layer. The second layer will not be used. 
+- Choose the layer "VKT from Gravity model" as first layer. The second layer will not be used. 
 
-b) For the isodistance model: 
+1.2 For the isodistance model: 
 
-Choose a Eurostat city isodistance layer.
+- Choose a Eurostat city isodistance layer.
     - The default layer is [EUROSTAT CITIES ISODISTANCES](https://gitlab.com/hotmaps/rasterized_iso_urban/blob/master/README.md).
     - This layer is used to compute the distance from a pixel to the city centre of the cities in the Eurostat dataset. It is trimmed to the commuting range of the Eurostat study [1]. The spatial resolution is 5km.
 
-Choose an isodistance layer for additional cities.
+- Choose an isodistance layer for additional cities.
     - The default layer is [ADDITIONAL CITIES ISODISTANCES](https://gitlab.com/hotmaps/rasterized_iso_urban/blob/master/README.md).
     - This layer is used to compute the distance from a pixel to the city centre of the cities with 20k -50k inhabitants. The range is from 0 to 45 km. The spatial resolution is 5km.
 
