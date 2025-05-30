@@ -7,6 +7,7 @@ title: "Mobility CM: Electric Vehicles Charging Needs"
 This calculation module generates the driven distance and charging needs of an area, focusing mainly on commuter mobility. This calculation is based on the density of electric vehicles (EVs), that can be obtained with @CM - Electric vehicle density and a large scale mobility model: either a model based on the distance to the closest city (isodistances to the so called Eurostat cities, or so-called additional cities) or a gravity model. Input parameters such as the ratio of commuters, average driven distance in the area and the average EV’s electricity consumption can be used to scale the mobility models to the area. Charging scenario can be modeled by a user-defined distribution between charging at home, at work, at points of interest (amenities) or during home office. The results are a map of the charging demand per hectare and an average weekday’s load curve for the studied area. 
 
 ![image](https://github.com/user-attachments/assets/4191e502-c358-4ae3-9c49-8b3ab659b3bc)
+**Example of results**
 
 
 **[Go To Top](#top)**
@@ -23,6 +24,9 @@ $d_{gravity}$: distance obtained from the gravity model
 
 $d_{leisure+shopping}$: distance for leisure and shopping
 
+![image](https://github.com/user-attachments/assets/9641af25-a469-4178-864a-3a6555c10600)
+**Gravity model illustration**
+
 The isodistance model estimates the distances driven by commuters living in the hectare cells of a studied area, by the distance to the closest large city (here called Eurostat city) and to the closest smaller city are considered and combined with each other (by default 70:30) when both are available. Besides, these two distances are both individually combined with a default work-related distance (here: 34 km by default or a user-defined value) with a default ratio of 80:20 (or user-defined), in order to allow the consideration of available information. Using default parameters, the equation is: 
 
 $VKT$ = 0.7 $\times$ (0.8 $\times$ $d_{EC}$ + 0.2 $\times$ 34 $km^2$) + 0.3 $\times$ (0.8 $\times$ $d_{AC}$+ 0.2 $\times$ 34 $km^2$ * ) + $d_{leisure+shopping}$
@@ -36,6 +40,9 @@ $d_{AC}$: Additionall city distance, max. 30km
 $d_{leisure+shopping}$: distance for leisure and shopping
 
  **default distance*
+
+![iso_alborg_sesaau2024](https://github.com/user-attachments/assets/5c79c9d1-b2f5-4484-a2e7-cca7c0449d6e)
+**Isodistances around Aalborg**
 
 Then, mobility for leisure and shopping is added to the estimation of both models. The default distance is used, for places outside the isodistances or gravity model. After the driving ways are summed up, the charging needs at people's homes, workplaces and POIs are calculated according to the charging scenario definition.
 
