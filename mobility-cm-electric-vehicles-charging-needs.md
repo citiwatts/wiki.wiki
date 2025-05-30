@@ -61,7 +61,7 @@ The inputs for designing the scenario are “work”, “work from home” and �
 
 1. Smart charging at home 
     - The default input is no.
-    - This parameter is used to define the charging scenario. If the input is ‘no’, the cars will charge as soon as they are plugged in at home in the evening. If the input is ‘yes’, the charging demand will be distributed over the idle time of the cars.
+    - This parameter is used to define the charging scenario. If the input is ‘no’, the cars will charge as soon as they are plugged in at home in the evening. If the input is ‘yes’, the charging demand will be spread over the idle time of the cars.
 2. Share of commuters charging at work
     - The default input is 10%.
     - This parameter is used to define the charging scenario. It gives the share of people charging at work. Thus, the charging demand for the cars is distributed over the working areas (Layer 7) with the same city ID (Layers 5-6). The time evolution of the charging demand at work was obtained from Lawson et al. [2]. Here, the commuters charge 100% of their needs.
