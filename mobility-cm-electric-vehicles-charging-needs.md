@@ -24,8 +24,6 @@ $d_{gravity}$: distance obtained from the gravity model
 
 $d_{leisure+shopping}$: distance for leisure and shopping
 
-![image](https://github.com/user-attachments/assets/9641af25-a469-4178-864a-3a6555c10600)
-*Gravity model illustration*
 
 The isodistance model estimates the distances driven by commuters living in the hectare cells of a studied area, by the distance to the closest large city (here called Eurostat city) and to the closest smaller city are considered and combined with each other (by default 70:30) when both are available. Besides, these two distances are both individually combined with a default work-related distance (here: 34 km by default or a user-defined value) with a default ratio of 80:20 (or user-defined), in order to allow the consideration of available information. Using default parameters, the equation is: 
 
@@ -226,6 +224,9 @@ The energy consumption of the vehicles is directly related to their VKT.
 
 A: Gravity model 
 
+![image](https://github.com/user-attachments/assets/9641af25-a469-4178-864a-3a6555c10600)
+*Gravity model illustration*
+
 The gravity model aims to quantify the commuting flows between two areas ( $A_{start}^{dest}$ ), from their populations ( $P_{start}$ , $P_{dest}$ ), the distance between the two locations ( $d_{start->dest}$ ) and a parameter (β).  
 
 $A_{start}^{dest}$ = $P_{dest}$ $\times$ $d_{start->dest}^{-\beta}$
@@ -237,6 +238,8 @@ $\beta$ = 0.3 $\times$ $A^{-0.17}$
 For each LAU2, the attractiveness of all the LAU2 in a range of 45 km is calculated, normalised and used as weights to split the commuters to the surrounding LAU2. The average VKT of a 'start' LAU2 is computed by summing the normalised all the 'dest' attractivity multiplied by the distance between 'start' and 'dest'.
 
 [1] M. Lenormand, A. Bassolas, and J. J. Ramasco, ‘Systematic comparison of trip distribution laws and models’, J. Transp. Geogr., vol. 51, pp. 158–169, Feb. 2016, doi: 10.1016/j.jtrangeo.2015.12.008.
+
+
 
 B: Isodistance model 
 
