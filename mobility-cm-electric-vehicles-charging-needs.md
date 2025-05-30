@@ -12,7 +12,7 @@ This calculation module generates the driven distance and charging needs of an a
 
 The mobility model estimates the average vehicle driven kilometres from the distance to the workplaces. Two models for commuting distance are available: the 'gravity model' and the 'isodistance' model. The gravity model is based on the attractiveness of the LAU2s relative to the other LAU2s, defined by their ratio of population/distance to each LAU2 within a certain range. Using default parameters, the equation is:
 
-$VKT$ = $d_{gravity}$  * $d_{leisure+shopping}$
+$VKT$ = $d_{gravity}$  \times $d_{leisure+shopping}$
 
 $VKT$: Vehicle kilometer travelled 
 
