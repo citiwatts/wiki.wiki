@@ -149,7 +149,7 @@ The inputs for designing the scenario are “work”, “work from home” and �
     - The layer is obtained by running the calculation module "EV Density" on the Citiwatts platform with the default parameters :
 
         
-`vehicles_per_habitant = 0.56; vehicle_urban_factor = 0.2; year = 2050; fleet_renewal_share = 0.06; yearly_factor = 0.06; Share_electric_cars_new_registrations_2020 = 0.1`
+     `vehicles_per_habitant = 0.56; vehicle_urban_factor = 0.2; year = 2050; fleet_renewal_share = 0.06; yearly_factor = 0.06; Share_electric_cars_new_registrations_2020 = 0.1`
 
         
 5. Choose an Eurostat city ID layer.
