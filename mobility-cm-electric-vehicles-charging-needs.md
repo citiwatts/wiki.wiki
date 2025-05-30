@@ -124,23 +124,29 @@ The inputs for designing the scenario are “work”, “work from home” and �
 
 1. VKT layer 
 a. For the Gravity model: 
+
     - Choose the layer 'VKT from Gravity model' as fist layer. The second layer will not be used. 
 
 b. For the isodistance model: 
+
 Choose a Eurostat city isodistance layer.
     - The default layer is [[EUROSTAT CITIES ISODISTANCES](https://gitlab.com/hotmaps/rasterized_iso_urban/blob/master/README.md)](https://gitlab.com/hotmaps/rasterized_iso_urban/blob/master/README.md).
     - This layer is used to compute the distance from a pixel to the city centre of the cities in the Eurostat dataset. It is trimmed to the commuting range of the Eurostat study [1]. The spatial resolution is 5km.
 Choose an isodistance layer for additional cities.
-    - The default layer is [[ADDITIONAL CITIES ISODISTANCES](https://gitlab.com/hotmaps/rasterized_iso_urban/blob/master/README.md)](https://gitlab.com/hotmaps/rasterized_iso_urban/blob/master/README.md).
+    - The default layer is [ADDITIONAL CITIES ISODISTANCES](https://gitlab.com/hotmaps/rasterized_iso_urban/blob/master/README.md).
     - This layer is used to compute the distance from a pixel to the city centre of the cities with 20k -50k inhabitants. The range is from 0 to 45 km. The spatial resolution is 5km.
+
 3. Choose a transborder ratio layer.
-    - The default layer is [[TRANSBORDER COMMUTER RATIO](https://gitlab.com/hotmaps/rasterized_border/blob/master/README.md)](https://gitlab.com/hotmaps/rasterized_border/blob/master/README.md).
+    - The default layer is [TRANSBORDER COMMUTER RATIO](https://gitlab.com/hotmaps/rasterized_border/blob/master/README.md).
     - This layer gives the ratio of transborder commuters, based on the data from Eurostat, of the number of people working in a different country per NUTS2 [4]. The assumption is made that the trans border workers are living within 60km of the border, and thus, the ratio is calculated taking into account the population in this area only.
+
 4. Choose an electric vehicle density layer.
-    - The default layer is [[ELECTRIC VEHICLES DENSITY](https://gitlab.com/hotmaps/default_ev_density/blob/master/README.md)](https://gitlab.com/hotmaps/default_ev_density/blob/master/README.md).
+    - The default layer is [ELECTRIC VEHICLES DENSITY](https://gitlab.com/hotmaps/default_ev_density/blob/master/README.md).
     - The layer is obtained by running the calculation module "EV Density" on the Citiwatts platform with the default parameters :
+
         
         `vehicles_per_habitant = 0.56; vehicle_urban_factor = 0.2; year = 2050; fleet_renewal_share = 0.06; yearly_factor = 0.06; Share_electric_cars_new_registrations_2020 = 0.1`
+
         
 5. Choose an Eurostat city ID layer.
     - The default layer is [[EUROSTAT CITIES ID](https://gitlab.com/hotmaps/rasterized_urau/blob/master/README.md)](https://gitlab.com/hotmaps/rasterized_urau/blob/master/README.md).
