@@ -123,46 +123,51 @@ The inputs for designing the scenario are “work”, “work from home” and �
 ### Layers
 
 1. VKT layer 
-a. For the Gravity model: 
+
+a) For the Gravity model: 
 
     - Choose the layer 'VKT from Gravity model' as fist layer. The second layer will not be used. 
 
-b. For the isodistance model: 
+b) For the isodistance model: 
 
 Choose a Eurostat city isodistance layer.
-    - The default layer is [[EUROSTAT CITIES ISODISTANCES](https://gitlab.com/hotmaps/rasterized_iso_urban/blob/master/README.md)](https://gitlab.com/hotmaps/rasterized_iso_urban/blob/master/README.md).
+
+    - The default layer is [EUROSTAT CITIES ISODISTANCES](https://gitlab.com/hotmaps/rasterized_iso_urban/blob/master/README.md).
     - This layer is used to compute the distance from a pixel to the city centre of the cities in the Eurostat dataset. It is trimmed to the commuting range of the Eurostat study [1]. The spatial resolution is 5km.
+
 Choose an isodistance layer for additional cities.
     - The default layer is [ADDITIONAL CITIES ISODISTANCES](https://gitlab.com/hotmaps/rasterized_iso_urban/blob/master/README.md).
     - This layer is used to compute the distance from a pixel to the city centre of the cities with 20k -50k inhabitants. The range is from 0 to 45 km. The spatial resolution is 5km.
 
 3. Choose a transborder ratio layer.
+
     - The default layer is [TRANSBORDER COMMUTER RATIO](https://gitlab.com/hotmaps/rasterized_border/blob/master/README.md).
     - This layer gives the ratio of transborder commuters, based on the data from Eurostat, of the number of people working in a different country per NUTS2 [4]. The assumption is made that the trans border workers are living within 60km of the border, and thus, the ratio is calculated taking into account the population in this area only.
 
 4. Choose an electric vehicle density layer.
+
     - The default layer is [ELECTRIC VEHICLES DENSITY](https://gitlab.com/hotmaps/default_ev_density/blob/master/README.md).
     - The layer is obtained by running the calculation module "EV Density" on the Citiwatts platform with the default parameters :
 
         
-        `vehicles_per_habitant = 0.56; vehicle_urban_factor = 0.2; year = 2050; fleet_renewal_share = 0.06; yearly_factor = 0.06; Share_electric_cars_new_registrations_2020 = 0.1`
+`vehicles_per_habitant = 0.56; vehicle_urban_factor = 0.2; year = 2050; fleet_renewal_share = 0.06; yearly_factor = 0.06; Share_electric_cars_new_registrations_2020 = 0.1`
 
         
 5. Choose an Eurostat city ID layer.
-    - The default layer is [[EUROSTAT CITIES ID](https://gitlab.com/hotmaps/rasterized_urau/blob/master/README.md)](https://gitlab.com/hotmaps/rasterized_urau/blob/master/README.md).
+    - The default layer is [EUROSTAT CITIES ID](https://gitlab.com/hotmaps/rasterized_urau/blob/master/README.md).
     - This layer is used to identify each commuting area around European cities.
 6. Choose an additional city ID layer.
-    - The default layer is ADDITIONAL [[CITIES ID](https://gitlab.com/hotmaps/rasterized_urau_rural/blob/master/README.md)](https://gitlab.com/hotmaps/rasterized_urau_rural/blob/master/README.md).
+    - The default layer is ADDITIONAL [CITIES ID](https://gitlab.com/hotmaps/rasterized_urau_rural/blob/master/README.md).
     - This layer is used to identify each commuting area around European cities.
 7. Choose a working area layer.
-    - The default layer is [[WORKPLACES FROM OPENSTREETMAP](https://gitlab.com/hotmaps/work_osm/blob/master/README.md)](https://gitlab.com/hotmaps/work_osm/blob/master/README.md).
+    - The default layer is [WORKPLACES FROM OPENSTREETMAP](https://gitlab.com/hotmaps/work_osm/blob/master/README.md).
     - This layer shows densities of a selection of workplaces in Europe from Open Street Map. The density is used as a weight to distribute the commuters charging at work in the commuting range.
-    - An alternative layer is [[WORKING AREAS FROM CORINE LAND COVER](https://gitlab.com/hotmaps/filtered_corine_land_cover/blob/master/README.md)](https://gitlab.com/hotmaps/filtered_corine_land_cover/blob/master/README.md).
+    - An alternative layer is [WORKING AREAS FROM CORINE LAND COVER](https://gitlab.com/hotmaps/filtered_corine_land_cover/blob/master/README.md).
 8. Choose a point of interest (POI) density layer.
-    - The default layer is [[PONTS OF INTEREST](https://gitlab.com/hotmaps/poi_osm/blob/master/README.md)](https://gitlab.com/hotmaps/poi_osm/blob/master/README.md).
+    - The default layer is [PONTS OF INTEREST](https://gitlab.com/hotmaps/poi_osm/blob/master/README.md).
     - This layer shows densities of a selection of Points of Interest in Europe from OpenStreetMap. The density is used as a weight to distribute the commuters charging at points of interest in the commuting range.
 9. Choose a solar potential layer.
-    - The default layer is [[SOLAR RADIATION ON BUILDING FOOTPRINT](https://gitlab.com/hotmaps/potential/potential_solar/blob/master/README.md)](https://gitlab.com/hotmaps/potential/potential_solar/blob/master/README.md).
+    - The default layer is [SOLAR RADIATION ON BUILDING FOOTPRINT](https://gitlab.com/hotmaps/potential/potential_solar/blob/master/README.md).
     - This layer is used to obtain the average annual solar photovoltaic production in the area.
 
 ### Outputs
@@ -308,7 +313,7 @@ The sum is then distributed over the pixels identified as a possible work locati
 $E_k^{work}$ = $W_k$ $\times$ $E_{city}^{work}$ / $W_{city}^{tot}$
 
 
-In the Corine Land Cover (CLC) layer, all the coefficients $W_k$ are 1. In the layer from Open Street Map, the $W_k$ are the number of amenities in the pixel corresponding to a tag identified as work location (see the [[here](https://gitlab.com/hotmaps/work_osm/blob/master/README.md)](https://gitlab.com/hotmaps/work_osm/blob/master/README.md) for more details on this layer).
+In the Corine Land Cover (CLC) layer, all the coefficients $W_k$ are 1. In the layer from Open Street Map, the $W_k$ are the number of amenities in the pixel corresponding to a tag identified as work location (see the [here](https://gitlab.com/hotmaps/work_osm/blob/master/README.md) for more details on this layer).
 
 1. *Home office (input 3)*
 
@@ -334,7 +339,7 @@ The sum is then distributed over the pixels identified as a possible charging lo
 $E_k^{POI}$ = $P_k$ $\times$ $E_{city}^{POI}$ / $W_{city}^{tot}$
 
 
-In the layer of POIs collected from Open Street Map, the $W_k$ are the number of amenities in the pixel corresponding to a tag identified as POI for charging (see the [[here](https://gitlab.com/hotmaps/poi_osm/blob/master/README.md)](https://gitlab.com/hotmaps/poi_osm/blob/master/README.md) for more details on this layer).
+In the layer of POIs collected from Open Street Map, the $W_k$ are the number of amenities in the pixel corresponding to a tag identified as POI for charging (see the [here](https://gitlab.com/hotmaps/poi_osm/blob/master/README.md) for more details on this layer).
 
 
 ### Uncertainties & Limitations
@@ -372,7 +377,7 @@ In the layer of POIs collected from Open Street Map, the $W_k$ are the number of
 
 [4]Eurostat, « Employment and commuting by sex, age and NUTS 2 regions ». [En ligne]. Disponible sur: https://ec.europa.eu/eurostat/databrowser/view/lfst_r_lfe2ecomm/default/table?lang=en
 
-[5]M. Schlemminger, « ML_Household_End-use_Load-profiles ». LUIS, p. 183413 kb, 2021. doi: [[10.25835/0043305](https://doi.org/10.25835/0043305)](https://doi.org/10.25835/0043305).
+[5]M. Schlemminger, « ML_Household_End-use_Load-profiles ». LUIS, p. 183413 kb, 2021. doi: [10.25835/0043305](https://doi.org/10.25835/0043305).
 
 [6]« Natural Earth ». Consulté le: 27 octobre 2022. [En ligne]. Disponible sur: https://www.naturalearthdata.com/downloads/110m-cultural-vectors/110m-populated-places/
 
