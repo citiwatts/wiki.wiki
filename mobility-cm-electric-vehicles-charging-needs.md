@@ -6,6 +6,9 @@ title: "Mobility CM: Electric Vehicles Charging Needs"
 
 This calculation module generates the driven distance and charging needs of an area, focusing mainly on commuter mobility. This calculation is based on the density of electric vehicles (EVs), that can be obtained with @CM - Electric vehicle density and a large scale mobility model: either a model based on the distance to the closest city (isodistances to the so called Eurostat cities, or so-called additional cities) or a gravity model. Input parameters such as the ratio of commuters, average driven distance in the area and the average EV’s electricity consumption can be used to scale the mobility models to the area. Charging scenario can be modeled by a user-defined distribution between charging at home, at work, at points of interest (amenities) or during home office. The results are a map of the charging demand per hectare and an average weekday’s load curve for the studied area. 
 
+![image](https://github.com/user-attachments/assets/4191e502-c358-4ae3-9c49-8b3ab659b3bc)
+
+
 **[Go To Top](#top)**
 
 ### Mobility Model in a nutshell
@@ -14,7 +17,7 @@ The mobility model estimates the average vehicle driven kilometres from the dist
 
 $VKT$ = $d_{gravity}$ $\times$ $d_{leisure+shopping}$
 
-$VKT$: Vehicle kilometer travelled 
+$VKT$: Vehicle Kilometer Travelled 
 
 $d_{gravity}$: distance obtained from the gravity model
 
