@@ -4,13 +4,13 @@ title: "Mobility CM: Electric Vehicles Charging Needs"
 
 ## In A Glance
 
-This calculation modules generates the driven distance and charging needs of an area, focusing mainly on the commuter mobility. This calculation is based on the density of electric vehicles (EVs), that can be obtained with @CM - Electric vehicle density and the layer with the distance to the closest city (isodistances to the so called Eurostat cities, or so-called additional cities). Input parameters such as the ratio of commuters, average driven distance in the area and the average EV’s electricity consumption can be used to scale the mobilty model to the area. Charging scenario can be modeled by a user-defined distribution between charging at home, at work, at points of interests (amenities) or during home office. The results are a map of the charging demand per hectare and an average weekday’s load curve for the studied area. For significant results, please apply it to areas not smaller than NUTS3.
+This calculation module generates the driven distance and charging needs of an area, focusing mainly on commuter mobility. This calculation is based on the density of electric vehicles (EVs), that can be obtained with @CM - Electric vehicle density and a large scale mobility model: either a model based on the distance to the closest city (isodistances to the so called Eurostat cities, or so-called additional cities) or a gravity model. Input parameters such as the ratio of commuters, average driven distance in the area and the average EV’s electricity consumption can be used to scale the mobility models to the area. Charging scenario can be modeled by a user-defined distribution between charging at home, at work, at points of interest (amenities) or during home office. The results are a map of the charging demand per hectare and an average weekday’s load curve for the studied area. 
 
 **[Go To Top](#top)**
 
 ### Mobility Model in a nutshell
 
-The mobility model estimates the average vehicle driven kilometers from the distance to the workplaces. Two models for commuting distance are available: the 'gravity model' and the 'isodistance' model. The gravity model is based on the attractivity of the LAU2s relative to the other LAU2s, defined by their ratio population/distance to the each LAU2s within a certain range. Using default parameters, the equation is:
+The mobility model estimates the average vehicle driven kilometres from the distance to the workplaces. Two models for commuting distance are available: the 'gravity model' and the 'isodistance' model. The gravity model is based on the attractiveness of the LAU2s relative to the other LAU2s, defined by their ratio of population/distance to each LAU2 within a certain range. Using default parameters, the equation is:
 
 $VKT$ = $d_{gravity}$  * $d_{leisure+shopping}$
 
@@ -24,7 +24,7 @@ The isodistance model estimates the distances driven by commuters living in the 
 
 $VKT$ = 0.7 $\times$ (0.8 $\times$ $d_{EC}$ + 0.2 $\times$ 34 $km^2$) + 0.3 $\times$ (0.8 $\times$ $d_{AC}$+ 0.2 $\times$ 34 $km^2$ * ) + $d_{leisure+shopping}$
 
-$VKT$: Vehicle kilometer travelled 
+$VKT$: Vehicle kilometre travelled 
 
 $d_{EC}$: Eurostat city distance
 
@@ -34,22 +34,22 @@ $d_{leisure+shopping}$: distance for leisure and shopping
 
  **default distance*
 
-Then mobility for leisure and shopping is added to the estimation of both models. The default distance is used, for places outside the isodistances or gravity model. After the driven ways are summed up, the charging needs at people's homes, workplaces and POIs are calculated according to the charging scenario definition.
+Then, mobility for leisure and shopping is added to the estimation of both models. The default distance is used, for places outside the isodistances or gravity model. After the driving ways are summed up, the charging needs at people's homes, workplaces and POIs are calculated according to the charging scenario definition.
 
 ## Acronyms and definitions
 
 ---
 
 - EV: Electric Vehicle
-- VKT: Vehicle Kilometer Traveled
+- VKT: Vehicle Kilometre Travelled
 - POI: Point Of Interest
-- Commuting range: area around a city in which people are commuting to work.
+- Commuting range: the area around a city to which people are commuting to work.
 
 
 
 ## Introduction
 
-The energy needs for electric vehicle charging is depends on the distance driven by the cars, which is different for urban, peri-urban and rural areas. The lad curves of EV charging depend on the charging behavior of the drivers. Charging at home, workplace, or point of interest will result in different timeframes and location of charging. This calculation module uses a geographical approach to compute the mobility needs of the cars, from their distance to cities. Then, scenarios can be chosen to generate load curves and maps of charging needs from open data. 
+The energy needs for electric vehicle charging depend on the distance driven by the cars, which is different for urban, peri-urban and rural areas. The load curves of EV charging depend on the charging behaviour of the drivers. Charging at home, workplace, or point of interest will result in different timeframes and locations of charging. This calculation module uses a geographical approach to compute the mobility needs of the cars, from their distance to cities. Then, scenarios can be chosen to generate load curves and maps of charging needs from open data. 
 
 **[Go To Top](#top)**
 
@@ -64,49 +64,49 @@ The inputs for designing the scenario are “work”, “work from home” and �
     - This parameter is used to define the charging scenario. If the input is ‘no’, the cars will charge as soon as they are plugged in at home in the evening. If the input is ‘yes’, the charging demand will be distributed over the idle time of the cars.
 2. Share of commuters charging at work
     - The default input is 10%.
-    - This parameter is used to define the charging scenario. It gives the share of people charging at work. Thus, the charging demand for the cars is distributed over the working areas (Layer 7) with the same city ID (Layers 5-6). The time evolution of the charging demand at work was obtained from Lawson et al. [2]. Here the commuters charge 100% of their needs.
+    - This parameter is used to define the charging scenario. It gives the share of people charging at work. Thus, the charging demand for the cars is distributed over the working areas (Layer 7) with the same city ID (Layers 5-6). The time evolution of the charging demand at work was obtained from Lawson et al. [2]. Here, the commuters charge 100% of their needs.
 3. Share of commuters charging when they work from home
     - The default input is 10%.
-    - This parameter is used to define the charging scenario. It gives the share of people charging when they work from home. Thus, the charging demand for the cars is allocated at their home. Here the commuters charge 100% of their needs.
+    - This parameter is used to define the charging scenario. It gives the share of people who charge when they work from home. Thus, the charging demand for the cars is allocated at their home. Here, the commuters charge 100% of their needs.
 4. Share of commuters charging at Points Of Interest (POIs)
     - The default input is 10%.
-    - This parameter is used to define the charging scenario. This parameter is used to define the charging scenario. It gives the share of people charging at point of interest (amenities such as shops, restaurants, theaters, sport field, ect.). Thus, the charging demand for the cars is distributed over the POIs (Layer 8) with the same city ID (Layers 5-6). The time evolution of the charging demand at POI was obtained from a study of the swiss charging infrastructure usage [3]. Here the commuters charge 100% of their needs.
+    - This parameter is used to define the charging scenario. This parameter is used to define the charging scenario. It gives the share of people charging at point of interest (amenities such as shops, restaurants, theatres, sports fields, etc). Thus, the charging demand for the cars is distributed over the POIs (Layer 8) with the same city ID (Layers 5-6). The time evolution of the charging demand at POI was obtained from a study of the Swiss charging infrastructure usage [3]. Here the commuters charge 100% of their needs.
 5. Coverage of the solar panels
     - The default input is 30%.
-    - This parameter is used to compute the photovoltaic potential. It gives the ratio of roof covered with solar photovoltaic panels.
+    - This parameter is used to compute the photovoltaic potential. It gives the ratio of roofs covered with solar photovoltaic panels.
 6. Efficiency of the solar panels
     - The default input is 20%.
-    - This parameter is used to compute the photovoltaic potential. It gives the efficiency of the panels (amount pf electricity produced from the solar radiation received).
+    - This parameter is used to compute the photovoltaic potential. It gives the efficiency of the panels (amount of electricity produced from the solar radiation received).
 7. Performance ratio of the solar panels
     - The default input is 80%.
     - This parameter is used to compute the photovoltaic potential. It gives the performance ratio of the solar infrastructures.
 
 8. Model
-   - Choose either the gravity or the isodistance model. Be careful to choose the corresponding layers.
+   - Choose either the gravity or the isodistance model. Be careful to choose the corresponding layers. For significant results with the isodistance model, please apply it to areas not smaller than NUTS3.
 
 ### Basic inputs
 
 1. Ratio of commuters to Eurostat cities (>50k inhab.) for the model based on isodistances 
     - The default input is 0.8.
-    - This input gives the ratio of cars commuting to the city. The daily VKT of those cars will be computed from their distance to the city. For the rest of the cars a default value will be applied (basic input 3). This value is used in isodistances around cities from the Eurostat study [1] (with more than 50k inhabitants).
+    - This input gives the ratio of cars commuting to the city. The daily VKT of those cars will be computed from their distance to the city. For the rest of the cars, a default value will be applied (basic input 3). This value is used in isodistances around cities from the Eurostat study [1] (with more than 50k inhabitants).
 2. Ratio of commuters to additional cities (20k-50k inhab.) for the model based on isodistances 
     - The default input is 0.8.
-    - As for input 1, this input gives the ratio of cars commuting to the city. The daily VKT of those cars will be computed from their distance to the city. For the rest of the cars a default value will be applied (basic input 3.). This value is used in isodistances around the additional cities (with 20k - 50k inhabitants).
-3. Cross border worker average driven distance (round-trip) 
+    - As for input 1, this input gives the ratio of cars commuting to the city. The daily VKT of those cars will be computed from their distance to the city. For the rest of the cars, a default value will be applied (basic input 3.). This value is used in isodistances around the additional cities (with 20k - 50k inhabitants).
+3. Cross-border worker average driven distance (round-trip) 
     - The default input is 100 km.
-    - As cross border commuters are expected to travel a longer distance, this parameter effects them a special VKT.
+    - As cross-border commuters are expected to travel a longer distance, this parameter affects them with a special VKT.
 4. Electricity consumption of EVs
     - The default input is 0.183 kWh/km.
-    - This parameters gives the average energy needed in the battery to drive 1 km. The unit is kWh per km.
-5. Max of the commuting range to small cities for the model based on isodistances 
+    - This parameter gives the average energy needed in the battery to drive 1 km. The unit is kWh per km.
+5. Maximum of the commuting range to small cities for the model based on isodistances 
     - The default input is 30 km.
     - For cities with more than 50k inhabitants, the polygons of commuting ranges from a Eurostats study where used to cut the isodistances [1]. For additional cities, this parameter is used to trim the commuting range to a certain distance to the city center.
-6. Ratio of commuter going to the a cities while living in an other smaller city commuting range for the model based on isodistances 
+6. Ratio of commuters going to the cities while living in another smaller city commuting range for the model based on isodistances 
     - The default input is 0.7.
-    - In the case where cars are covered by two commuting ranges, this parameter is used to split the cars between the two destinations. In the default case, 70% of the cars will go to the bigger city, while the 30% remaining will go to the smaller city.
+    - In the case where cars are covered by two commuting ranges, this parameter is used to split the cars between the two destinations. In the default case, 70% of the cars will go to the bigger city, while the remaining 30% will go to the smaller city.
 7. Default driven distance for work (round trip, on weekdays)
     - The default input is 34.
-    - This value is allocated as VKT for the remaining share of cars not included by the input 1 and 2 and the cars outside of the commuting ranges.
+    - This value is allocated as VKT for the remaining share of cars not included by the input 1 and 2, and the cars outside of the commuting ranges.
 8. Daily driven distance for shopping (round trip, on weekdays)
     - The default input is 3 km.
     - This distance is added to the VKT for commuting for all the cars. It is advised to use an average distance for weekdays only.
@@ -126,14 +126,14 @@ a. For the Gravity model:
 b. For the isodistance model: 
 Choose a Eurostat city isodistance layer.
     - The default layer is [[EUROSTAT CITIES ISODISTANCES](https://gitlab.com/hotmaps/rasterized_iso_urban/blob/master/README.md)](https://gitlab.com/hotmaps/rasterized_iso_urban/blob/master/README.md).
-    - This layer is used to compute the distance from a pixel to the city center of the cities in the Eurostat dataset. It is trimed to the commutation range of the Eurostat study [1]. The spacial resolutioin is 5km.
+    - This layer is used to compute the distance from a pixel to the city centre of the cities in the Eurostat dataset. It is trimmed to the commuting range of the Eurostat study [1]. The spatial resolution is 5km.
 Choose an isodistance layer for additional cities.
     - The default layer is [[ADDITIONAL CITIES ISODISTANCES](https://gitlab.com/hotmaps/rasterized_iso_urban/blob/master/README.md)](https://gitlab.com/hotmaps/rasterized_iso_urban/blob/master/README.md).
-    - This layer is used to compute the distance from a pixel to the city center of the cities with 20k -50k inhabitants. The range is from 0 to 45 km. The spacial resolutioin is 5km.
+    - This layer is used to compute the distance from a pixel to the city centre of the cities with 20k -50k inhabitants. The range is from 0 to 45 km. The spatial resolution is 5km.
 3. Choose a transborder ratio layer.
     - The default layer is [[TRANSBORDER COMMUTER RATIO](https://gitlab.com/hotmaps/rasterized_border/blob/master/README.md)](https://gitlab.com/hotmaps/rasterized_border/blob/master/README.md).
-    - This layer gives the ratio of transborder commuters, based on the data from Eurostat, of the number of people working in a different country per NUTS2 [4]. The assumption is made that the trans border workers are living within 60km from the border, and thus, the ratio is calculated taking into account the population in this area only.
-4. Choose a electric vehicle density layer.
+    - This layer gives the ratio of transborder commuters, based on the data from Eurostat, of the number of people working in a different country per NUTS2 [4]. The assumption is made that the trans border workers are living within 60km of the border, and thus, the ratio is calculated taking into account the population in this area only.
+4. Choose an electric vehicle density layer.
     - The default layer is [[ELECTRIC VEHICLES DENSITY](https://gitlab.com/hotmaps/default_ev_density/blob/master/README.md)](https://gitlab.com/hotmaps/default_ev_density/blob/master/README.md).
     - The layer is obtained by running the calculation module "EV Density" on the Citiwatts platform with the default parameters :
         
@@ -147,11 +147,11 @@ Choose an isodistance layer for additional cities.
     - This layer is used to identify each commuting area around European cities.
 7. Choose a working area layer.
     - The default layer is [[WORKPLACES FROM OPENSTREETMAP](https://gitlab.com/hotmaps/work_osm/blob/master/README.md)](https://gitlab.com/hotmaps/work_osm/blob/master/README.md).
-    - This layer shows densities of a selection of workplaces in Europe from Open Street Map. The density is used as weight to distribute the commuters charging at work in the commuting range.
+    - This layer shows densities of a selection of workplaces in Europe from Open Street Map. The density is used as a weight to distribute the commuters charging at work in the commuting range.
     - An alternative layer is [[WORKING AREAS FROM CORINE LAND COVER](https://gitlab.com/hotmaps/filtered_corine_land_cover/blob/master/README.md)](https://gitlab.com/hotmaps/filtered_corine_land_cover/blob/master/README.md).
 8. Choose a point of interest (POI) density layer.
     - The default layer is [[PONTS OF INTEREST](https://gitlab.com/hotmaps/poi_osm/blob/master/README.md)](https://gitlab.com/hotmaps/poi_osm/blob/master/README.md).
-    - This layer shows densities of a selection of Points of Interest in Europe from Open Street Map. The density is used as weight to distribute the commuters charging at points of interest in the commuting range.
+    - This layer shows densities of a selection of Points of Interest in Europe from OpenStreetMap. The density is used as a weight to distribute the commuters charging at points of interest in the commuting range.
 9. Choose a solar potential layer.
     - The default layer is [[SOLAR RADIATION ON BUILDING FOOTPRINT](https://gitlab.com/hotmaps/potential/potential_solar/blob/master/README.md)](https://gitlab.com/hotmaps/potential/potential_solar/blob/master/README.md).
     - This layer is used to obtain the average annual solar photovoltaic production in the area.
@@ -162,23 +162,23 @@ Choose an isodistance layer for additional cities.
 
 1. Charging need at home, kWh/day
 2. Charging need at home (during home office), kWh/day
-3. Charging need at workplace, kWh/day
+3. Charging need at work, kWh/day
 4. Charging need at points of interest, kWh/day
-5. Total of charging need, kWh/day
+5. Total of charging needs, kWh/day
 6. Total of cars charging in the selected area, kWh/day
 7. Average km per car in the selected area, kWh/day
-8. Total of charging need for a weekend day, kWh/day
+8. Total of charging needs for a weekend day, kWh/day
 9. Total of solar potential on building footprint in the area, kWh/day
 
 **Graphics:**
 
 The charging needs at different places are stacked together.
 
-1. Charging need for commuters at home (during the day and outside of work hour)
+1. Charging needs for commuters at home (during the day and outside of work hours)
     - The time evolution profile is from Ref. [5].
-2. Charging need for commuters at workplace
+2. Charging needs for commuters at work
     - The time evolution profile is from Ref. [2].
-3. Charging need for commuters at points of interest
+3. Charging needs for commuters at points of interest
     - The time evolution profile is from a study of Swiss charging infrastructure occupation [3].
 4. The total charging needs (sum of the three previous components) 
 
@@ -194,7 +194,7 @@ The charging needs at different places are stacked together.
 
 *Electric vehicle density*
 
-A default EV density layer is available on the platform. However, a custom EV density with local parameter can be obtained by running the calculation module "EV Density" on the Citiwatts platform.
+A default EV density layer is available on the platform. However, a custom EV density with local parameters can be obtained by running the calculation module "EV Density" on the Citiwatts platform.
 
 *Commuting range of additional cities.* 
 
@@ -214,7 +214,7 @@ The parameter β is calculated using the method of Lenormand et al. [1], from th
 
 $\beta$ = 0.3 $\times$ $A^{-0.17}$ 
 
-For each LAU2, the attractivity of all the LAU2 in a range of 45 km is calculated, normalized and used as weights to split the commuters to the surrounding LAU2. The average VKT of a 'start' LAU2 is computed by summing the normalized all the 'dest' attractivity multiplied by the distance between 'start' and 'dest'.
+For each LAU2, the attractiveness of all the LAU2 in a range of 45 km is calculated, normalised and used as weights to split the commuters to the surrounding LAU2. The average VKT of a 'start' LAU2 is computed by summing the normalised all the 'dest' attractivity multiplied by the distance between 'start' and 'dest'.
 
 [1] M. Lenormand, A. Bassolas, and J. J. Ramasco, ‘Systematic comparison of trip distribution laws and models’, J. Transp. Geogr., vol. 51, pp. 158–169, Feb. 2016, doi: 10.1016/j.jtrangeo.2015.12.008.
 
@@ -230,14 +230,14 @@ $VKT^{commut}_k$ = $d^{default}$
 
 2. *For cars in a commuting range:* 
 
-The value of the isodistances (Layers 1 and 2) determines the distance  $d^{city}_k$ between each pixel $k$ and the city. The ratio of cars commuting to the city $r^{city}_k$ is given by the basic input 1 for the cities from the Eurostat dataset and basic input 2 for the additional cities. An additional parameter is given for pixel less than 60 km near a border, taking into account the ratio of transborder commuters $r^{border}_k$ (Layer 3). The value allocated as VKT for the remaining share of cars not included by the basic input 1 and 2 is $d^{default}$, given by the basic input 7.
+The value of the isodistances (Layers 1 and 2) determines the distance  $d^{city}_k$ between each pixel $k$ and the city. The ratio of cars commuting to the city $r^{city}_k$ is given by the basic input 1 for the cities from the Eurostat dataset and basic input 2 for the additional cities. An additional parameter is given for pixels less than 60 km near a border, taking into account the ratio of transborder commuters $r^{border}_k$ (Layer 3). The value allocated as VKT for the remaining share of cars not included by the basic input 1 and 2 is $d^{default}$, given by the basic input 7.
 The average VKT in each pixel $k$, is obtained from :
 
 
 $VKT^{commut}_k$ = $r^{city}_k$ $\times$ $2d^{city}_k$ + $r^{border}_k$ $\times$ $d^{border}$ + (1 - $r^{city}_k$ - $r^{border}_k$) $\times$ $d^{default}$
 
 
-3. *For cars in two commuting range:*
+3. *For cars in two commuting ranges:*
 
 If the pixel is located in two commuting areas, one of a major city $city_1$ and one of a small city $city_2$, the term $r^{city}_k \times 2d^{city}_k$ becomes :
 
@@ -245,13 +245,13 @@ If the pixel is located in two commuting areas, one of a major city $city_1$ and
 $\alpha$ $\times$ $r^{city1}_k$ $\times$ $2d^{city1}_k$ + (1- $\alpha$ ) $\times$ $r^{city2}_k$ $\times$ $2d^{city2}_k$
 
 
-with $\alpha$ the ratio of commuters who go to the major city while living in a small city commuting area (basic input 6).
+with $\alpha$, the ratio of commuters who go to the major city while living in a small city commuting area (basic input 6).
 
 C: For both models
 
 4. *Vehicle kilometre travelled for other purposes*
 
-Mobility due to leisure and shopping (basic inputs 8 and 9) are added to the VKT layer.
+Mobility due to leisure and shopping (basic inputs 8 and 9) is added to the VKT layer.
 
 
 $VKT^{avg}_k$ = $VKT^{commut}_k$ + $VKT^{shop}$ + $VKT^{leisure}$ 
@@ -259,7 +259,7 @@ $VKT^{avg}_k$ = $VKT^{commut}_k$ + $VKT^{shop}$ + $VKT^{leisure}$
 
 5. *Total VKT per pixel*
 
-Until this step, the VKT layer contains the average distance driven by the cars in each pixel. The total VKT is then multiplied by the EV density $D^{EV}_k$ (input layer 4, number of EV inside each pixel $k$) to obtain the total distance driven by all EVs in each pixel.
+Until this step, the VKT layer contains the average distance driven by the cars in each pixel. The total VKT is then multiplied by the EV density $D^{EV}_k$ (input layer 4, number of EVs inside each pixel $k$) to obtain the total distance driven by all EVs in each pixel.
 
 
 $VKT^{tot}_k$ = $VKT^{avg}_k$  $\times$ $D^{EV}_k$
@@ -267,7 +267,7 @@ $VKT^{tot}_k$ = $VKT^{avg}_k$  $\times$ $D^{EV}_k$
 
 **Step 2: Charging scenario**
 
-Four option of charging can be used to allocate the charging needs of the car to a location: charging at home, charging at work, charging during home office (at home during work hours) and charging at points of interests.
+Four options of charging can be used to allocate the charging needs of the car to a location: charging at home, charging at work, charging during home office (at home during work hours) and charging at points of interest.
 
 The charging demand is obtained by multiplying the $VKT^{tot}_k$ for each pixel by $c$, the average electricity consumption of EV (basic input 4).
 
@@ -279,7 +279,7 @@ Until this step, the charging needs are in the ‘home’ pixel of the car.
 
 1. *Charging at home*
 
-By default, the charging needs are allocated at the address of registration of the cars. All the charging needs that are not included in the parameters for charging at work, home-office and POIs, (inputs 2, 3 and 4) are considered to be at home, so tat the total reach 100%. The rate of people charging at home is:
+By default, the charging needs are allocated at the address of registration of the cars. All the charging needs that are not included in the parameters for charging at work, home office and POIs (inputs 2, 3 and 4) are considered to be at home, so that the total reaches 100%. The rate of people charging at home is:
 
 
 $\beta_{home}$ = 1- $\beta_{work}$ - $\beta_{homeoffice}$ - $\beta_{POI}$
@@ -293,13 +293,13 @@ The share $\beta_{work}$ (input 2) of the $VKT^{tot}_k$ of each pixel $k$ is sum
 $E_{city}^{work}$ = $\Sigma_{k{\displaystyle \in }city}$ $\beta_{work}VKT^{tot}_k$
 
 
-The sum is then distributed over the pixels identified as possible work location (input layer 7). The value of the pixel $W_k$ of the input layer is used as weight for the distribution. 
+The sum is then distributed over the pixels identified as a possible work location (input layer 7). The value of the pixel $W_k$ of the input layer is used as a weight for the distribution. 
 
 
 $E_k^{work}$ = $W_k$ $\times$ $E_{city}^{work}$ / $W_{city}^{tot}$
 
 
-In the Corine Land Cover (CLC) layer, all the coefficients $W_k$ are 1. In the layer from Open Street Map, the $W_k$ are the number of amenities in the pixel corresponding to a tad identified as work location (see the [[here](https://gitlab.com/hotmaps/work_osm/blob/master/README.md)](https://gitlab.com/hotmaps/work_osm/blob/master/README.md) for more details on this layer).
+In the Corine Land Cover (CLC) layer, all the coefficients $W_k$ are 1. In the layer from Open Street Map, the $W_k$ are the number of amenities in the pixel corresponding to a tag identified as work location (see the [[here](https://gitlab.com/hotmaps/work_osm/blob/master/README.md)](https://gitlab.com/hotmaps/work_osm/blob/master/README.md) for more details on this layer).
 
 1. *Home office (input 3)*
 
@@ -319,7 +319,7 @@ The share $\beta_{POI}$ (input 2) of the $VKT^{tot}_k$ of each pixel $k$ is summ
 $E_{city}^{POI}$ = $\Sigma_{k \in city}$ $\beta_{POI}$ $VKT^{tot}_k$
 
 
-The sum is then distributed over the pixels identified as possible charging location (input layer 3). The value of the pixel $P_k$ of the input layer is used as weight for the distribution. 
+The sum is then distributed over the pixels identified as a possible charging location (input layer 3). The value of the pixel $P_k$ of the input layer is used as a weight for the distribution. 
 
 
 $E_k^{POI}$ = $P_k$ $\times$ $E_{city}^{POI}$ / $W_{city}^{tot}$
@@ -334,18 +334,15 @@ In the layer of POIs collected from Open Street Map, the $W_k$ are the number of
 
 ### Limitations
 
-- Only private cars are considered (no motorbikes, busses, taxi, ect.)
-- The model considers only ways undertaken in cars
-    - using the EV density the ways driven by EV is calculated; no differentiation between the usage of ICE-cars and EVs
-    - holiday trips not considered
-    - When you as a user estimate distances, remember that distance by foot, bike or bus are not to be included and that not everyone drives to shops / leisure time activities every day or might combine that with the ride to work.
-- To run the CM, you need to select the city and its surrounding area (at least the commuting range). The CM is not made to model a city without a surrounding area, no matter if the city is big as Paris or a smaller city.
+- Only private cars are considered (no motorbikes, buses, taxis, ect.)
+- The model considers only mobility undertaken in cars (not by foot, bike, etc)
+- Holiday trips are not considered
+- CO2 emissions reductions are only accounting for driving (car production is not taken into account for now) 
 
-### Futures improvements
+### Future improvements
 
-- Attractiveness of cities will be implemented
-- POIs will be precised
-- CO2 calculation will be implemented
+- CO2 calculation will be improved 
+- economic aspects will be included
 
 **[Go To Top](#top)**
 
@@ -376,7 +373,7 @@ In the layer of POIs collected from Open Street Map, the $W_k$ are the number of
 
 ## How To Cite
 
-Noémie Jeannin, Alejandro Pena Bello, Nicolas Wyrsch, in Hotmaps-Wiki, CM- — (January 2024)
+Noémie Jeannin, Alejandro Pena Bello, Nicolas Wyrsch, in Hotmaps-Wiki, CM- electric vehicles charging needs — (March 2025)
 
 **[Go To Top](#top)**
 
@@ -402,7 +399,7 @@ License-Text: https://spdx.org/licenses/CC-BY-4.0.html
 
 ## Acknowledgement
 
-We would like to convey our deepest appreciation to the Eranet OPENGIS4ET Project (Grant Agreement number 111786), and for the Swiss partners, the Swiss Federal Office for Energy, which provided the funding to carry out the present investigation.
+We would like to convey our deepest appreciation to the Eranet OPENGIS4ET Project (Grant Agreement number 111786) and, for the Swiss partners, the Swiss Federal Office for Energy, which provided the funding to carry out the present investigation.
 
 **[Go To Top](#top)**
 
