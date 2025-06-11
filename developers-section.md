@@ -216,7 +216,7 @@ SIGNATURE = {
 
 #### Fields
 * **cm_name**: Name of the calculation module that will be displayed in the Frontend
-* **category **: Category of the calculation module. It is used to group CMs in the left panel of the Frontend
+* **category**: Category of the calculation module. It is used to group CMs in the left panel of the Frontend
 * **wiki_url**: Url of the page in the wiki
 * **cm_url**: (deprecated) must be left empty
 * **cm_description**: Description shown in the frontend, must be completed by CM developer
@@ -252,18 +252,23 @@ SIGNATURE = {
 ### type_vectors_needed
 Vectors needed to run the calculation module.
 
-* name : The name is shown above the the input field in the frontend
+* **name** : The name is shown above the input field in the frontend.
 
-* type : layers required by the CM, this will appear as a dropdown selection in the frontend. If you put a type, all layers of this tye will be in the list. The available layers and type can be found in the [Layers](#layers) section
+* **type** : Layers required by the CM; this will appear as a dropdown selection in the frontend. If you put a type, all layers of this type will be in the list. The available layers and types can be found in the [Layers](#layers) section.
 
-* description : The description is displayed in the frontend as a tooltip. It should help the user to choose a layer
+* **description** : The description is displayed in the frontend as a tooltip. It should help the user choose the correct layer.
 
-Example:
-```
-"type_vectors_needed": [
-    {"name":"Industrial emissions", "type": "industrial_database_emissions", "description": "You can choose the layer of type 'industrial_database_emissions'."}
-]
-```
+  Example:
+
+  ```json
+  "type_vectors_needed": [
+      {
+          "name": "Industrial emissions",
+          "type": "industrial_database_emissions",
+          "description": "You can choose the layer of type 'industrial_database_emissions'."
+      }
+  ]
+
 
 
 ## 4.1 Inputs
