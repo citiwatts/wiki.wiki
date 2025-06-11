@@ -285,9 +285,9 @@ Example:
 ]
 ```
 
-### `inputs_calculation_module`
+## 4.1 Inputs
 
-A CM inputs are defined in the `INPUTS_CALCULATION_MODULE` constant.
+A CM inputs are defined in the `INPUTS_CALCULATION_MODULE` constant. `INPUTS_CALCULATION_MODULE` is an array of input objects. Each input object is defined as python dict and must contain the following:
 
 * **`input_name`**: name of the input that will be displayed on the frontend GUI
 
@@ -327,9 +327,9 @@ A CM inputs are defined in the `INPUTS_CALCULATION_MODULE` constant.
 
 * **`cm_id`**: do no change this value
 
-* **`input_unit`**: unit add after value
+* **`input_unit`**: unit used for the input value
 
-* **`input_min` & `input_max`**: range of the input values needed, this will prevent from mistakes in the calculation
+* **`input_min` & `input_max`**: range of the input values needed, used to limit that minimum and maximum possible values for an input. If not applicable to the input, they can be defined as ''
 
 Find below examples of inputs:
 
