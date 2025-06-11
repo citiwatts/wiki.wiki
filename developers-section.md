@@ -214,19 +214,19 @@ SIGNATURE = {
 }
 ```
 
-#### Fields
-* **cm_name**: Name of the calculation module that will be displayed in the Frontend
-* **category**: Category of the calculation module. It is used to group CMs in the left panel of the Frontend
-* **wiki_url**: Url of the page in the wiki
+#### Signature Fields:
+* **cm_name**: name of the calculation module that will be displayed in the Frontend
+* **category**: category of the calculation module. It is used to group CMs in the left panel of the Frontend
+* **wiki_url**: url of the page in the wiki
 * **cm_url**: (deprecated) must be left empty
-* **cm_description**: Description shown in the frontend, must be completed by CM developer
+* **cm_description**: description shown in the frontend, must be completed by CM developer
 * **cm_id**: ID used to make the CM accessible, must not be changed. Same as CM repository name
 * **authorized_scale**: Array that indicates what level of region selection can be used for this CM. If the array is empty, the CM can be used without selected regions. Different scales allowed: NUTS 0, NUTS 1, NUTS 2, NUTS 3, LAU 2, Hectare. Example: "authorized_scale":["NUTS 3", "LAU 2", "Hectare"],
-* **layers_needed**: **Leave empty.** Used for communication with other part of the code.
+* **layers_needed**: **Leave empty.** used for communication with other part of the code.
 
-* **type_layer_needed**: Raster layers needed to run the calculation module.
-  * `name` : The name is shown above the input field in the frontend. If empty, description is taken instead as name.
-  * `type` : raster layers required by the CM, this will appear as a dropdown selection in the frontend. If you put a type, all layers of this tye will be in the list. The available layers and type can be found in the [Layers](https://citiwatts.github.io/wiki/layers) page
+* **type_layer_needed**: raster layers needed to run the calculation module.
+  * `name`: The name is shown above the input field in the frontend. If empty, description is taken instead as name.
+  * `type`: raster layers required by the CM, this will appear as a dropdown selection in the frontend. If you put a type, all layers of this tye will be in the list. The available layers and type can be found in the [Layers](https://citiwatts.github.io/wiki/layers) page
   * `description` : The description is displayed in the frontend as a tooltip. It should help the user to choose a layer.
   
     Example:
@@ -248,13 +248,13 @@ SIGNATURE = {
 
     ![image](https://github.com/user-attachments/assets/97930f3e-66b3-44a8-92eb-6e6c182e823d)
 
-* **type_vectors_needed** : Vectors needed to run the calculation module.
+* **type_vectors_needed**: vector layers needed to run the calculation module.
 
-  * **name** : The name is shown above the input field in the frontend.
+  * **name**: the name is shown above the input field in the frontend.
   
-  * **type** : Layers required by the CM; this will appear as a dropdown selection in the frontend. If you put a type, all layers of this type will be in the list. The available layers and types can be found in the [Layers](#layers) section.
+  * **type**: layers required by the CM; this will appear as a dropdown selection in the frontend. If you put a type, all layers of this type will be in the list. The available layers and types can be found in the [Layers](#layers) section.
   
-  * **description** : The description is displayed in the frontend as a tooltip. It should help the user choose the correct layer.
+  * **description**: description displayed in the frontend as a tooltip. It should help the user choose the correct layer.
 
   Example:
 
@@ -271,13 +271,15 @@ SIGNATURE = {
 
 ## 4.1 Inputs
 
-A CM inputs are defined in the INPUTS_CALCULATION_MODULE constant. INPUTS_CALCULATION_MODULE is an array of input objects. Each input object is defined as python dict and must contain the following:
+A CM inputs are defined in the INPUTS_CALCULATION_MODULE constant. INPUTS_CALCULATION_MODULE is an array of input objects. Each input object is defined as a python dict and must contain all of the following fields:
 
-* **input_name**: name of the input that will be displayed on the frontend GUI
+#### Input Fields: 
 
-* **input_type**: the input is the graphical control element that the user needs in order to enter data. There are five possible inputs, see https://getuikit.com/docs/form for more information about the implementation of the frontend GUI.
+* **`input_name`**: name of the input that will be displayed on the frontend GUI
 
-    * **input**: this is a textbox in which the user can enter a value  
+* **`input_type`**: the input is the graphical control element that the user needs in order to enter data. There are five possible inputs, see https://getuikit.com/docs/form for more information about the implementation of the frontend GUI.
+
+    * **`input**: this is a textbox in which the user can enter a value  
     ![image](https://github.com/user-attachments/assets/d0d60a67-b742-464d-9196-be1fdc17449d)
 
     * **select**: this is a drop down menu that allows the user to choose one value from a list  
@@ -288,32 +290,30 @@ A CM inputs are defined in the INPUTS_CALCULATION_MODULE constant. INPUTS_CALCUL
 
     * **checkbox**: this allows the user to choose between two choices mutually exclusive options <b style="color: red;">/!\ @todo checkbox currently not available</b>  
     
-
     * **range**: this allows the user to set a value by moving an indicator  
     ![image](https://github.com/user-attachments/assets/b3444f61-5a96-4305-a244-d72aa1a1078b)
 
-* **input_description**: description put in the tooltip, can be empty  
-![image](https://github.com/user-attachments/assets/95b3a039-6d99-4f3b-9e15-593d34d218e8)
+* **`input_description`**: description put in the tooltip, can be empty  
+  ![image](https://github.com/user-attachments/assets/95b3a039-6d99-4f3b-9e15-593d34d218e8)
 
-* **input_parameter_name**: used as an identifying key to access the value of an input during the computation
+* **`input_parameter_name`**: used as an identifying key to access the value of an input during the computation
 
-* **input_value**: default value for the input that will be displayed on the user interface
+* **`input_value`**: default value for the input that will be displayed on the user interface
 
-* **input_options_array**: only for **radio** and **select** inputs, array that contains all the possible options the user can choose from. The input_value must correspond to one of the item in this array.
+* **`input_options_array`**: only for **radio** and **select** inputs, array that contains all the possible options the user can choose from. The input_value must correspond to one of the item in this array.
 
-* **input_priority**: this parameter allows to categorize input in the user interface. The needed value is an integer from 0 to 4:
+* **`input_priority`**: this parameter allows to categorize input in the user interface. The needed value is an integer from 0 to 4:
     * 0: input always visible
     * 1 : Basic inputs
     * 2 : Advanced inputs (level 1)
     * 3 : Advanced inputs (level 2)
-    * ![image](https://github.com/user-attachments/assets/36361640-36ae-493d-90ef-489ec1cb7c5d)
+      ![image](https://github.com/user-attachments/assets/36361640-36ae-493d-90ef-489ec1cb7c5d)
 
+* **`cm_id`**: do no change this value
 
-* **cm_id**: do no change this value
+* **`input_unit`**: unit used for the input value
 
-* **input_unit**: unit used for the input value
-
-* **input_min & input_max**: range of the input values needed, used to limit that minimum and maximum possible values for an input. If not applicable to the input, they can be defined as ''
+* **`input_min` & `input_max`**: range of the input values needed, used to limit that minimum and maximum possible values for an input. If not applicable to the input, they can be defined as ''
 
 Find below examples of inputs:
 ```
@@ -384,24 +384,19 @@ Used when a single input can occur multiple times. For example, a CM might ask f
 
 This type allows the frontend to generate a repeatable input block based on a template.
 
-#### Fields
+#### Dynamic Input Array Fields: 
 
-- **default_inputs_amount**: occurences of the template input shown by default.
+- **`default_inputs_amount`**: occurences of the template input shown by default.
 
-- **minimum_inputs_amount**  
-  Minimum number of inputs the user must provide.
+- **`minimum_inputs_amount`**: minimum number of inputs the user must provide.
 
-- **maximum_inputs_amount**  
-  Maximum number of inputs the user can provide.
+- **`maximum_inputs_amount`**: maximum number of inputs the user can provide.
 
-- **input_parameter_name**  
-  Used as the base key to retrieve the resulting array of values. All repeated inputs will share this key.
+- **`input_parameter_name`**: used as the base key to retrieve the resulting array of values. All repeated inputs will share this key.
 
-- **input_priority**  
-  Controls visibility category in the frontend (same as for regular inputs).
+- **`input_priority`**: controls visibility category in the frontend (same as for regular inputs).
 
-- **input_template**  
-  A valid CM input object used as the template for each item in the array.
+- **`input_template`**: CM input object used as the template for each item in the array.
 
 #### Example
 ```
