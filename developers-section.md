@@ -182,8 +182,8 @@ Below is the file structure of the `base_calculation_module`:
 
 ## 4. Signature & Inputs
 
-The SIGNATURE is an object that contains important information about the CM, like its name and the inputs it requires.  
-It can be found in `cm/app/constant.py`. Some of its fields must be completed by the CM developer.
+The SIGNATURE is an object that contains important information about the CM, such as its name and the inputs it requires. 
+It can be found in `cm/app/constant.py`. All fields must be included in the SIGNATURE, unless they are specified as optional.
 
 ```
 INPUTS_CALCULATION_MODULE = [
@@ -199,6 +199,7 @@ INPUTS_CALCULATION_MODULE = [
         'input_max': 10, 'cm_id': CM_ID  # Do no change this value
     },
 ]
+
 SIGNATURE = {
     "cm_name": CM_NAME,
     "category": "Demand",
@@ -224,20 +225,20 @@ Category of the calculation module. It is used to group CMs in the left panel of
 Url of the page in the wiki
 
 ### `cm_url`
-(A remnant of the past, left empty.)
+(deprecated) must be left empty
 
 ### `cm_description`
 Description shown in the frontend, must be completed by CM developer
 
-###`cm_id`
-ID used to make the CM accessible, must not be changed
+### `cm_id`
+ID used to make the CM accessible, must not be changed. Same as CM repository name
 
 ### `authorized_scale`
-Can be empty/not defined. If specified, this parameter will disable all scales not declared in it.
+Array that indicates what level of region selection can be used for this CM. If the array is empty, the CM can be used without selected regions.
 Different scales allowed: NUTS 0, NUTS 1, NUTS 2, NUTS 3, LAU 2, Hectare. Example: `"authorized_scale":["NUTS 3", "LAU 2", "Hectare"],`
 
 ### `layers_needed`
-**To left empty.** Used for communication with other part of the code.
+**Leave empty.** Used for communication with other part of the code.
 
 ### `type_layer_needed`
 Raster layers needed to run the calculation module.
