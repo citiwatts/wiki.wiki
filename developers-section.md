@@ -182,10 +182,9 @@ Below is the file structure of the `base_calculation_module`:
 
 ## 4. Signature & Inputs
 
-The `SIGNATURE` is an object that contains important information about the CM, such as its name and the inputs it requires.  
-It can be found in `cm/app/constant.py`. All fields must be included in the `SIGNATURE`, unless they are specified as optional.
+The SIGNATURE is an object that contains important information about the CM, such as its name and the inputs it requires. 
+It can be found in cm/app/constant.py. All fields must be included in the SIGNATURE, unless they are specified as optional.
 
-```python
 INPUTS_CALCULATION_MODULE = [
     {
         'input_name': 'Multiplication factor',
@@ -196,8 +195,7 @@ INPUTS_CALCULATION_MODULE = [
         'input_priority': 0,
         'input_unit': '',
         'input_min': 0,
-        'input_max': 10,
-        'cm_id': CM_ID  # Do not change this value
+        'input_max': 10, 'cm_id': CM_ID  # Do no change this value
     },
 ]
 
@@ -207,173 +205,219 @@ SIGNATURE = {
     "wiki_url": "https://wiki.hotmaps.hevs.ch/en/CM-Scale-heat-and-cool-density-maps",
     "cm_url": "Do not add something",
     "cm_description": "This calculation module allows to scale the heat demand density layer up or down.",
-    "cm_id": CM_ID,  # Do not change this value
-    "authorized_scale": [],  # Details below
+    "cm_id": CM_ID, # Do no change this value
+    "authorized_scale":[], # Details below
     "inputs_calculation_module": INPUTS_CALCULATION_MODULE,
     "layers_needed": [],
-    "type_layer_needed": [],  # Details below
-    "type_vectors_needed": [],  # Details below
+    "type_layer_needed": [], # Details below
+    "type_vectors_needed": [], # Details below
 }
-```
 
 #### Fields
+* **cm_name**: Name of the calculation module that will be displayed in the Frontend
 
-- **`cm_name`**: Name of the calculation module that will be displayed in the frontend.
-- **`category`**: Used to group CMs in the left panel of the frontend.
-- **`wiki_url`**: URL of the wiki page.
-- **`cm_url`**: _(Deprecated)_ Must be left empty.
-- **`cm_description`**: Description shown in the frontend. Must be completed by the CM developer.
-- **`cm_id`**: ID used to make the CM accessible. Must not be changed.
-- **`authorized_scale`**: Region levels usable with this CM (e.g. `["NUTS 3", "LAU 2", "Hectare"]`).
-- **`layers_needed`**: **Leave empty.** Used for backend communication.
-- **`type_layer_needed`**: Raster layers needed to run the CM.
-- **`type_vectors_needed`**: Vector layers needed to run the CM.
+### category 
+Category of the calculation module. It is used to group CMs in the left panel of the Frontend
 
----
+### wiki_url
+Url of the page in the wiki
 
-### `type_layer_needed` Example
+### cm_url
+(deprecated) must be left empty
 
-```json
-[
-  {
-    "name": "Heat demand density",
-    "type": "heat",
-    "description": "Choose a heat demand density layer."
-  },
-  {
-    "name": "Heat demand residential density",
-    "type": "heat_res_curr_density",
-    "description": "Choose a heat demand density layer."
-  }
+### cm_description
+Description shown in the frontend, must be completed by CM developer
+
+### cm_id
+ID used to make the CM accessible, must not be changed. Same as CM repository name
+
+### authorized_scale
+Array that indicates what level of region selection can be used for this CM. If the array is empty, the CM can be used without selected regions.
+Different scales allowed: NUTS 0, NUTS 1, NUTS 2, NUTS 3, LAU 2, Hectare. Example: "authorized_scale":["NUTS 3", "LAU 2", "Hectare"],
+
+### layers_needed
+**Leave empty.** Used for communication with other part of the code.
+
+### type_layer_needed
+Raster layers needed to run the calculation module.
+
+* name : The name is shown above the input field in the frontend. If empty, description is taken instead as name.
+
+* type : raster layers required by the CM, this will appear as a dropdown selection in the frontend. If you put a type, all layers of this tye will be in the list. The available layers and type can be found in the [Layers](https://citiwatts.github.io/wiki/layers) page
+
+* description : The description is displayed in the frontend as a tooltip. It should help the user to choose a layer.
+
+Example:
+
+"type_layer_needed": [
+    {
+        "name":"Heat demand density", 
+        "type": "heat", # all layers of type heat
+        "description": "Choose a heat demand density layer."
+    }
+    {
+        "name":"Heat demand residential density", 
+        "type": "heat_res_curr_density",  # only layer heat density residential sector
+        "description": "Choose a heat demand density layer.,
+    },
 ]
-```
 
----
 
-### `type_vectors_needed` Example
+ ![image](https://github.com/user-attachments/assets/97930f3e-66b3-44a8-92eb-6e6c182e823d)
 
-```json
-[
-  {
-    "name": "Industrial emissions",
-    "type": "industrial_database_emissions",
-    "description": "You can choose the layer of type 'industrial_database_emissions'."
-  }
+### type_vectors_needed
+Vectors needed to run the calculation module.
+
+* name : The name is shown above the the input field in the frontend
+
+* type : layers required by the CM, this will appear as a dropdown selection in the frontend. If you put a type, all layers of this tye will be in the list. The available layers and type can be found in the [Layers](#layers) section
+
+* description : The description is displayed in the frontend as a tooltip. It should help the user to choose a layer
+
+Example:
+
+"type_vectors_needed": [
+    {"name":"Industrial emissions", "type": "industrial_database_emissions", "description": "You can choose the layer of type 'industrial_database_emissions'."}
 ]
-```
 
----
 
 ## 4.1 Inputs
 
-A CM's inputs are defined in the `INPUTS_CALCULATION_MODULE` constant. It's a list of dictionaries where each item represents one input.
+A CM inputs are defined in the INPUTS_CALCULATION_MODULE constant. INPUTS_CALCULATION_MODULE is an array of input objects. Each input object is defined as python dict and must contain the following:
 
-#### Fields
+* **input_name**: name of the input that will be displayed on the frontend GUI
 
-- **`input_name`**: Name displayed in the frontend UI.
-- **`input_type`**: UI element used to collect data. One of:
-  - `input`: Text field
-  - `select`: Dropdown
-  - `radio`: Radio button group
-  - `checkbox`: _(currently unsupported)_
-  - `range`: Slider
-- **`input_description`**: Tooltip text.
-- **`input_parameter_name`**: Key used during computation.
-- **`input_value`**: Default value shown to the user.
-- **`input_options_array`**: (for `radio` and `select`) List of choices.
-- **`input_priority`**: Integer from 0 to 4 that controls visibility:
-  - 0: Always visible
-  - 1: Basic inputs
-  - 2: Advanced (Level 1)
-  - 3: Advanced (Level 2)
-- **`cm_id`**: CM ID – **do not change**
-- **`input_unit`**: Unit (e.g., %, kW, etc.)
-- **`input_min` & `input_max`**: Minimum/maximum allowed values
+* **input_type**: the input is the graphical control element that the user needs in order to enter data. There are five possible inputs, see https://getuikit.com/docs/form for more information about the implementation of the frontend GUI.
 
----
+    * **input**: this is a textbox in which the user can enter a value  
+    ![image](https://github.com/user-attachments/assets/d0d60a67-b742-464d-9196-be1fdc17449d)
 
-### Input Examples
+    * **select**: this is a drop down menu that allows the user to choose one value from a list  
+    ![image](https://github.com/user-attachments/assets/b8c263b0-99b2-4e9a-99c7-bb2422cb1998)
 
-```python
+    * **radio**: this allows the user to select only one of the predefined choices  
+    ![image](https://github.com/user-attachments/assets/8bce19b9-a696-4d70-8cad-0042ee2738c2)
+
+    * **checkbox**: this allows the user to choose between two choices mutually exclusive options <b style="color: red;">/!\ @todo checkbox currently not available</b>  
+    
+
+    * **range**: this allows the user to set a value by moving an indicator  
+    ![image](https://github.com/user-attachments/assets/b3444f61-5a96-4305-a244-d72aa1a1078b)
+
+* **input_description**: description put in the tooltip, can be empty  
+![image](https://github.com/user-attachments/assets/95b3a039-6d99-4f3b-9e15-593d34d218e8)
+
+* **input_parameter_name**: used as an identifying key to access the value of an input during the computation
+
+* **input_value**: default value for the input that will be displayed on the user interface
+
+* **input_options_array**: only for **radio** and **select** inputs, array that contains all the possible options the user can choose from. The input_value must correspond to one of the item in this array.
+
+* **input_priority**: this parameter allows to categorize input in the user interface. The needed value is an integer from 0 to 4:
+    * 0: input always visible
+    * 1 : Basic inputs
+    * 2 : Advanced inputs (level 1)
+    * 3 : Advanced inputs (level 2)
+    * ![image](https://github.com/user-attachments/assets/36361640-36ae-493d-90ef-489ec1cb7c5d)
+
+
+* **cm_id**: do no change this value
+
+* **input_unit**: unit used for the input value
+
+* **input_min & input_max**: range of the input values needed, used to limit that minimum and maximum possible values for an input. If not applicable to the input, they can be defined as ''
+
+Find below examples of inputs:
+
 INPUTS_CALCULATION_MODULE = [
-  {
-    'input_name': 'Write your input',
-    'input_type': 'input',
-    'input_description': 'Description of the input',
-    'input_parameter_name': 'input_item_name',
-    'input_value': 1,
-    'input_priority': 0,
-    'input_unit': '',
-    'input_min': 1,
-    'input_max': 10,
-    'cm_id': CM_ID
-  },
-  {
-    'input_name': 'Select your input',
-    'input_type': 'select',
-    'input_description': 'Description of the input',
-    'input_parameter_name': 'input_select_name',
-    'input_value': 'List item 1',
-    'input_options_array': [
-      "List item 1", "List item 2", "List item 3", "List item 4"
-    ],
-    'input_priority': 0,
-    'input_unit': '',
-    'input_min': '',
-    'input_max': '',
-    'cm_id': CM_ID
-  },
-  {
-    'input_name': 'Select the radio button',
-    'input_type': 'radio',
-    'input_description': 'Description of the input',
-    'input_parameter_name': 'input_radio_name',
-    'input_value': 'Yes',
-    'input_options_array': ['Yes', 'No'],
-    'input_priority': 0,
-    'input_unit': '',
-    'input_min': '',
-    'input_max': '',
-    'cm_id': CM_ID
-  },
-  {
-    'input_name': 'Move the slider to select your value',
-    'input_type': 'range',
-    'input_parameter_name': 'input_range_name',
-    'input_value': 23.5,
-    'input_priority': 0,
-    'input_unit': '% of area',
-    'input_min': 0,
-    'input_max': 100,
-    'cm_id': CM_ID
-  }
+     {  'input_name': 'Write your input',
+        'input_type': 'input',
+        'input_description': 'Description of the input',
+        'input_parameter_name': 'input_item_name',
+        'input_value': 1,
+        'input_priority': 0,
+        'input_unit': '',
+        'input_min': 1,
+        'input_max': 10,
+        'cm_id': CM_ID
+      },
+      { 'input_name': 'Select your input',
+        'input_type': 'select',
+        'input_description': 'Description of the input',
+        'input_parameter_name':'input_select_name' ,
+        'input_value': 'List item 1',
+        'input_options_array': ["List item 1",
+                       "List item 2",
+                       "List item 3",
+                       "List item 4"],
+        'input_priority': 0,
+        'input_unit': '',
+        'input_min': '',
+        'input_max': '',
+        'cm_id': CM_ID
+      },
+      {
+        'input_name': 'Select the radio button',
+        'input_type': 'radio',
+        'input_description': 'Description of the input',
+        'input_parameter_name': 'input_radio_name',
+        'input_value': 'Yes',
+        'input_options_array': ['Yes', 'No'],
+        'input_priority': 0,
+        'input_unit': '',
+        'input_min': '',
+        'input_max': '',
+        'cm_id': CM_ID
+      },
+      {
+         #<b style="color: red;">@todo checkbox example </b>
+      },
+      {
+         'input_name': 'Move the slider to select your value',
+         'input_type': 'range',
+         'input_parameter_name': 'input_range_name',
+         'input_value': 23.5, 
+         'input_priority': 0,
+         'input_unit': '%' + ' of area',
+         'input_min': 0,
+         'input_max': 100,
+         'cm_id': CM_ID
+      },
 ]
-```
 
----
 
-## 4.2 Dynamic Inputs (Beta)
+![image](https://github.com/user-attachments/assets/0fc4294b-398f-4685-b1b1-74b3b7f6c964)
 
-Special inputs with additional flexibility. Added to `INPUTS_CALCULATION_MODULE`.
-
----
+## 4.1 Dynamic Inputs (beta)
+Special interactive inputs that have more functionalities than regular inputs. Dynamic Inputs are objects that can be added to the INPUTS_CALCULATION_MODULE constant.
 
 ### Dynamic Input Array
+Used when a single input can occur multiple times. For example, a CM might ask for multiple coefficients or thresholds, and the user decides how many to provide (within defined min/max).
 
-Used when an input can occur multiple times (e.g., coefficients, thresholds). The frontend will render a repeatable block based on a template.
+This type allows the frontend to generate a repeatable input block based on a template.
 
 #### Fields
 
-- **`default_inputs_amount`**: Number of inputs shown by default.
-- **`minimum_inputs_amount`**: Minimum inputs the user must enter.
-- **`maximum_inputs_amount`**: Maximum inputs the user is allowed to enter.
-- **`input_parameter_name`**: Key used to retrieve values.
-- **`input_priority`**: Controls frontend visibility (like normal inputs).
-- **`input_template`**: The input object to be repeated.
+- **default_inputs_amount**: occurences of the template input shown by default.
+
+- **minimum_inputs_amount**  
+  Minimum number of inputs the user must provide.
+
+- **maximum_inputs_amount**  
+  Maximum number of inputs the user can provide.
+
+- **input_parameter_name**  
+  Used as the base key to retrieve the resulting array of values. All repeated inputs will share this key.
+
+- **input_priority**  
+  Controls visibility category in the frontend (same as for regular inputs).
+
+- **input_template**  
+  A valid CM input object used as the template for each item in the array.
 
 #### Example
 
-```json
+json
 {
   "default_inputs_amount": 1,
   "minimum_inputs_amount": 0,
@@ -393,19 +437,20 @@ Used when an input can occur multiple times (e.g., coefficients, thresholds). Th
     "cm_id": 1
   }
 }
-```
 
----
+![image](https://github.com/user-attachments/assets/7d4b2ba5-b8d1-4971-9273-827f71dfebb5)
+
 
 ### Dynamic Input Options
+Used when the input tree changes based on the user's selection in a select or radio input.
 
-Used when input visibility depends on a parent input (e.g., a dropdown). Allows conditional input trees.
+- A parent input (e.g., Processing Path) defines multiple options (e.g., Path A, Path B).
 
-- A parent input defines multiple values (e.g., Path A, Path B)
-- Each value reveals a different list of child inputs
-- Children can include any type of input, including arrays or nested options
+- Each option is linked to a set of child inputs, which are shown only if the option is selected.
 
+- These children can themselves include regular inputs, arrays, or nested options, creating hierarchical dynamic structures.
 
+**[Go To Top](#top)**
 
 **[Go To Top](#top)**
 
