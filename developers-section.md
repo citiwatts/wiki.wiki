@@ -292,29 +292,31 @@ A CM inputs are defined in the `INPUTS_CALCULATION_MODULE` constant.
 
 * **`input_type`**: the input is the graphical control element that the user needs in order to enter data. There are five possible inputs, see https://getuikit.com/docs/form for more information about the implementation of the frontend GUI.
 
-    * input: this is a textbox in which the user can enter a value  
+    * **input**: this is a textbox in which the user can enter a value  
     ![image](https://github.com/user-attachments/assets/d0d60a67-b742-464d-9196-be1fdc17449d)
 
-    * select: this is a drop down menu that allows the user to choose one value from a list  
+    * **select**: this is a drop down menu that allows the user to choose one value from a list  
     ![image](https://github.com/user-attachments/assets/b8c263b0-99b2-4e9a-99c7-bb2422cb1998)
 
-    * radio: this allows the user to select only one of the predefined choices  
+    * **radio**: this allows the user to select only one of the predefined choices  
     ![image](https://github.com/user-attachments/assets/8bce19b9-a696-4d70-8cad-0042ee2738c2)
 
-    * checkbox: this allows the user to choose between two choices mutually exclusive options <b style="color: red;">/!\ @todo checkbox currently not available</b>  
+    * **checkbox**: this allows the user to choose between two choices mutually exclusive options <b style="color: red;">/!\ @todo checkbox currently not available</b>  
     
 
-    * range: this allows the user to set a value by moving an indicator  
+    * **range**: this allows the user to set a value by moving an indicator  
     ![image](https://github.com/user-attachments/assets/b3444f61-5a96-4305-a244-d72aa1a1078b)
 
 * **`input_description`**: description put in the tooltip, can be empty  
 ![image](https://github.com/user-attachments/assets/95b3a039-6d99-4f3b-9e15-593d34d218e8)
 
-* **`input_parameter_name`**: input parameter name that the CM needs to retrieve for calculation
+* **`input_parameter_name`**: used as an identifying key to access the value of an input during the computation
 
 * **`input_value`**: default value for the input that will be displayed on the user interface
 
-* **`input_priority`**: this parameter allows to categorize input in the user inteface. The needed value is an integer from 0 to 4:
+* **`input_options_array`**: only for **radio** and **select** inputs, array that contains all the possible options the user can choose from. The `input_value` must correspond to one of the item in this array.
+
+* **`input_priority`**: this parameter allows to categorize input in the user interface. The needed value is an integer from 0 to 4:
     * 0: input always visible
     * 1 : Basic inputs
     * 2 : Advanced inputs (level 1)
@@ -347,7 +349,8 @@ INPUTS_CALCULATION_MODULE = [
         'input_type': 'select',
         'input_description': 'Description of the input',
         'input_parameter_name':'input_select_name' ,
-        'input_value': ["List item 1",
+        'input_value': 'List item 1',
+        'input_options_array': ["List item 1",
                        "List item 2",
                        "List item 3",
                        "List item 4"],
@@ -362,7 +365,8 @@ INPUTS_CALCULATION_MODULE = [
         'input_type': 'radio',
         'input_description': 'Description of the input',
         'input_parameter_name': 'input_radio_name',
-        'input_value': ['Yes', 'No'],
+        'input_value': 'Yes',
+        'input_options_array': ['Yes', 'No'],
         'input_priority': 0,
         'input_unit': '',
         'input_min': '',
