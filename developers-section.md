@@ -225,29 +225,29 @@ SIGNATURE = {
 * **layers_needed**: **Leave empty.** Used for communication with other part of the code.
 
 * **type_layer_needed**: Raster layers needed to run the calculation module.
-* * name : The name is shown above the input field in the frontend. If empty, description is taken instead as name.
+  * * `name` : The name is shown above the input field in the frontend. If empty, description is taken instead as name.
+  * * `type` : raster layers required by the CM, this will appear as a dropdown selection in the frontend. If you put a type, all layers of this tye will be in the list. The available layers and type can be found in the [Layers](https://citiwatts.github.io/wiki/layers) page
+  * * `description` : The description is displayed in the frontend as a tooltip. It should help the user to choose a layer.
+  
+    Example:
 
-* *  type : raster layers required by the CM, this will appear as a dropdown selection in the frontend. If you put a type, all layers of this tye will be in the list. The available layers and type can be found in the [Layers](https://citiwatts.github.io/wiki/layers) page
+    ```json
+    "type_layer_needed": [
+        {
+            "name":"Heat demand density", 
+            "type": "heat",  // all layers of type heat
+            "description": "Choose a heat demand density layer."
+        },
+        {
+            "name":"Heat demand residential density", 
+            "type": "heat_res_curr_density",  // only layer heat density residential sector
+            "description": "Choose a heat demand density layer."
+        }
+    ]
+    ```
 
-* * description : The description is displayed in the frontend as a tooltip. It should help the user to choose a layer.
+    ![image](https://github.com/user-attachments/assets/97930f3e-66b3-44a8-92eb-6e6c182e823d)
 
-Example:
-```
-"type_layer_needed": [
-    {
-        "name":"Heat demand density", 
-        "type": "heat", # all layers of type heat
-        "description": "Choose a heat demand density layer."
-    }
-    {
-        "name":"Heat demand residential density", 
-        "type": "heat_res_curr_density",  # only layer heat density residential sector
-        "description": "Choose a heat demand density layer.,
-    },
-]
-```
-
- ![image](https://github.com/user-attachments/assets/97930f3e-66b3-44a8-92eb-6e6c182e823d)
 
 ### type_vectors_needed
 Vectors needed to run the calculation module.
