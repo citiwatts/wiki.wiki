@@ -215,16 +215,16 @@ SIGNATURE = {
 ```
 
 #### Signature Fields:
-* **cm_name**: name of the calculation module that will be displayed in the Frontend
-* **category**: category of the calculation module. It is used to group CMs in the left panel of the Frontend
-* **wiki_url**: url of the page in the wiki
-* **cm_url**: (deprecated) must be left empty
-* **cm_description**: description shown in the frontend, must be completed by CM developer
-* **cm_id**: ID used to make the CM accessible, must not be changed. Same as CM repository name
-* **authorized_scale**: Array that indicates what level of region selection can be used for this CM. If the array is empty, the CM can be used without selected regions. Different scales allowed: NUTS 0, NUTS 1, NUTS 2, NUTS 3, LAU 2, Hectare. Example: "authorized_scale":["NUTS 3", "LAU 2", "Hectare"],
-* **layers_needed**: **Leave empty.** used for communication with other part of the code.
+* **`cm_name`**: name of the calculation module that will be displayed in the Frontend
+* **`category`**: category of the calculation module. It is used to group CMs in the left panel of the Frontend
+* **`wiki_url`**: url of the page in the wiki
+* **`cm_url`**: (deprecated) must be left empty
+* **`cm_description`**: description shown in the frontend, must be completed by CM developer
+* **`cm_id`**: ID used to make the CM accessible, must not be changed. Same as CM repository name
+* **`authorized_scale`**: Array that indicates what level of region selection can be used for this CM. If the array is empty, the CM can be used without selected regions. Different scales allowed: NUTS 0, NUTS 1, NUTS 2, NUTS 3, LAU 2, Hectare. Example: "authorized_scale":["NUTS 3", "LAU 2", "Hectare"],
+* **`layers_needed`**: **Leave empty.** used for communication with other part of the code.
 
-* **type_layer_needed**: raster layers needed to run the calculation module.
+* **`type_layer_needed`**: raster layers needed to run the calculation module.
   * `name`: The name is shown above the input field in the frontend. If empty, description is taken instead as name.
   * `type`: raster layers required by the CM, this will appear as a dropdown selection in the frontend. If you put a type, all layers of this tye will be in the list. The available layers and type can be found in the [Layers](https://citiwatts.github.io/wiki/layers) page
   * `description` : The description is displayed in the frontend as a tooltip. It should help the user to choose a layer.
@@ -248,7 +248,7 @@ SIGNATURE = {
 
     ![image](https://github.com/user-attachments/assets/97930f3e-66b3-44a8-92eb-6e6c182e823d)
 
-* **type_vectors_needed**: vector layers needed to run the calculation module.
+* **`type_vectors_needed`**: vector layers needed to run the calculation module.
 
   * **name**: the name is shown above the input field in the frontend.
   
@@ -306,8 +306,8 @@ A CM inputs are defined in the INPUTS_CALCULATION_MODULE constant. INPUTS_CALCUL
     * 0: input always visible
     * 1 : Basic inputs
     * 2 : Advanced inputs (level 1)
-    * 3 : Advanced inputs (level 2)
-      ![image](https://github.com/user-attachments/assets/36361640-36ae-493d-90ef-489ec1cb7c5d)
+    * 3 : Advanced inputs (level 2)  
+    ![image](https://github.com/user-attachments/assets/36361640-36ae-493d-90ef-489ec1cb7c5d)
 
 * **`cm_id`**: do no change this value
 
@@ -376,7 +376,7 @@ INPUTS_CALCULATION_MODULE = [
 
 ![image](https://github.com/user-attachments/assets/0fc4294b-398f-4685-b1b1-74b3b7f6c964)
 
-## 4.1 Dynamic Inputs (beta)
+## 4.2 Dynamic Inputs (beta)
 Special interactive inputs that have more functionalities than regular inputs. Dynamic Inputs are objects that can be added to the INPUTS_CALCULATION_MODULE constant.
 
 ### Dynamic Input Array
