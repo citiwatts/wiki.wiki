@@ -379,6 +379,8 @@ INPUTS_CALCULATION_MODULE = [
 ## 4.2 Dynamic Inputs (beta)
 Special interactive inputs that have more functionalities than regular inputs. Dynamic Inputs are objects that can be added to the INPUTS_CALCULATION_MODULE constant.
 
+For usage examples of dynamic inputs, checkout the base_calculation_module branch `demo/dynamic-inputs`
+
 ### Dynamic Input Array
 Used when a single input can occur multiple times. For example, a CM might ask for multiple coefficients or thresholds, and the user decides how many to provide (within defined min/max).
 
@@ -432,7 +434,79 @@ Used when the input tree changes based on the user's selection in a select or ra
 
 - These children can themselves include regular inputs, arrays, or nested options, creating hierarchical dynamic structures.
 
-**[Go To Top](#top)**
+#### Dynamic Input Options Fields: 
+
+- **`input_name`**: name of the input that will be displayed on the frontend GUI
+- **`input_priority`**: controls visibility category in the frontend (same as for regular inputs).
+- **`parent_input`**: a regular input of type `select` or `radio`
+- **`~path_defined_in_parent_input~`**: An array of inputs that is displayed only when the corresponding value is selected in the parent input. There can be as many `~path_defined_in_parent_input~` as there are options in the parent input. The key must be an exact match to the parent input options. The inputs in this array can be regular inputs, dynamic input array or dynamic input options.
+
+/!\ Caution: when nesting dynamic input options into dynamic input options, you should:
+- make sure a regular input cannot be displayed multiple time simultaneously. If the hierarchy of dynamic input options can have different paths, leading to displaying the same regular input, make sure those paths cannot be used at the same time. Only the most recently changed value of the regular input will be received in the CM computation method. Ideally, avoid regular inputs being used in multiple paths.
+- avoid too many levels of nesting with dynamic input options
+
+```
+    {
+        "input_name": "Path-based dynamic children",
+        "input_priority": 0,
+        "parent_input": {
+            "input_name": "Path selection",
+            "input_type": "radio",
+            "input_description": "Choose a processing path",
+            "input_parameter_name": "path_selector",
+            "input_value": "Path Alpha",
+            "input_options_array": ["Path Alpha", "Path Beta"],
+            "input_priority": 0,
+            "input_unit": "",
+            "input_min": "",
+            "input_max": "",
+            "cm_id": 1,
+        },
+        "Path Alpha": [
+            {
+                "input_name": "Alpha Input A",
+                "input_type": "input",
+                "input_description": "First input for Path Alpha",
+                "input_parameter_name": "alpha_input_a",
+                "input_value": 10,
+                "input_priority": 0,
+                "input_unit": "units",
+                "input_min": 0,
+                "input_max": 100,
+                "cm_id": 1,
+            },
+            {
+                "input_name": "Alpha Input B",
+                "input_type": "range",
+                "input_description": "Second input for Path Alpha",
+                "input_parameter_name": "alpha_input_b",
+                "input_value": 50,
+                "input_priority": 0,
+                "input_unit": "%",
+                "input_min": 0,
+                "input_max": 100,
+                "cm_id": 1,
+            },
+        ],
+        "Path Beta": [
+            {
+                "input_name": "Beta Input",
+                "input_type": "input",
+                "input_description": "Only input for Path Beta",
+                "input_parameter_name": "beta_input",
+                "input_value": 5,
+                "input_priority": 0,
+                "input_unit": "kWh",
+                "input_min": 0,
+                "input_max": 1000,
+                "cm_id": 1,
+            }
+        ],
+    },
+```
+![image](https://github.com/user-attachments/assets/95696717-1cbe-4034-9587-7e045adfc6b5)
+![image](https://github.com/user-attachments/assets/60556785-642c-4804-be75-8e3763281e4f)
+
 
 **[Go To Top](#top)**
 
