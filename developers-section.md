@@ -184,7 +184,7 @@ Below is the file structure of the `base_calculation_module`:
 
 The SIGNATURE is an object that contains important information about the CM, such as its name and the inputs it requires. 
 It can be found in cm/app/constant.py. All fields must be included in the SIGNATURE, unless they are specified as optional.
-
+```
 INPUTS_CALCULATION_MODULE = [
     {
         'input_name': 'Multiplication factor',
@@ -212,6 +212,7 @@ SIGNATURE = {
     "type_layer_needed": [], # Details below
     "type_vectors_needed": [], # Details below
 }
+```
 
 #### Fields
 * **cm_name**: Name of the calculation module that will be displayed in the Frontend
@@ -248,7 +249,7 @@ Raster layers needed to run the calculation module.
 * description : The description is displayed in the frontend as a tooltip. It should help the user to choose a layer.
 
 Example:
-
+```
 "type_layer_needed": [
     {
         "name":"Heat demand density", 
@@ -261,7 +262,7 @@ Example:
         "description": "Choose a heat demand density layer.,
     },
 ]
-
+```
 
  ![image](https://github.com/user-attachments/assets/97930f3e-66b3-44a8-92eb-6e6c182e823d)
 
@@ -275,10 +276,11 @@ Vectors needed to run the calculation module.
 * description : The description is displayed in the frontend as a tooltip. It should help the user to choose a layer
 
 Example:
-
+```
 "type_vectors_needed": [
     {"name":"Industrial emissions", "type": "industrial_database_emissions", "description": "You can choose the layer of type 'industrial_database_emissions'."}
 ]
+```
 
 
 ## 4.1 Inputs
@@ -328,7 +330,7 @@ A CM inputs are defined in the INPUTS_CALCULATION_MODULE constant. INPUTS_CALCUL
 * **input_min & input_max**: range of the input values needed, used to limit that minimum and maximum possible values for an input. If not applicable to the input, they can be defined as ''
 
 Find below examples of inputs:
-
+```
 INPUTS_CALCULATION_MODULE = [
      {  'input_name': 'Write your input',
         'input_type': 'input',
@@ -384,7 +386,7 @@ INPUTS_CALCULATION_MODULE = [
          'cm_id': CM_ID
       },
 ]
-
+```
 
 ![image](https://github.com/user-attachments/assets/0fc4294b-398f-4685-b1b1-74b3b7f6c964)
 
@@ -416,8 +418,7 @@ This type allows the frontend to generate a repeatable input block based on a te
   A valid CM input object used as the template for each item in the array.
 
 #### Example
-
-json
+```
 {
   "default_inputs_amount": 1,
   "minimum_inputs_amount": 0,
@@ -437,7 +438,7 @@ json
     "cm_id": 1
   }
 }
-
+```
 ![image](https://github.com/user-attachments/assets/7d4b2ba5-b8d1-4971-9273-827f71dfebb5)
 
 
