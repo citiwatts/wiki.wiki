@@ -216,37 +216,20 @@ SIGNATURE = {
 
 #### Fields
 * **cm_name**: Name of the calculation module that will be displayed in the Frontend
+* **category **: Category of the calculation module. It is used to group CMs in the left panel of the Frontend
+* **wiki_url**: Url of the page in the wiki
+* **cm_url**: (deprecated) must be left empty
+* **cm_description**: Description shown in the frontend, must be completed by CM developer
+* **cm_id**: ID used to make the CM accessible, must not be changed. Same as CM repository name
+* **authorized_scale**: Array that indicates what level of region selection can be used for this CM. If the array is empty, the CM can be used without selected regions. Different scales allowed: NUTS 0, NUTS 1, NUTS 2, NUTS 3, LAU 2, Hectare. Example: "authorized_scale":["NUTS 3", "LAU 2", "Hectare"],
+* **layers_needed**: **Leave empty.** Used for communication with other part of the code.
 
-### category 
-Category of the calculation module. It is used to group CMs in the left panel of the Frontend
+* **type_layer_needed**: Raster layers needed to run the calculation module.
+* * name : The name is shown above the input field in the frontend. If empty, description is taken instead as name.
 
-### wiki_url
-Url of the page in the wiki
+* *  type : raster layers required by the CM, this will appear as a dropdown selection in the frontend. If you put a type, all layers of this tye will be in the list. The available layers and type can be found in the [Layers](https://citiwatts.github.io/wiki/layers) page
 
-### cm_url
-(deprecated) must be left empty
-
-### cm_description
-Description shown in the frontend, must be completed by CM developer
-
-### cm_id
-ID used to make the CM accessible, must not be changed. Same as CM repository name
-
-### authorized_scale
-Array that indicates what level of region selection can be used for this CM. If the array is empty, the CM can be used without selected regions.
-Different scales allowed: NUTS 0, NUTS 1, NUTS 2, NUTS 3, LAU 2, Hectare. Example: "authorized_scale":["NUTS 3", "LAU 2", "Hectare"],
-
-### layers_needed
-**Leave empty.** Used for communication with other part of the code.
-
-### type_layer_needed
-Raster layers needed to run the calculation module.
-
-* name : The name is shown above the input field in the frontend. If empty, description is taken instead as name.
-
-* type : raster layers required by the CM, this will appear as a dropdown selection in the frontend. If you put a type, all layers of this tye will be in the list. The available layers and type can be found in the [Layers](https://citiwatts.github.io/wiki/layers) page
-
-* description : The description is displayed in the frontend as a tooltip. It should help the user to choose a layer.
+* * description : The description is displayed in the frontend as a tooltip. It should help the user to choose a layer.
 
 Example:
 ```
