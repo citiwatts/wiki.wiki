@@ -393,6 +393,69 @@ INPUTS_CALCULATION_MODULE = [
 
 ![image](https://github.com/user-attachments/assets/0fc4294b-398f-4685-b1b1-74b3b7f6c964)
 
+## 4.1 Dynamic Inputs (beta)
+Special interactive inputs that have more functionalities than regular inputs. Dynamic Inputs are objects that can be added to the INPUTS_CALCULATION_MODULE constante.
+
+### Dynamic Input Array
+Used when a single input can occur multiple times. For example, a CM might ask for multiple coefficients or thresholds, and the user decides how many to provide (within defined min/max).
+
+This type allows the frontend to generate a repeatable input block based on a template.
+
+#### Fields
+
+- **`default_inputs_amount`**  
+  Occurences of the template input shown by default.
+
+- **`minimum_inputs_amount`**  
+  Minimum number of inputs the user must provide.
+
+- **`maximum_inputs_amount`**  
+  Maximum number of inputs the user can provide.
+
+- **`input_parameter_name`**  
+  Used as the base key to retrieve the resulting array of values. All repeated inputs will share this key.
+
+- **`input_priority`**  
+  Controls visibility category in the frontend (same as for regular inputs).
+
+- **`input_template`**  
+  A valid CM input object used as the template for each item in the array.
+
+#### Example
+
+```json
+{
+  "default_inputs_amount": 1,
+  "minimum_inputs_amount": 0,
+  "maximum_inputs_amount": 5,
+  "input_parameter_name": "custom_multiplier",
+  "input_priority": 0,
+  "input_template": {
+    "input_name": "Custom multiplier entry",
+    "input_type": "input",
+    "input_description": "User-defined multiplier from dynamic array.",
+    "input_parameter_name": "custom_multiplier",
+    "input_value": 1,
+    "input_priority": 0,
+    "input_unit": "",
+    "input_min": 0,
+    "input_max": 10,
+    "cm_id": 1
+  }
+}
+```
+![image](https://github.com/user-attachments/assets/7d4b2ba5-b8d1-4971-9273-827f71dfebb5)
+
+
+### Dynamic Input Options
+Used when the input tree changes based on the user's selection in a select or radio input.
+
+- A parent input (e.g., Processing Path) defines multiple options (e.g., Path A, Path B).
+
+- Each option is linked to a set of child inputs, which are shown only if the option is selected.
+
+- These children can themselves include regular inputs, arrays, or nested options, creating hierarchical dynamic structures.
+
 **[Go To Top](#top)**
 
 ## 5. Outputs
