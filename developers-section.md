@@ -437,8 +437,11 @@ Used when the input tree changes based on the user's selection in a select or ra
 #### Dynamic Input Options Fields: 
 
 - **`input_name`**: name of the input that will be displayed on the frontend GUI
+
 - **`input_priority`**: controls visibility category in the frontend (same as for regular inputs).
+
 - **`parent_input`**: a regular input of type `select` or `radio`
+
 - **`~path_defined_in_parent_input~`**: An array of inputs that is displayed only when the corresponding value is selected in the parent input. There can be as many `~path_defined_in_parent_input~` as there are options in the parent input. The key must be an exact match to the parent input options. The inputs in this array can be regular inputs, dynamic input array or dynamic input options.
 
 /!\ Caution: when nesting dynamic input options into dynamic input options, you should:
