@@ -78,7 +78,7 @@ The aim of the calculation module is to find regions in which DH systems can be 
 
 **[Go To Top](#top)**
 
-## GitHub Repository Of This Calculation Module
+## Code Repository Of This Calculation Module
 [Here](https://vlhtuleap.hevs.ch/plugins/git/git-eranet/dh_economic_assessment) you get the bleeding-edge development for this calculation module.
 
 **[Go To Top](#top)**
