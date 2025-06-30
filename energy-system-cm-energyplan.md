@@ -57,6 +57,42 @@ _**Capacity of electric boilers in district heating**_
 
 Capacity of electric boilers in district heating in MW. These are assumed to have an efficiency of 100%.
 
+It is important to note that only the electric-driven units are included in the simulations of this CM, and that peak demand supplied by other units than heat pumps and electric boilers are not considered. If you want the peak demand to be supplied by electric boilers, it is recommended that you install sufficient capacity of electric boilers. You can use the following relationships between yearly district heating demand and hourly peak demand for the different countries to estimate peak district heating demand:
+
+| Country | [MW-peak/MWh-year] |
+|---------|--------------------|
+| AT      | 0.000270           |
+| BE      | 0.000297           |
+| BG      | 0.000340           |
+| CH      | 0.000270           |
+| CY      | 0.000534           |
+| CZ      | 0.000278           |
+| DE      | 0.000296           |
+| DK      | 0.000250           |
+| EE      | 0.000260           |
+| ES      | 0.000367           |
+| FI      | 0.000282           |
+| FR      | 0.000292           |
+| GR      | 0.000580           |
+| HR      | 0.000370           |
+| HU      | 0.000314           |
+| IE      | 0.000266           |
+| IT      | 0.000346           |
+| LT      | 0.000293           |
+| LU      | 0.000343           |
+| LV      | 0.000283           |
+| MT      | 0.000492           |
+| NL      | 0.000293           |
+| PL      | 0.000277           |
+| PT      | 0.000362           |
+| RO      | 0.000365           |
+| SE      | 0.000240           |
+| SI      | 0.000304           |
+| SK      | 0.000305           |
+| UK      | 0.000270           |
+
+So e.g. if you have a model for a part of Austria with a district heating demand of 1 000 000 MWh/year (1 000 GWh/year), then the peak demand would be 269.7 MW (0.000270 * 1 000 000).
+
 _**Share of district heating from non-electric units**_
 
 As other district heating supply technologies than heat pumps and electric boilers might be in use in the district heating systems, it is here possible to add a share of the yearly supply that is supplied by these units. Such units could be waste incineration, biomass-fired combined heat and power plants or excess heat from industrial processes. The tool includes these by adding a production from these units as group before using the option of heat pumps or electric boilers for every hour. Meaning that the larger the share is of these, the less possibility for flexibility there is in the district heating system. The default value is 50%, meaning by default half of the district heating supply will be from non-electric units. If only heat pumps and electric boilers are used the share should be set to 0%. 
