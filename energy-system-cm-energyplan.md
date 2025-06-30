@@ -3,7 +3,7 @@
 ---
 
 ## In A Glance
-This calculation module (CM) allows the user to make “what-if” scenarios for flexibility. It is a simplified version of advanced energy system analyses tool EnergyPLAN in the Citiwatts environment. It has a focus on flexibility options related to the connection between electricity, heating and transportation sectors. The CM will hereafter be referred to as “CM EnergyPLAN”, whereas the downloadable full version will be referred to as EnergyPLAN. EnergyPLAN is a deterministic energy system analyses tool, that enables the user to analyse developments in the entire energy system across different energy sectors. The “CM EnergyPLAN”, however, only includes individual heating, district heating and transportation demands, as they relate to the connection to the electricity system, and the “CM EnergyPLAN” therefore is a limited and simplified version of EnergyPLAN. “CM EnergyPLAN” is developed with a focus on enabling the user to investigate these sectors effect on the electricity system, including the flexibility options of these technologies. For the “CM EnergyPLAN”, version 16.3 of EnergyPLAN is used. On the EnergyPLAN website, you can find studies done using EnergyPLAN, including national and regional studies that can be used for inspiration when using “CM EnergyPLAN” https://energyplan.eu/case-studies/
+This calculation module (CM) allows the user to make “what-if” scenarios for flexibility. It is a simplified version of advanced energy system analyses tool EnergyPLAN in the Citiwatts environment. It has a focus on flexibility options related to the connection between electricity, heating and transportation sectors. The CM will hereafter be referred to as “CM EnergyPLAN”, whereas the downloadable full version will be referred to as EnergyPLAN. EnergyPLAN is a deterministic energy system analyses tool, that enables the user to analyse developments in the entire energy system across different energy sectors. The “CM EnergyPLAN”, however, _**only includes individual heating, district heating and transportation demands, as they relate to the connection to the electricity system**_, and the “CM EnergyPLAN” therefore is a limited and simplified version of EnergyPLAN. “CM EnergyPLAN” is developed with a focus on enabling the user to investigate these sectors effect on the electricity system, including the flexibility options of these technologies. For the “CM EnergyPLAN”, a modified version 16.3 of EnergyPLAN is used. On the EnergyPLAN website, you can find studies done using EnergyPLAN, including national and regional studies that can be used for inspiration when using “CM EnergyPLAN” https://energyplan.eu/case-studies/
 
 ## Excel tool and connections with other CMs
 To assist with using “CM EnergyPLAN” an Excel tool has been developed that helps provide overview of different scenarios you as a user wants to test, as well as provide overview of the results you gain from the different scenarios.
@@ -91,7 +91,7 @@ It is important to note that only the electric-driven units are included in the 
 | SK      | 0.000305           |
 | UK      | 0.000270           |
 
-So e.g. if you have a model for a part of Austria with a district heating demand of 1 000 000 MWh/year (1 000 GWh/year), then the peak demand would be 269.7 MW (0.000270 * 1 000 000).
+So e.g. if you have a model for a part of Austria with a district heating demand of 1 000 000 MWh/year (1 000 GWh/year), then the peak demand would be 270 MW (0.000270 * 1 000 000).
 
 _**Share of district heating from non-electric units**_
 
@@ -122,7 +122,7 @@ Yearly energy consumption per km by each electric vehicle in average it reflects
 
 ### Basic inputs
 
-In the Basic inputs section, it is possible to select distributions for the production and demand used in the simulation. Each distribution covers an entire leap-year on an hourly time resolution. With choosing “Standard” the distribution applied are taken from the European research project sEEnergies (https://www.seenergies.eu/) which provides one set of distributions for all EU country (plus UK). For insights on the general principles behind the creation of the distributions please see this publication from EU funded project [STRATEGO](https://heatroadmap.eu/wp-content/uploads/2018/09/STRATEGO-WP2-Background-Report-2-Hourly-Distributions-1.pdf)
+In the Basic inputs section, it is possible to select distributions for the production and demand used in the simulation. Each distribution covers an entire leap-year on an hourly time resolution. More can be found on this at https://energyplan.eu, but here it is relevant to note that the simulations are done hourly for a leap-year using these distributions to divide production and consumption throughout the year. With choosing “Standard” the distribution applied are taken from the European research project sEEnergies (https://www.seenergies.eu/) which provides one set of distributions for all EU country (plus UK). For insights on the general principles behind the creation of the distributions please see this publication from EU funded project [STRATEGO](https://heatroadmap.eu/wp-content/uploads/2018/09/STRATEGO-WP2-Background-Report-2-Hourly-Distributions-1.pdf)
 
 Using "Country distribution" it is possible to change what country is used for the distributions. If empty the default country is chosen, being the country in which the selected area is located. 
 
@@ -225,7 +225,7 @@ In Charts the electricity demands are shown monthly divided into mobility, heati
 
 ## Method
 
-In this method description each input parameter of the “CM EnergyPlan” is connected to the corresponding input parameter in the EnergyPLAN input file. This information is not needed to use the CM but is simply to document the connection between the “CM EnergyPLAN” with the EnergyPLAN tool.
+In this method description each input parameter of the “CM EnergyPlan” is connected to the corresponding input parameter in the EnergyPLAN input file. This information is not needed to use the CM but is simply to document the connection between the “CM EnergyPLAN” with the EnergyPLAN tool. A modified version 16.3 is used for the "CM EnergyPLAN". The main difference is that here EnergyPLAN will use the electric boilers for peak load and not only to do critical excess electricity production regulation. 
 The inputs to the “CM EnergyPLAN” are presented per category, and they are numbered within the categories as to be able to refer to them throughout the description. First, the “CM EnergyPLAN” title is shown, followed by the connection to EnergyPLAN including the variables that are changed in the EnergyPLAN input file in connection with the input to “CM EnergyPLAN”. 
 
 ### Renewables
@@ -312,11 +312,51 @@ All the hourly distributions used in the CM were settled in the tool with their 
 
 ## Sample Run
 
-Here is an example for Denmark, based on a scenario for a climate neutral energy system in 2045:
+In this we will try to try to make three different scenarios for Offenbach am Main in Germany. 
 
-![output_i_06012025](https://github.com/user-attachments/assets/7a33c992-f973-4526-8a1a-c040743f4ac8)
+First, we select the area of Offenbach am Main, which opens for us to select “CM EnergyPLAN”.
 
-The data is based on the scenario presented in this journal publication: [https://doi.org/10.1016/j.rser.2022.112777](https://doi.org/10.1016/j.rser.2022.112777). For this publication the full offline version of EnergyPLAN were used, and as the “CM EnergyPLAN” is a limited version of EnergyPLAN, the results shown in the screenshot are not directly comparable with those presented in the journal publication.
+![image](https://github.com/user-attachments/assets/b42ed95b-ead2-4016-9e52-e0ce3f35c34a)
+
+The second step is to define a reference scenario that here is supposed to represent the current energy system. The reference scenario is based on energy statistical data from 2022. For simplicity and to show the principles of the CM, we here assume that all electricity is imported in the reference scenario.
+The following energy demands are included:
+* Traditional electricity consumption (incl. industries). We insert this under “Inflexible electricity demand” (0.5 TWh/yr)
+* Electricity consumption for individual heating. Here we assume all is direct electric heating, so we insert this under “Share of heating demand using direct electric heating” (0.009 TWh/yr)
+* District heating production. We insert the end-user demand under “End-user heating demand supplied by district heating” (0.251 TWh/yr). We here assume that all district heating is supply by non-electric driven units and therefore set “Share of district heating from non-electric units” to 100%. 
+* Electricity consumption for transport. We assume that 6200 EVs are in the area, so we insert this under “Number of EVs.
+
+We keep the rest as default values. We then run the CM and se the following:
+
+![image](https://github.com/user-attachments/assets/de9ddf0b-e9ec-489d-b943-ff9bd9a1fba9)
+
+After seeing how the system is behaving, we can try to add different technologies to see how that affects the results. We will try two different scenarios. 
+
+**Scenario 1 – Adding Wind and PV**
+
+This scenario adds wind power and PV to the electricity production. The following capacities were identified using other CMs to calculate potential in the area, and are added to the reference model:
+* Wind power: 48 MW (Wind power capacity installed)
+* PV: 57 MW (PV capacity installed)
+
+We then run the CM and get the following results. 
+
+![image](https://github.com/user-attachments/assets/ef18fcd6-aef7-4c06-9545-24f652aed95a)
+![image](https://github.com/user-attachments/assets/5e2c7ad7-dee2-4319-ad79-22073480eae4)
+
+So interestingly the electricity production from these capacities of wind power and PV only partially covers the demand. With PV contributing mostly in the summer, and wind power mostly in the winter. This indicates that significant more PV and wind power capacity is needed if we want to supply to the local demands and might mean that surrounding areas are needed to supply electricity to this area. Also interestingly is that the EV charging peak increased from 7 MW in the reference scenario to 30 MW in this scenario. This is done as EnergyPLAN identified the possibility to utilize more local renewables by charging the EVs more flexible. More on the working on EnergyPLAN can be found here: https://energyplan.eu/about-energyplan/
+
+**Scenario 2 – Electric Heat Pumps for DH**
+
+We will then try to change the district heating supply. We want to investigate what happens if the district heating supply is changed to only using electric heat pumps. We build this on Scenario 1, meaning that wind power and PV capacities remain the same as in Scenario 1.
+We are making the following changes:
+-	Heat pump electric capacity: From 0 MW to 30 MW
+-	Share of DH from non-electric units: From 100% to 0%
+
+We then run the CM and get the following results. 
+
+![image](https://github.com/user-attachments/assets/fd43bec7-fe5b-4ec1-b2dc-feb5e0312eb3)
+![image](https://github.com/user-attachments/assets/2f0bc084-092d-49cf-85cc-89f7182cbb6e)
+
+So, we see that changing the district heating supply to heat pumps especially increases the electricity demand in the winter months. The peak for EV charging goes back down to 7 MW as in the reference scenario, as the heat pumps for district heating now are the preferred flexibility option of EnergyPLAN, that it uses to utilize as much locally produced electricity as possible. 
 
 **[Go To Top](#top)**
 
