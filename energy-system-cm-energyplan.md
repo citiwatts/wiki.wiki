@@ -3,233 +3,276 @@
 ---
 
 ## In A Glance
-This calculation module (CM) allows the user to use a simplified version of advanced energy system analyses tool EnergyPLAN in the Citiwatts environment. It has a focus on flexibility options related to the connection between electricity, heating and transportation sectors. 
-The CM will hereafter be referred to as “CM EnergyPLAN”, whereas the downloadable full version will be referred to as EnergyPLAN.
-EnergyPLAN is a deterministic energy system analyses tool, that enables the user to analyse developments in the entire energy system across different energy sectors. The “CM EnergyPLAN”, however, only includes individual heating, district heating and transportation demands, as they relate to the connection to the electricity system, and the “CM EnergyPLAN” therefore is a limited and simplified version of EnergyPLAN. The “CM EnergyPLAN” therefore is developed with a focus on enabling the user to investigate these sectors effect on the electricity system, including the flexibility possibility options of these technologies. 
-For the “CM EnergyPLAN”, version 16.3 of EnergyPLAN is used.
+This calculation module (CM) allows the user to make “what-if” scenarios for flexibility. It is a simplified version of advanced energy system analyses tool EnergyPLAN in the Citiwatts environment. It has a focus on flexibility options related to the connection between electricity, heating and transportation sectors. The CM will hereafter be referred to as “CM EnergyPLAN”, whereas the downloadable full version will be referred to as EnergyPLAN. EnergyPLAN is a deterministic energy system analyses tool, that enables the user to analyse developments in the entire energy system across different energy sectors. The “CM EnergyPLAN”, however, only includes individual heating, district heating and transportation demands, as they relate to the connection to the electricity system, and the “CM EnergyPLAN” therefore is a limited and simplified version of EnergyPLAN. “CM EnergyPLAN” is developed with a focus on enabling the user to investigate these sectors effect on the electricity system, including the flexibility options of these technologies. For the “CM EnergyPLAN”, version 16.3 of EnergyPLAN is used. On the EnergyPLAN website, you can find studies done using EnergyPLAN, including national and regional studies that can be used for inspiration when using “CM EnergyPLAN” https://energyplan.eu/case-studies/
 
-## About EnergyPLAN
-Here the software tool EnergyPLAN is described, being the underlying software behind the “CM EnergyPLAN”. EnergyPLAN can be downloaded at https://energyplan.eu/ 
-EnergyPLAN has been developed and expanded on a continuous basis since 1999 and is continuously being developed by the Sustainable Energy Planning Research group at Aalborg University, Denmark. It has been used for a number of studies at different geographical scope, such as countries, regions, municipalities and cities which can be explored at: https://energyplan.eu/case-studies/ 
-A scientific description of the overall structure of EnergyPLAN and the essential algorithms and computational structure can be found at: https://doi.org/10.1016/j.segy.2021.100007. The main purpose of the EnergyPLAN model is to analyse the energy, environmental, and economic impact of various energy strategies. The key objective is to model a variety of options so that they can be compared with one another, rather than model one ‘optimum’ solution based on defined pre-conditions. Using this methodology, it is possible to illustrate a palette of options for the energy system, rather than one core solution. This could classify EnergyPLAN as a ‘simulation’ tool rather than an optimisation tool, even though there is some optimisation within the model.
-Furthermore, the aim of EnergyPLAN is to model the ‘finishing point’ of the energy system rather than the starting point. The focus is placed on the future energy system and how that will operate, rather than on today’s energy system. Therefore, EnergyPLAN includes relatively detailed modelling of future technologies such as biomass gasification and synthetic fuels, but relatively aggregated modelling of today’s technologies such as power plants. The focus is on the future rather than the present.
+## Excel tool and connections with other CMs
+To assist with using “CM EnergyPLAN” an Excel tool has been developed that helps provide overview of different scenarios you as a user wants to test, as well as provide overview of the results you gain from the different scenarios.
+
+An overview of the connections with other CMs can be seen in the following figure. These connections are also listed in the description of this CM where applicable. 
+![image](https://github.com/user-attachments/assets/1a0b5e8e-415b-4f3a-923b-9946c605156a)
+
+
 
 ## Input values in the CM EnergyPLAN interface
-In this the inputs in the “CM EnergyPLAN” interface are described.
-The inputs are divided into three groups: Inputs, Basic inputs and Advanced inputs. 
+In this chapter the inputs of the “CM EnergyPLAN” interface are described. The inputs are divided into three groups: Inputs, Basic inputs and Advanced inputs. 
 
 ### Inputs
 
-In Inputs it is possible to select distributions for the production and demand used in the simulation. With Standard the distribution files used are from the European research project sEEnergies (https://www.seenergies.eu/), and here one set of distributions exist for each country. Currently, only this option is available.
-For insights on the general principles behind the creation of hourly profiles to model both demand and supply used by EnergyPLAN and “CM EnergyPLAN”  a background report from the STRATEGO project can be examined: 
-https://heatroadmap.eu/wp-content/uploads/2018/09/STRATEGO-WP2-Background-Report-2-Hourly-Distributions-1.pdf 
-Furthermore, country distribution files for external use in EnergyPLAN can be obtained through the EnergyPLAN website, where the Heat Roadmap Europe 4 study has available country models, including hourly distribution files.  
-https://energyplan.eu/case-studies/heat-roadmap-europe-4-hre4/ 
-
-### Basic inputs
-
-In Basic inputs, different demands, productions, capacities and shares can be set. It is not a requirement to include all options, as options set to zero will not be included. E.g. if district heating is not relevant for the given simulation, the “Share of heating demand supplied by district heating” can simply be left at zero. 
-Here is a description of each of the inputs in Basic inputs. 
+In the Inputs section, different demands, productions, capacities and shares must be set. It is not a requirement to include all options, as options set to zero will not be included. For example, if district heating is not relevant for the given simulation, the “Share of heating demand supplied by district heating” can simply be left at zero. In this section each of the inputs in Inputs is described. 
+Please note, that this tool is a simulation tool that simulates the operation of the system for one year, it does not optimize capacities, and thereby the numbers you as a user needs to provide are the capacities, etc. you want to test in your “what-if” scenario. The data to feed this CM can be found in diverse ways, from institutional statistics to the use of other CMs within the Citiwatts platform. 
 
 _**Wind power capacity installed**_
 
-Here onshore wind power capacity installed can be inserted in MW. This can either be the current installed capacity in the given area, or it can be a potential future capacity if you want to simulate a potential future scenario. 
-You can get inspiration from the other “CM – Wind potential” to identify potentials in the given area selected.
+Onshore wind power capacity installed in MW. This can either be the current installed capacity in the selected area, or it can be a potential future capacity if you want to simulate a potential future scenario. You can get inspiration from the other “CM – Wind potential” to identify potentials in the given area selected.
 
 _**PV capacity installed**_
 
-Here photovoltaic (PV) capacity installed can be inserted in MW-e. This can either be the current installed capacity in the given area, or it can be a potential future capacity if you want to simulate a potential future scenario. 
-You can get inspiration from the other “CM – Solar thermal and PV potential” to identify potentials in the given area selected.
+Photovoltaic (PV) capacity installed in MW-e. This can either be the current installed capacity in the selected / studied area, or it can be a potential future capacity if you want to simulate a potential future scenario. You can get inspiration from the other “CM – Solar thermal and PV potential” to identify potentials in the given area selected.
 
 _**Inflexible electricity demand**_
- 
-Here the yearly electricity demand that are expected to be mainly inflexible are inserted in TWh/year. This is typically the current electricity demand excluding electrified heating options and electric vehicles.
+
+Yearly electricity demand that is expected to be mainly inflexible, in TWh/year. This is typically the current electricity demand excluding electrified heating options and electric vehicles. Examples of such electricity demand can be lighting, televisions, and other electricity demands that are related to lifestyle, but can also be industrial and service sector electricity demands that are not flexible.
 
 _**Yearly heating demand using individual heat pumps**_
 
-Here the share of the end-user heating demand supplied by individual heat pumps is selected. The end-user demand typically includes both space heating demand and hot water consumption, though in cases where air-to-air heat pumps are dominant it would only be the space heating demand.
+Share of the end-user heating demand supplied by individual heat pumps. The end-user demand typically includes both space heating demand and hot water consumption, though in cases where air-to-air heat pumps are dominant it would only be the space heating demand. The “CM – DH potential:  economic assessment” can be used as to identify what is relevant for district heating, meaning that the rest would be relevant for individual heating, which thereby can be relevant to what potentials are for individual heating solutions.
  
 _**Yearly heating demand using direct electric heating**_
 
-Here the share of the end-user heating demand supplied by individual direct heating is selected. Direct electric heating is assumed to have an efficiency of 100%. The end-user demand typically includes both space heating demand and hot water consumption. In cases where air-to-air heat pumps are dominant, the hot water consumption in the heat pump heated buildings should be added here. Likewise, for district heating solutions where electric heaters are used for hot water consumption in the buildings, this electricity demand should also be added here on top.
+Share of the end-user heating demand supplied by individual direct heating. Direct electric heating is assumed to have an efficiency of 100%. The end-user demand typically includes both space heating demand and hot water consumption. In cases where air-to-air heat pumps are dominant, the hot water consumption in the heat pump heated buildings should be added here. Likewise, for district heating solutions where electric heaters are used for hot water consumption in the buildings, this electricity demand should also be added here on top. The “CM – DH potential:  economic assessment” can be used as to identify what is relevant for district heating, meaning that the rest would be relevant for individual heating, which thereby can be relevant to what potentials are for individual heating solutions.
 
 _**End-use heating demand supplied by district heating**_
 
-Here the share of the end-user heating demand supplied by district heating is selected. This will be the demand excluding the grid loss, meaning the demand at the building level. The end-user demand typically includes both space heating demand and hot water consumption. For district heating solutions where, electric heaters are used for hot water consumption in the buildings, this electricity demand for the hot water consumption should also be added to the “Share of heating demand using direct electric heating”.
+Share of the end-user heating demand supplied by district heating. This will be the demand excluding the grid loss, meaning the demand at the building level. The end-user demand typically includes both space heating demand and hot water consumption. For district heating solutions where, electric heaters are used for hot water consumption in the buildings, this electricity demand for the hot water consumption should also be added to the “Share of heating demand using direct electric heating”. The “CM – DH potential:  economic assessment” can be used as to identify what is relevant for district heating.
 
 _**Grid loss for district heating**_
 
-Here the grid loss in the district heating grid is selected. The grid loss here is expressed as a percentage of the yearly production of district heating. The default value is 20%.
+Grid loss in the district heating grid. The grid loss here is expressed as a percentage of the yearly production of district heating. The default value is 20%. The “CM – DH potential:  economic assessment” can be used as to identify grid loss.
 
 _**District heating based heat pump electric capacity**_
 
-Here the heat pump electric capacity in the district heating systems is set in MW-e. This can either be the current capacity or a future potential capacity.
+Heat pump electric capacity in the district heating systems in MW-e. This can either be the current capacity or a future potential capacity. The “CM – District Heating Supply” can be used to identify relevant capacities of heat pumps for district heating.
 
 _**Capacity of electric boilers in district heating**_
 
-Here the capacity of electric boilers in district heating can be set in MW. These are assumed to have an efficiency of 100%.
+Capacity of electric boilers in district heating in MW. These are assumed to have an efficiency of 100%.
 
 _**Share of district heating from non-electric units**_
 
-As other district heating production technologies than heat pumps and electric boilers might be in use in the district heating systems, it is here possible to add a share of the yearly demand that is supplied by these units. Such units could be waste incineration, biomass-fired combined heat and power plants or excess heat from industrial processes. The tool includes these by in each hour add a production from these units as group before using the option of heat pumps or electric boilers. The hourly distribution of these is based on the choice made in Inputs, where using Standard the production of these units is simply assumed to be equally divided into each hour of the year. The default value is 50%.
+As other district heating supply technologies than heat pumps and electric boilers might be in use in the district heating systems, it is here possible to add a share of the yearly supply that is supplied by these units. Such units could be waste incineration, biomass-fired combined heat and power plants or excess heat from industrial processes. The tool includes these by adding a production from these units as group before using the option of heat pumps or electric boilers for every hour. Meaning that the larger the share is of these, the less possibility for flexibility there is in the district heating system. The default value is 50%, meaning by default half of the district heating supply will be from non-electric units. If only heat pumps and electric boilers are used the share should be set to 0%. 
+
+It is possible to define how this share should be understood hour by hour by choosing a distribution in the Inputs section. Using “Standard” distribution means that the production of the non-electric units is simply divided equally out in each hour of the simulated year. The “CM – District Heating Supply” can be used to identify how much heating is expected to be supplied from non-electric units.
 
 _**District heating storage capacity**_
 
-Here the heat storage capacity in the district heating system is set in average days of storage. An average day of production is found based on the yearly district heating production based on the “End-use heating demand supplied by district heating” and the “Grid loss for district heating”. 
+Heat storage capacity in the district heating system, in average days of storage. An average day is here based on district heating production on an average day, which is found based on the yearly district heating production. So, for example, if “End-use heating demand supplied by district heating” is 10 GWh/year and the “Grid loss for district heating” is 20%, then the yearly district heating production would be 12.5 GWh meaning an average day would have a demand of 34.15 MWh. If the district heating storage capacity should be 3 days of storage that would then equal 102.45 MWh.
 
 _**Number of EVs**_
 
-Here the total number of electric vehicles can be inserted. 
+Total number of electric vehicles.  Estimates for this can be found via “CM – EV Density”.
 
-_**Share of EVs that can flexible charge**_
+_**Share of EVs that can flexibly charge**_
 
-Here it can be set what percentage of the electric vehicles that are expected to be able to charge flexible depending on the needs in the energy system (e.g. by responding to price signals). Default value is 100%.
+Percentage of the electric vehicles that are expected to be able to charge flexible depending on the needs of the energy system (e.g. by responding to price signals), while still allowing the users to be able to use their vehicle when needed. Default value is 100%, where all electric vehicles are assumed to be charged flexible.
 
-_**Yearly average EVs travelled distance per vehicle per year**_
+_**Average EVs travelled distance per vehicle per year**_
 
-Here the yearly distance driven by each electric vehicle in average are inserted in km/vehicle/year. Default value is 20,000 km/vehicle/year.
+Yearly distance driven by each electric vehicle in average, in km/vehicle/year. Default value is 20,000 km/vehicle/year. Here “CM - Electric vehicles charging needs” can be used to identify different expected driving needs.
 
-_**Yearly average energy consumption per km**_
+_**Average energy consumption per km in the study year**_
 
-Here the yearly energy consumption per km by each electric vehicle in average are inserted. Default value is 0.2 kWh/km.
+Yearly energy consumption per km by each electric vehicle in average it reflects the efficiency of EVs in terms of their overall energy performance. Default value is 0.2 kWh/km. A similar value is provided when the “CM - Electric vehicles charging needs” is used, though in that CM the number “Electric vehicles electricity consumption” refers to the electricity consumption after losses in the charging of the electric vehicles (see “Charge and Discharge efficiency” in this CM description). The default values in the two CMs are aligned.
+
+
+### Basic inputs
+
+In the Basic inputs section, it is possible to select distributions for the production and demand used in the simulation. Each distribution covers an entire leap-year on an hourly time resolution. With choosing “Standard” the distribution applied are taken from the European research project sEEnergies (https://www.seenergies.eu/) which provides one set of distributions for all EU country (plus UK). For insights on the general principles behind the creation of the distributions please see this publication from EU funded project [STRATEGO](https://heatroadmap.eu/wp-content/uploads/2018/09/STRATEGO-WP2-Background-Report-2-Hourly-Distributions-1.pdf)
+
+Using "Country distribution" it is possible to change what country is used for the distributions. If empty the default country is chosen, being the country in which the selected area is located. 
+
 
 ### Advanced inputs
 
-In Advanced inputs, more details can be set for the inputs given in the Basic inputs if necessary.
- 
+In the Advanced inputs section, more details can be set for the inputs given in the Basic inputs if necessary.
+
 _**COP value for individual heat pumps**_
 
-Here the yearly average coefficient of performance (COP) of the individual heat pumps can be set. The default value is 3.
+Yearly average coefficient of performance (COP) of the individual heat pumps. The default value is 3. 
 
 _**Capacity limit for individual heat pumps**_
 
-Here the capacity limit for the individual heat pumps can be set. The capacity limit tells the simulation at what capacity direct electric heating is used to cover the peaks. The default value is 1, which means that no direct electric heating is used. A capacity limit of 0.8 would mean that the heat pump can cover up to 80% of the yearly peak, with the rest being covered by direct electric heating. 
+Capacity limit for the individual heat pumps. The capacity limit tells the simulation at what capacity direct electric heating is used to cover the peaks. The default value is 1, which means that no direct electric heating is used. A capacity limit of 0.8 would mean that the heat pump can cover up to 80% of the yearly peak, with the rest being covered by direct electric heating. 
 
 _**Heat Storage capacity per average day for individual heating solutions**_
 
-Here the heat storage capacity for individual heating solutions can be set as a percentage of an average day of demand. The average day of demand is found based on the total of “Yearly heating demand using individual heat pumps” and “Yearly heating demand using direct electric heating”. Default value is 10%.
+Heat storage capacity for individual heating solutions as a percentage of an average day of heating demand. The average day of demand is calculated based on the yearly heating demands for individual heat pumps and direct electric heating “Yearly heating demand using individual heat pumps” and “Yearly heating demand using direct electric heating”). These are added together to find a yearly total demand for individual heating solutions, and then the average day is found. For example, if each of these have a yearly demand of 100 GWh/year the total would be 200 GWh/year, and the average day would be 0.5 GWh (200/366). Default value is 10%, where it with the example would equal a storage capacity of 0.05 GWh.
 
-_**Yearly average COP value for district heating heat pumps**_
+**_Yearly average COP value for district heating heat pumps_**
 
-Here the yearly average coefficient of performance (COP) of the heat pumps in district heating systems can be set. The default value is 3.
+Yearly average coefficient of performance (COP) of the heat pumps in district heating systems. The default value is 3. The “CM – District Heating Supply” can be used to identify relevant COP values for the heat pumps for district heating, by in the results of that CM to take the supply of heat from heat pumps and divide it by the electricity consumption of the heat pumps.
 
 _**Max share of vehicles during peak demand**_
- 
-Here the maximum share of flexible charged vehicles which are driving during peak demand hour is set. The default value is 20%.
+
+Maximum share of flexible charged vehicles which are driving during peak demand hour. The default value is 20%.
 
 _**Share of parked cars connected**_
 
-Here the share of parked flexible charged vehicles connected to the grid is set. The default value is 70%.
+Share of parked flexible charged vehicles connected to the grid. The default value is 70%. If using the “CM - Electric vehicles charging needs” also, please note that in that CM the assumption is 100% connection of parked vehicles. 
 
 _**Charge and Discharge efficiency**_
 
-Here the charge and discharge efficiency of the electric vehicles are set. The model is simplified by assuming that the charge and discharge efficiency is the same. Default value is 90%.
+Charge and discharge efficiency of the electric vehicles. The model is simplified by assuming that the charge and discharge efficiency is the same. Default value is 90%.
 
 _**Share that can use V2G**_
 
-Here the share of electric vehicles that deliver electricity back to the grid (vehicle-to-grid / V2G) can be set. Default value is 50%.
+Share of electric vehicles that deliver electricity back to the grid (vehicle-to-grid / V2G). Default value is 50%.
 
 _**Charge capacity per vehicle**_
 
-Here the average charge capacity per electric vehicle can be set. The model is simplified by assuming the same discharge capacity per vehicle. Default value is 11 kW/vehicle.
+Average charge capacity per electric vehicle. The model is simplified by assuming the same discharge capacity per vehicle. Default value is 11 kW/vehicle.
 
 _**Battery storage capacity per vehicle**_
 
-Here the average electric storage capacity per electric vehicle can be set. Default value is 80 kWh/vehicle.
+Average electric storage capacity per electric vehicle. Default value is 60 kWh/vehicle.
+
+_**Electricity market prices multiplier**_
+
+Multiplier for adjusting the hourly electricity market distribution used. The number inserted is multiplied on each value of the distribution. So, if 1 is used then all values in each hour of the year in the distribution are multiplied by 1. By default, 1 is used. If a higher electricity market price is needed on average, then a higher number should be used. 
+
+_**Electricity market prices**_
+
+Only “Standard” is currently possible here. The market price distribution is for the country in which the area selected is located.  
+
 
 
 ## Outputs from CM EnergyPLAN
 
-Here the outputs from “CM EnergyPLAN” is described. The focus of the tool is flexibility in the electricity system, as such the outputs are main related to the operation of the electricity system.
+In the following the outputs from the “CM EnergyPLAN” are described. The focus of the tool lays on flexibility in the electricity system, as such the results are mainly related to the operation of the electricity system. In “Indicators” yearly indicating results can be found. In “Charts” energy balance is shown on monthly basis, as to see how the demands and productions vary throughout the year. Note that even though the results are shown monthly here, the underlaying simulation is by hourly values.
 
 _**Electricity consumption for heating**_
 
-This shows the resulting yearly electricity consumption for heating in the defined system. This covers both the individual heating supply technologies as well as the ones related to district heating.
+Electricity consumption for heating per year in the defined system in GWh/year. This covers both the individual heating supply technologies as well as the ones related to district heating.
 
 _**Electricity demand peak for heating**_
 
-This shows the resulting yearly hourly peak demand for electricity for heating in the defined system. This covers both the individual heating supply technologies as well as the ones related to district heating.
+The electricity demand for heating in the hour of the year with the highest demand for electricity for heating in MW. This covers both the individual heating supply technologies as well as the ones related to district heating.
 
 _**Electricity consumption for transport**_
 
-This shows the resulting yearly electricity consumption for electric vehicles. This includes losses related to V2G solutions, if that is included in the scenario. 
+Electricity consumption for electric vehicles per year in GWh/year. This includes losses related to vehicle-to-grid (V2G) solutions, if that is included in the scenario. 
 
 _**Electricity demand peak for transport**_
 
-This shows the resulting yearly hourly peak demand for electricity for electric vehicles.
+Peak hourly demand for electricity for electric vehicles in the studied year in MW.
 
 _**Need for electricity import**_
 
-This shows the resulting yearly import of electricity to the area, or the need power production by thermal power plants, as these are not included in “CM EnergyPLAN”.
+Yearly import of electricity to the area in GWh/year, or the required power production by thermal power plants, as these are not included in “CM EnergyPLAN”.
 
 _**Import peak**_
 
-This shows the resulting yearly peak electricity import to the area, or the needed peak power production by thermal power plants, as these are not included in “CM EnergyPLAN”.
+Peak hourly electricity imports to the area in the studied year in MW, or the needed peak power production by thermal power plants, as these are not included in “CM EnergyPLAN”.
 
 _**Potential export of electricity**_
 
-This shows the resulting yearly export of electricity from the area, or electricity useable by other electricity demands not included. “CM EnergyPLAN” will try to utilize as much internal before it being a potential export.
+Yearly export of electricity from the area in GWh/year, or electricity useable by other electricity demands not included. “CM EnergyPLAN” will use the technologies defined to utilize as much of the produced electricity from wind power and PV in the given area before it being exported out of the area.
 
 _**Export peak**_
 
-This shows the resulting yearly peak electricity export from the area. “CM EnergyPLAN” will try to utilize as much internal before it being a potential export.
+Peak hourly electricity export from the area in the studied year in MW. “CM EnergyPLAN” will use the technologies defined to utilize as much of the produced electricity from wind power and PV in the given area before it being exported out of the area.
 
+_**Charts**_
+
+In Charts the electricity demands are shown monthly divided into mobility, heating and other. Heating includes both electricity for individual heating solutions as well as electricity for district heating supply. This is shown alongside wind power and PV production monthly. 
+ 
+![image](https://github.com/user-attachments/assets/70b738d5-0687-4f3e-8f5c-6788e326fec9)
 
 ## Method
 
-Here each input is connected to the corresponding input value in the EnergyPLAN input file. This information is not needed to use the CM but is simply to document the connection between the “CM EnergyPLAN” with the EnergyPLAN tool.
+In this method description each input parameter of the “CM EnergyPlan” is connected to the corresponding input parameter in the EnergyPLAN input file. This information is not needed to use the CM but is simply to document the connection between the “CM EnergyPLAN” with the EnergyPLAN tool.
+The inputs to the “CM EnergyPLAN” are presented per category, and they are numbered within the categories as to be able to refer to them throughout the description. First, the “CM EnergyPLAN” title is shown, followed by the connection to EnergyPLAN including the variables that are changed in the EnergyPLAN input file in connection with the input to “CM EnergyPLAN”. 
 
-The inputs to the “CM EnergyPLAN” are presented per category, and they are numbered using numbers (1., 2., etc.) in each of the categories. First a the “CM EnergyPLAN” title is shown, followed in parentheses by the connection to EnergyPLAN including the variables that are changed in the EnergyPLAN input file in connection with the input to  “CM EnergyPLAN”.
+### Renewables
 
-**Renewables**
+| “CM EnergyPlan” input parameter     | Directed input to EnergyPLAN as |
+|------------------------------------|----------------------------------|
+| Wind power capacity installed      | input_RES1_capacity=             |
+| PV capacity installed              | input_RES3_capacity=             |
 
-1. Wind power capacity installed _(direct input to EnergyPLAN as input_RES1_capacity=)_
-2. PV capacity installed _(direct input to EnergyPLAN as input_RES3_capacity=)_
 
-Currently hourly production distributions (direct input to EnergyPLAN as _Filnavn_wave=_ and _Filnavn_pv=_) are selected by the tool using the drop-down menu in Inputs. Standard uses existing distribution files for the selected country from the European research project sEEnergies (https://www.seenergies.eu/).
+### Inflexible electricity demand
 
-**Inflexible electricity demand**
+| “CM EnergyPlan” input parameter     | Directed input to EnergyPLAN as |
+|------------------------------------|----------------------------------|
+| Inflexible electricity demand      | Input_el_demand_Twh=             |
 
-1. Inflexible electricity demand _(direct input to EnergyPLAN as Input_el_demand_Twh=)_
 
-The distribution file for inflexible demand (_Filnavn_elbehov=_) is selected using the drop-down menu in Inputs. Standard uses existing distribution files for the selected country from the European research project sEEnergies (https://www.seenergies.eu/).
+### Individual heating demand solutions
 
-**Individual heating demand solutions**
+| “CM EnergyPlan” input parameter                                | Directed input to EnergyPLAN as               |
+|----------------------------------------------------------------|-----------------------------------------------|
+| Yearly heating demand using individual heat pumps              | input_HH_HP_heat=                             |
+| Yearly heating demand using direct electric heating            | input_HH_EB_heat=                             |
+| **Advanced inputs** - COP value for individual heat pumps      | input_HH_HP_COP=                              |
+| **Advanced inputs** - Capacity limit for individual heat pumps | input_HH_HP_CapLimit=                         |
+| **Advanced inputs** - Heat Storage capacity per average day    | input_HH_EB_storage= and input_HH_HP_storage= |
 
-1. Yearly heating demand using individual heat pumps _(direct input to EnergyPLAN as input_HH_HP_heat=)_
-2. Yearly heating demand using direct electric heating _(direct input to EnergyPLAN as input_HH_EB_heat=)_
-3. Advanced inputs - COP value for individual heat pumps _(direct input to EnergyPLAN as input_HH_HP_COP=)_
-4. Advanced inputs - Capacity limit for individual heat pumps _(direct input to EnergyPLAN as input_HH_HP_CapLimit=)_
-5. Advanced inputs - Heat Storage capacity per average day _(direct input to EnergyPLAN as input_HH_EB_storage= and input_HH_HP_storage=)_
 
-Currently the heating demand distribution (_Filnavn_individual_heatdemand=_) is selected using the drop-down menu in Inputs. Standard uses existing distribution files for the selected country from the European research project sEEnergies (https://www.seenergies.eu/).
+### District heating
 
-**District heating**
+| “CM EnergyPlan” input parameter                                                | Directed input to EnergyPLAN as |
+|--------------------------------------------------------------------------------|---------------------------------|
+| End-use heating demand supplied by district heating                            | input_dh_ann_gr3=               |
+| Grid loss for district heating                                                 | input_dh_ann_loss_gr3=          |
+| Heat pump capacity                                                             | input_cap_hp3_el=               |
+| Capacity of electric boilers in district heating                               | input_eh3=                      |
+| Share of district heating from non-electric units                              | input_ind_surplus_heat3=        |
+| District heating storage capacity                                              | input_storage_gr3_cap=          |
+| **Advanced inputs** - Yearly average COP value for district heating heat pumps | input_eff_hp3_cop=              |
 
-1. End-use heating demand supplied by district heating _(direct input to EnergyPLAN as input_dh_ann_gr3=)_
-2. Grid loss for district heating _(direct input to EnergyPLAN as input_dh_ann_loss_gr3=)_
-3. Heat pump capacity _(direct input to EnergyPLAN as input_cap_hp3_el=)_
-4. Capacity of electric boilers in district heating _(direct input to EnergyPLAN as input_eh3=)_
-5. Share of district heating from non-electric units _(using 1. and 2. a yearly production of these is calculated and is inserted in EnergyPLAN as input_ind_surplus_heat3=)_
-6. District heating storage capacity _(using 1. and 2. an average daily demand is calculated, and the capacity is calculated by multiplying the number here, and afterwards inserted into EnergyPLAN as input_storage_gr3_cap=)_
-7. Advanced inputs - Yearly average COP value for district heating heat pumps _(direct input to EnergyPLAN as input_eff_hp3_cop=)_
 
-A distribution for production from units other than heat pumps and electric boilers is selected using the drop-down menu in Inputs (direct input to EnergyPLAN as Filnavn_ind_surplus_heat=) Standard uses existing distribution files for the selected country from the European research project sEEnergies (https://www.seenergies.eu/).
+### Electric mobility/transportation
 
-**Electric mobility/transportation**
+| “CM EnergyPlan” input parameter                                                | Directed input to EnergyPLAN as |
+|--------------------------------------------------------------------------------|---------------------------------|
+| Number of EVs                                                                  | _(see description below)_       |
+| Share of EVs that can flexible charge                                          | _(see description below)_       |
+| Yearly average EVs travelled distance per vehicle per year                     | _(see description below)_       |
+| Yearly average energy consumption per km                                       | _(see description below)_       |
+| **Advanced inputs** – Max share of vehicles during peak demand                 | input_V2G_MaxShare=             |
+| **Advanced inputs** – Share of parked cars connected                           | input_V2G_ConnectionShare=      |
+| **Advanced inputs** - Yearly average COP value for district heating heat pumps | _(see description below)_       |
+| **Advanced inputs** – Share that can use V2G                                   | _(see description below)_       |
+| **Advanced inputs** – Charge capacity per vehicle                              | _(see description below)_       |
+| **Advanced inputs** – Battery storage capacity per vehicle                     | _(see description below)_       |
 
-1. Number of EVs _(Using 1., 3. and 4. the total electricity demand for EVs is calculated. With 2. this total is split into flexible chargeable EVs as input_transport_TWh_V2G= in EnergyPLAN, and then non-flexible EVs as input_transport_TWh=. 1. and 2. are also used with 9. to identify total charge capacity input_V2G_Cap_Charge=. 1., 2. 8., and 9. are used to identify V2G discharge capacity input_V2G_Cap_Inv=. 1., 2. and 10. are used to identify total battery capacity in flexible chargeable EVs input_V2G_Battery=)_
-2. Share of Evs that can flexible charge _(see 1.)_
-3. Yearly average EVs travelled distance per vehicle per year _(see 1.)_
-4. Yearly average energy consumption per km _(see 1.)_
-5. Advanced inputs – Max share of vehicles during peak demand _(direct input to EnergyPLAN as input_V2G_MaxShare=)_
-6. Advanced inputs – Share of parked cars connected _(direct input to EnergyPLAN as input_V2G_ConnectionShare=)_
-7. Advanced inputs – Charge and Discharge efficiency _(direct input to EnergyPLAN as input_V2G_Eff_Charge= and input_V2G_Eff_Inv=, meaning simply assumed same charge and discharge efficiency)_
-8. Advanced inputs – Share that can use V2G _(see 1.)_
-9. Advanced inputs – Charge capacity per vehicle _(see 1.)_
-10. Advanced inputs – Battery storage capacity per vehicle _(see 1.)_
+EnergyPLAN needs yearly energy amounts for EVs as inputs (directed input shown in _italic_). This needs to be split into flexible (_input_transport_TWh_V2G=_) and non-flexible (_input_transport_TWh=_) charging EVs. So first the the total energy demand is calculated using the numbers of EVs, the yearly average EVs travelled distance and average energy consumption per km. This total is then split into flexible and non-flexible using the Share of EVs that can flexible charge. 
 
-The hourly distribution for driving demand (_Filnavn_transport_V2G=_) is selected using the drop-down menu in Inputs. Standard uses existing distribution files for the selected country from the European research project sEEnergies (https://www.seenergies.eu/).
+For flexible charged EVs it is important to know the total charging capacity (_input_V2G_Cap_Charge=_), so EnergyPLAN knows how much charging can be moved between hours. This is calculated using the number of EVs, the share that can flexible charge and the Charge capacity per vehicle. If V2G (Vehicle-to-grid) is used it is also important to identify what the total discharge capacity (_input_V2G_Cap_Inv=_) is. This is found using the total charging capacity and the Share that can use V2G. Also important for flexible charging and V2G is the size of EV batteries. EnergyPLAN again needs this in total capacity (_input_V2G_Battery=_), and to find this number of EVs, the share that can flexible charge and Battery storage capacity per vehicle is used. 
+
+### Electricity market prices
+
+| “CM EnergyPlan” input parameter      | Directed input to EnergyPLAN as |
+|--------------------------------------|---------------------------------|
+| Electricity market prices multiplier | input_nordpool_mult_fac=        |
+
+
+### Distributions
+
+All the hourly distributions used in the CM were settled in the tool with their Standard distribution files for the selected country. All these libraries are a product from the European research project sEEnergies (https://www.seenergies.eu/). The included distribution files are direct inputs to EnergyPLAN as shown in the table below. 
+
+| “CM EnergyPlan” input parameter               | Directed input to EnergyPLAN as |
+|-----------------------------------------------|---------------------------------|
+| Wind power hourly distribution                | Filnavn_wave=                   |
+| PV hourly distribution                        | Filnavn_pv=                     |
+| Inflexible demand distribution                | Filnavn_elbehov=                |
+| District heating demand distribution          | Filnavn_dh=                     |
+| Heating demand distribution                   | Filnavn_individual_heatdemand=  |
+| Production of non-electric units distribution | Filnavn_ind_surplus_heat=       |
+| Driving demand distribution                   | Filnavn_transport_V2G=          |
+| Electricity market prices distribution        | Filnavn_prices=                 |
+
+
 
 ## Sample Run
 
