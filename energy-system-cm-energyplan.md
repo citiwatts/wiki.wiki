@@ -9,8 +9,8 @@ This calculation module (CM) allows the user to make “what-if” scenarios for
 To assist with using “CM EnergyPLAN” an Excel tool has been developed that helps provide overview of different scenarios you as a user wants to test, as well as provide overview of the results you gain from the different scenarios.
 
 An overview of the connections with other CMs can be seen in the following figure. These connections are also listed in the description of this CM where applicable. 
-![image](https://github.com/user-attachments/assets/1a0b5e8e-415b-4f3a-923b-9946c605156a)
 
+![image](https://github.com/user-attachments/assets/2a301d33-1312-491e-b9c3-3882a19a8041)
 
 
 ## Input values in the CM EnergyPLAN interface
@@ -101,7 +101,7 @@ It is possible to define how this share should be understood hour by hour by cho
 
 _**District heating storage capacity**_
 
-Heat storage capacity in the district heating system, in average days of storage. An average day is here based on district heating production on an average day, which is found based on the yearly district heating production. So, for example, if “End-use heating demand supplied by district heating” is 10 GWh/year and the “Grid loss for district heating” is 20%, then the yearly district heating production would be 12.5 GWh meaning an average day would have a demand of 34.15 MWh. If the district heating storage capacity should be 3 days of storage that would then equal 102.45 MWh.
+Heat storage capacity in the district heating system, in average days of storage. An average day is here based on district heating production on an average day, which is found based on the yearly district heating production. So, for example, if “End-use heating demand supplied by district heating” is 10 GWh/year and the “Grid loss for district heating” is 20%, then the yearly district heating production would be 12.5 GWh meaning an average day would have a demand of 34.15 MWh (12.5 GWh per year / 365 days = 34.15 MWh/day). If the district heating storage capacity should be 3 days of storage that would then equal 102.45 MWh.
 
 _**Number of EVs**_
 
