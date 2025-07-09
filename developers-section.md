@@ -388,6 +388,8 @@ This type allows the frontend to generate a repeatable input block based on a te
 
 #### Dynamic Input Array Fields: 
 
+- **`input_name`**: name of the input that will be displayed on the frontend GUI
+
 - **`default_inputs_amount`**: occurences of the template input shown by default.
 
 - **`minimum_inputs_amount`**: minimum number of inputs the user must provide.
@@ -403,6 +405,7 @@ This type allows the frontend to generate a repeatable input block based on a te
 #### Example
 ```
 {
+  "input_name": "Number of input occurrences",
   "default_inputs_amount": 1,
   "minimum_inputs_amount": 0,
   "maximum_inputs_amount": 5,
