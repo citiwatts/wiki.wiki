@@ -39,6 +39,7 @@ title: "Layers Available"
 | INDUSTRIAL SITES SUBSECTOR    | industrial_database_subsector    || [industrial_sites_Industrial_Database](https://gitlab.com/hotmaps/industrial_sites/industrial_sites_Industrial_Database) |
 | **Population**|
 | POPULATION TOTAL 2012 | pop_tot_curr_density  |  pop_tot_density| [pop_tot_curr_density](https://gitlab.com/hotmaps/population/pop_tot_curr_density) |
+| POPULATION TOTAL 2020 | pop_tot_density_2020  |  pop_tot_density| [pop_tot_curr_density](https://gitlab.com/hotmaps/population/pop_tot_density_2020) |
 | POPULATION TOTAL 2030 | pop_tot_density_2030  |  pop_tot_density| [pop_tot_curr_density](https://gitlab.com/hotmaps/population/pop_tot_density_2030) |
 | **Mobility**| | ||
 | MOTORIZATION RATE                    | motorization_rate_nuts2_view | |[motorization_rate_nuts2](https://gitlab.com/hotmaps/mobility/motorization_rate_nuts2)       |
