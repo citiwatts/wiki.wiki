@@ -288,8 +288,8 @@ A CM inputs are defined in the INPUTS_CALCULATION_MODULE constant. INPUTS_CALCUL
     * **radio**: this allows the user to select only one of the predefined choices  
     ![image](https://github.com/user-attachments/assets/8bce19b9-a696-4d70-8cad-0042ee2738c2)
 
-    * **checkbox**: this allows the user to choose between two choices mutually exclusive options
-    IMAGE CHECKBOX  
+    * **checkbox**: this allows the user to choose between two choices mutually exclusive options  
+    ![image](https://github.com/user-attachments/assets/6336eedb-30ce-480c-8022-a50fdb5376e2)
     
     * **range**: this allows the user to set a value by moving an indicator  
     ![image](https://github.com/user-attachments/assets/b3444f61-5a96-4305-a244-d72aa1a1078b)
