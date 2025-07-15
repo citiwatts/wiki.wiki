@@ -363,7 +363,7 @@ INPUTS_CALCULATION_MODULE = [
         "input_type": "checkbox",
         "input_description": "Description of the input",
         "input_parameter_name": "input_checkbox_name",
-        "input_value": ["Option1", "Option1"],
+        "input_value": ["Option1", "Option2"],
         "input_options_array": ["Option1", "Option2", "Option3", "Option4"],
         "input_priority": 0,
         "input_unit": "",
