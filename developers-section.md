@@ -288,7 +288,8 @@ A CM inputs are defined in the INPUTS_CALCULATION_MODULE constant. INPUTS_CALCUL
     * **radio**: this allows the user to select only one of the predefined choices  
     ![image](https://github.com/user-attachments/assets/8bce19b9-a696-4d70-8cad-0042ee2738c2)
 
-    * **checkbox**: this allows the user to choose between two choices mutually exclusive options <b style="color: red;">/!\ @todo checkbox currently not available</b>  
+    * **checkbox**: this allows the user to choose between two choices mutually exclusive options
+    IMAGE CHECKBOX  
     
     * **range**: this allows the user to set a value by moving an indicator  
     ![image](https://github.com/user-attachments/assets/b3444f61-5a96-4305-a244-d72aa1a1078b)
@@ -358,7 +359,17 @@ INPUTS_CALCULATION_MODULE = [
         'cm_id': CM_ID
       },
       {
-         #<b style="color: red;">@todo checkbox example </b>
+        "input_name": "Select the checkbox",
+        "input_type": "checkbox",
+        "input_description": "Description of the input",
+        "input_parameter_name": "input_checkbox_name",
+        "input_value": ["Option1", "Option1"],
+        "input_options_array": ["Option1", "Option2", "Option3", "Option4"],
+        "input_priority": 0,
+        "input_unit": "",
+        "input_min": "",
+        "input_max": "",
+        "cm_id": CM_ID,
       },
       {
          'input_name': 'Move the slider to select your value',
