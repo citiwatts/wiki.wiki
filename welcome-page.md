@@ -95,5 +95,4 @@ The **Developers section** contains all information required for developers to c
 
 **[Go To Top](#top)**
 
-**[Go To Top](#top)**
 
