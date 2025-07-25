@@ -11,6 +11,16 @@ Citiwatts is the platform developed as part of the OpenGIS4ET project. It extend
 
 ![Logos_consortium](https://github.com/user-attachments/assets/d1de0d00-841e-45d2-89fd-9df20b21ec5f)
 
+The University of Applied Sciences and Arts Western Switzerland (Haute école spécialisée de Suisse occidentale, HES-SO) coordinated the project OpenGIS4ET in which
+* the Institute of Informatics (II) und the Institute Energy and Environment (IEE) at HES-SO, Switzerland,
+* the PV-Lab at Ecole polytechnique fédérale de Lausanne (EPFL), in Neuchâtel, Switzerland,
+* the Energy Economics Group at TU Wien, Vienna, Austria and
+* the department for Sustainability and Planning at Aalborg University (AAU), Denmark,
+worked on the technical improvement and extension of the online platform.
+During the project e-think from Austria and PlanEnergi from Denmark constantly gathered feedback from the users’ perspective when the platform was tested and demonstrated. So, it was continuously incorporated into the platform’s development. For this, they closely cooperated with two energy agencies: LandesEnergieAgentur (LEA) Hessen, Hesse / Germany and Energieagentur Steiermark, Styria / Austria. While testing, demonstrating and introducing the toolbox application in pilot areas the case study report in hand was developed.
+ModulDrei from Germany had the task of supporting the external project communication.
+
+
 **The funding received:**
 
 ![Logos_funding](https://github.com/user-attachments/assets/0416c9e7-f946-42a8-9357-f02e6f9d24a7)
