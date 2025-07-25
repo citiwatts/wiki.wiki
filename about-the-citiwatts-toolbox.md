@@ -23,7 +23,8 @@ ModulDrei from Germany had the task of supporting the external project communica
 
 **The funding received:**
 
-![Logos_funding](https://github.com/user-attachments/assets/0416c9e7-f946-42a8-9357-f02e6f9d24a7)
+<img width="545" height="504" alt="grafik" src="https://github.com/user-attachments/assets/571956d6-4295-472c-bbb6-e10e606077ff" />
+
 
 **Disclaimers:**
 
