@@ -15,7 +15,7 @@ CM = calculations modules
 ###  Bug in correction
 - Added a security of size limit for CM run (if big distance between 2 regions selected)
 
-## Release 3.0.20 - 26.08.2025
+## Release 3.0.0 - 26.08.2025
 
 ### New functionalities
 - Responsive (work on mobile)
