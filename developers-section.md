@@ -261,7 +261,6 @@ CM inputs are defined in the INPUTS_CALCULATION_MODULE constant. INPUTS_CALCULAT
     * **input**: a single-line **text box** where the user can type in a value.  
       <img width="506" height="114" alt="image" src="https://github.com/user-attachments/assets/d7e5f324-e8cc-4267-886a-0bbec1df92df" />
 
-
     * **select**: a **drop-down menu** that lets the user choose one value from a predefined list.  
       <img width="505" height="215" alt="image" src="https://github.com/user-attachments/assets/0ff2f60f-e1e9-4c09-b0d2-1757b1f7a4c4" />
 
@@ -275,7 +274,7 @@ CM inputs are defined in the INPUTS_CALCULATION_MODULE constant. INPUTS_CALCULAT
       <img width="505" height="90" alt="image" src="https://github.com/user-attachments/assets/9e8f4e3f-af08-47e8-bd88-fd90a14a56cc" />
 
     * **layer**: a **layer selector** that lets the user choose a map layer, which will then be processed by the CM for calculation.  
-      See more in [Section 4.2: Layer Inputs](#42-layer-inputs).
+      See more in [Section 4.2: Layer Inputs](#42-layer-inputs).  
       <img width="496" height="206" alt="image" src="https://github.com/user-attachments/assets/21e0df50-1e4c-4d59-bb5a-e8d98154fcc4" />
 
 
@@ -290,12 +289,12 @@ CM inputs are defined in the INPUTS_CALCULATION_MODULE constant. INPUTS_CALCULAT
 * **`input_options_array`**: only for **radio**, **select** and **checkbox** inputs, array that contains all the possible options the user can choose from. The input_value must correspond to one of the item in this array.
 
 * **`input_priority`**: this parameter allows to categorize input in the user interface. The needed value is an integer from 0 to 4:
-    * 0: input always visible
-    * 1 : Basic inputs
-    * 2 : Advanced inputs (level 1)
-    * 3 : Advanced inputs (level 2)  
-    * 4 : Advanced inputs (level 3)  
-    * 5 : Layer inputs  
+    * 0 : Inputs, open by default
+    * 1 : Basic inputs, closed by default
+    * 2 : Advanced inputs (level 1), closed by default
+    * 3 : Advanced inputs (level 2), closed by default
+    * 4 : Advanced inputs (level 3), closed by default
+    * 5 : Layer inputs, open by default  
     <img width="549" height="337" alt="image" src="https://github.com/user-attachments/assets/da183806-5b6c-45c4-a026-46dbacbf0251" />
 
 
