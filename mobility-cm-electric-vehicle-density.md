@@ -117,7 +117,7 @@ A new layer was added on the bottom of the ‘Layers’ window.
 
 ## How To Cite
 
-Noémie Jeannin, Alejanndro Pena Bello, Nicolas Wyrsch, in Hotmaps-Wiki, CM- EV density (December 2023)
+Noémie Jeannin, Alejanndro Pena Bello, Nicolas Wyrsch, in citiwatts-Wiki, CM- EV density (December 2023)
 
 **[Go To Top](#top)**
 
