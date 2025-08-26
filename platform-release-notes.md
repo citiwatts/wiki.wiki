@@ -23,7 +23,7 @@ CM = calculations modules
     - CMs can have multiple results
     - Results can be hidden
     - Results can be saved in account (if connected)
-    - Results can be deleted localy and in account
+    - Results can be deleted locally and in account
 - PDF export of results (indicators et charts)
 - ZIP export of CM results
 - Charts data export in excel format to be able to recreate chart
