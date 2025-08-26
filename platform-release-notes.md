@@ -27,7 +27,7 @@ CM = calculations modules
 ### New:
 - Sharing layer with selected email
 - New layers of population
-- New layer VKT form gravity model in mobility section
+- [citiwatts] New layer VKT form gravity model in mobility section
 - Possibility of returning csv or zip files via CM in addition to the results displayed
 - More charts options for CMs results
 - Custom legends or no legend allowed for CM layer
