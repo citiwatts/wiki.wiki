@@ -263,23 +263,25 @@ CM inputs are defined in the INPUTS_CALCULATION_MODULE constant. INPUTS_CALCULAT
 
 
     * **select**: a **drop-down menu** that lets the user choose one value from a predefined list.  
-      ![image](https://github.com/user-attachments/assets/b8c263b0-99b2-4e9a-99c7-bb2422cb1998)
+      <img width="505" height="215" alt="image" src="https://github.com/user-attachments/assets/0ff2f60f-e1e9-4c09-b0d2-1757b1f7a4c4" />
 
     * **radio**: a set of **radio buttons** that allow the user to select exactly one option from multiple choices.  
-      ![image](https://github.com/user-attachments/assets/8bce19b9-a696-4d70-8cad-0042ee2738c2)
+      <img width="502" height="80" alt="image" src="https://github.com/user-attachments/assets/631e19aa-d63d-481f-8339-37d93e38b742" />
 
     * **checkbox**: a group of **checkboxes** that allow the user to select one or more options.  
-      ![image](https://github.com/user-attachments/assets/6336eedb-30ce-480c-8022-a50fdb5376e2)
-    
+      <img width="505" height="160" alt="image" src="https://github.com/user-attachments/assets/70b728d7-e189-48e9-8d28-557c34e8e8ec" />
+
     * **range**: a **slider control** that allows the user to adjust a value by moving an indicator along a scale.  
-      ![image](https://github.com/user-attachments/assets/b3444f61-5a96-4305-a244-d72aa1a1078b)
+      <img width="505" height="90" alt="image" src="https://github.com/user-attachments/assets/9e8f4e3f-af08-47e8-bd88-fd90a14a56cc" />
 
     * **layer**: a **layer selector** that lets the user choose a map layer, which will then be processed by the CM for calculation.  
       See more in [Section 4.2: Layer Inputs](#42-layer-inputs).
+      <img width="496" height="206" alt="image" src="https://github.com/user-attachments/assets/21e0df50-1e4c-4d59-bb5a-e8d98154fcc4" />
 
 
 * **`input_description`**: description put in the tooltip, can be empty  
-  ![image](https://github.com/user-attachments/assets/95b3a039-6d99-4f3b-9e15-593d34d218e8)
+  <img width="508" height="180" alt="image" src="https://github.com/user-attachments/assets/66966843-a103-4596-a5b8-f8a011fedf8c" />
+
 
 * **`input_parameter_name`**: Identifier for the input, this field must be unique to the CM signature as it is used to access the input value in the CM's `calculation()` method.
 
@@ -294,7 +296,8 @@ CM inputs are defined in the INPUTS_CALCULATION_MODULE constant. INPUTS_CALCULAT
     * 3 : Advanced inputs (level 2)  
     * 4 : Advanced inputs (level 3)  
     * 5 : Layer inputs  
-    ![image](https://github.com/user-attachments/assets/36361640-36ae-493d-90ef-489ec1cb7c5d)
+    <img width="549" height="337" alt="image" src="https://github.com/user-attachments/assets/da183806-5b6c-45c4-a026-46dbacbf0251" />
+
 
 * **`cm_id`**: do no change this value
 
@@ -370,8 +373,6 @@ INPUTS_CALCULATION_MODULE = [
       },
 ]
 ```
-
-![image](https://github.com/user-attachments/assets/0fc4294b-398f-4685-b1b1-74b3b7f6c964)
 
 ## 4.2 Layer Inputs:
 
@@ -489,7 +490,7 @@ This type allows the frontend to generate a repeatable input block based on a te
   }
 }
 ```
-![image](https://github.com/user-attachments/assets/7d4b2ba5-b8d1-4971-9273-827f71dfebb5)
+<img width="486" height="298" alt="image" src="https://github.com/user-attachments/assets/3d8bbc5b-917f-43fa-ad69-d0424f152920" />
 
 
 ### Dynamic Input Options
@@ -578,8 +579,9 @@ Used when the input tree changes based on the user's selection in a select or ra
         ],
     },
 ```
-![image](https://github.com/user-attachments/assets/95696717-1cbe-4034-9587-7e045adfc6b5)
-![image](https://github.com/user-attachments/assets/60556785-642c-4804-be75-8e3763281e4f)
+<img width="484" height="328" alt="image" src="https://github.com/user-attachments/assets/e1bc51fc-fa1f-4bd9-b80f-147f0dceb7aa" />
+<img width="486" height="329" alt="image" src="https://github.com/user-attachments/assets/07645c84-8ae2-42d6-a950-aa6f5bf6109a" />
+
 
 > [!NOTE]  
 > Inputs of type `layer` can be used as the `parent_input` of a **Dynamic Input Options**. In this case, use the workspacenames of layers as the `input_options_array` and define the inputs needed for each layer by using the layer workspacename as the `~path_defined_in_parent_input~` key.
