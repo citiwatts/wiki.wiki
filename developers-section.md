@@ -273,7 +273,7 @@ CM inputs are defined in the INPUTS_CALCULATION_MODULE constant. INPUTS_CALCULAT
     * **range**: a **slider control** that allows the user to adjust a value by moving an indicator along a scale.  
       <img width="505" height="90" alt="image" src="https://github.com/user-attachments/assets/9e8f4e3f-af08-47e8-bd88-fd90a14a56cc" />
 
-    * **datetime-local**: a **calendar and time picker** that allows the user to select both a date and a time using a graphical interface. 
+    * **datetime-local**: a **calendar and time picker** that allows the user to select both a date and a time using a graphical interface.  
       <img width="498" height="90" alt="image" src="https://github.com/user-attachments/assets/d40c19e6-ff3d-4a99-b0b0-ce196f617f4d" />
 
 
