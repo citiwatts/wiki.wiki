@@ -26,7 +26,7 @@ CM = calculations modules
     - Results can be deleted localy and in account
 - PDF export of results (indicators et charts)
 - ZIP export of CM results
-- Graphical data export in excel format to be able to recreate chart
+- Charts data export in excel format to be able to recreate chart
 - Can expand session when logged in when log out timeout reached
 - Snapshot deletion validation
 - Calculation module order sorted by project
