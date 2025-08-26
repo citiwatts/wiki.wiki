@@ -250,7 +250,7 @@ SIGNATURE = {
 
 ## 4.1 Inputs
 
-A CM inputs are defined in the INPUTS_CALCULATION_MODULE constant. INPUTS_CALCULATION_MODULE is an array of `input` objects. Each input object is defined as a python dict and must contain all of the following fields:
+CM inputs are defined in the INPUTS_CALCULATION_MODULE constant. INPUTS_CALCULATION_MODULE is an array of `input` objects. Each input object is defined as a python dict and must contain all of the following fields:
 
 #### Input Fields: 
 
@@ -292,7 +292,7 @@ A CM inputs are defined in the INPUTS_CALCULATION_MODULE constant. INPUTS_CALCUL
     * 2 : Advanced inputs (level 1)
     * 3 : Advanced inputs (level 2)  
     * 4 : Advanced inputs (level 3)  
-    * 5 : Layer inputs
+    * 5 : Layer inputs  
     ![image](https://github.com/user-attachments/assets/36361640-36ae-493d-90ef-489ec1cb7c5d)
 
 * **`cm_id`**: do no change this value
@@ -377,7 +377,7 @@ INPUTS_CALCULATION_MODULE = [
 Layer inputs are a special type of input field designed for selecting geospatial layers that the Calculation Module (CM) will use in its computation.  
 When a user selects a layer, the CM receives the data **clipped to the user’s selected area**, ensuring that only the relevant portion of the dataset is processed inside the `calculation()` method.  
 
-### Field Definitions
+#### Layer Input Fields: 
 
 * **`input_name`**: name of the input that will be displayed on the frontend GUI.  
 * **`input_type`**: must be set to `"layer"`.  
@@ -406,7 +406,7 @@ When a user selects a layer, the CM receives the data **clipped to the user’s 
     "input_type": "layer",
     "input_description": "Choose a heat demand density layer.",
     "input_parameter_name": "layer_to_process",
-    "cm_id": CM_ID,  // Do not change this value
+    "cm_id": CM_ID,  # Do not change this value
     "input_priority": 5,
     "input_value": "",
     "input_options_array": [
@@ -414,7 +414,7 @@ When a user selects a layer, the CM receives the data **clipped to the user’s 
         "heat_res_curr_density",
         "heat_nonres_curr_density",
         "cool_tot_curr_density"
-    ],  // workspacenames only
+    ],  # workspacenames only
     "layer_format": "raster"
 }
 ```
@@ -426,12 +426,12 @@ When a user selects a layer, the CM receives the data **clipped to the user’s 
     "input_type": "layer",
     "input_description": "Choose a motorization rate layer.",
     "input_parameter_name": "motorization_rate_nuts2_view_to_process",
-    "cm_id": CM_ID,  // Do not change this value
+    "cm_id": CM_ID,  # Do not change this value
     "input_priority": 5,
     "input_value": "",
     "input_options_array": [
         "motorization_rate_nuts2_view"
-    ],  // workspacenames only
+    ],  # workspacenames only
     "layer_format": "vector"
 }
 ```
@@ -439,7 +439,7 @@ When a user selects a layer, the CM receives the data **clipped to the user’s 
 ## 4.3 Dynamic Inputs (beta)
 Special interactive inputs that have more functionalities than regular inputs. Dynamic Inputs are objects that can be added to the INPUTS_CALCULATION_MODULE constant.
 
-For usage examples of dynamic inputs, checkout the base_calculation_module branch `demo/dynamic-inputs`
+For usage examples of dynamic inputs, checkout the `base_calculation_module` branch `demo/dynamic-inputs`
 
 ### Dynamic Input Array
 Used when a single input can occur multiple times. For example, a CM might ask for multiple coefficients or thresholds, and the user decides how many to provide (within defined min/max).
