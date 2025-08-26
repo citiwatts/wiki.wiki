@@ -259,7 +259,8 @@ CM inputs are defined in the INPUTS_CALCULATION_MODULE constant. INPUTS_CALCULAT
 * **`input_type`**: specifies the type of graphical control element that the user interacts with to provide data. The available input types are:
 
     * **input**: a single-line **text box** where the user can type in a value.  
-      ![image](https://github.com/user-attachments/assets/d0d60a67-b742-464d-9196-be1fdc17449d)
+      <img width="506" height="114" alt="image" src="https://github.com/user-attachments/assets/d7e5f324-e8cc-4267-886a-0bbec1df92df" />
+
 
     * **select**: a **drop-down menu** that lets the user choose one value from a predefined list.  
       ![image](https://github.com/user-attachments/assets/b8c263b0-99b2-4e9a-99c7-bb2422cb1998)
