@@ -184,130 +184,115 @@ Below is the file structure of the `base_calculation_module`:
 
 The SIGNATURE is an object that contains important information about the CM, such as its name and the inputs it requires. 
 It can be found in cm/app/constant.py. All fields must be included in the SIGNATURE, unless they are specified as optional.
+
+`base_calculation_module` example: 
 ```
 INPUTS_CALCULATION_MODULE = [
     {
-        'input_name': 'Multiplication factor',
-        'input_type': 'input',
-        'input_description': 'This factor will multiply the layer values',
-        'input_parameter_name': 'multiplication_factor',
-        'input_value': '1',
-        'input_priority': 0,
-        'input_unit': '',
-        'input_min': 0,
-        'input_max': 10, 'cm_id': CM_ID  # Do no change this value
+        "input_name": "Multiplication factor",
+        "input_type": "input",
+        "input_description": "This factor will multiply the layer values",
+        "input_parameter_name": "multiplication_factor",
+        "input_value": "1",
+        "input_priority": 0,
+        "input_unit": "",
+        "input_min": 0,
+        "input_max": 10,
+        "cm_id": CM_ID,  # Do no change this value
+    },
+    ### Layer Inputs
+    {
+        "input_name": "Heat demand density",
+        "input_type": "layer",
+        "input_description": "Choose a heat demand density layer.",
+        "input_parameter_name": "layer_to_processs",
+        "cm_id": CM_ID,  # Do no change this value
+        "input_priority": 5,
+        "input_value": "",
+        "input_options_array": [
+            "heat_tot_curr_density",
+            "heat_res_curr_density",
+            "heat_nonres_curr_density",
+            "cool_tot_curr_density",
+        ],  # workspacenames only
+        "layer_format": "raster",
     },
 ]
 
 SIGNATURE = {
+    "cm_id": CM_ID,
     "cm_name": CM_NAME,
     "category": "Demand",
-    "wiki_url": "https://wiki.hotmaps.hevs.ch/en/CM-Scale-heat-and-cool-density-maps",
+    "wiki_url": "https://citiwatts.github.io/wiki/heat-cm-scale-heat-and-cool-density-maps/",
     "cm_url": "Do not add something",
     "cm_description": "This calculation module allows to scale the heat demand density layer up or down.",
-    "cm_id": CM_ID, # Do no change this value
-    "authorized_scale":[], # Details below
+    "authorized_scale": [
+        "NUTS 1",
+        "NUTS 2",
+        "NUTS 3",
+        "LAU 2",
+        "Hectare",
+    ],  # if empty, allow all
     "inputs_calculation_module": INPUTS_CALCULATION_MODULE,
-    "layers_needed": [],
-    "type_layer_needed": [], # Details below
-    "type_vectors_needed": [], # Details below
 }
 ```
 
 #### Signature Fields:
+* **`cm_id`**: ID used to make the CM accessible, must not be changed. Same as CM repository name
 * **`cm_name`**: name of the calculation module that will be displayed in the Frontend
 * **`category`**: category of the calculation module. It is used to group CMs in the left panel of the Frontend
 * **`wiki_url`**: url of the page in the wiki
 * **`cm_url`**: (deprecated) must be left empty
 * **`cm_description`**: description shown in the frontend, must be completed by CM developer
-* **`cm_id`**: ID used to make the CM accessible, must not be changed. Same as CM repository name
-* **`authorized_scale`**: Array that indicates what level of region selection can be used for this CM. If the array is empty, the CM can be used without selected regions. Different scales allowed: NUTS 0, NUTS 1, NUTS 2, NUTS 3, LAU 2, Hectare. Example: "authorized_scale":["NUTS 3", "LAU 2", "Hectare"],
-* **`layers_needed`**: **Leave empty.** used for communication with other part of the code.
-
-* **`type_layer_needed`**: raster layers needed to run the calculation module.
-  * `name`: The name is shown above the input field in the frontend. If empty, description is taken instead as name.
-  * `type`: raster layers required by the CM, this will appear as a dropdown selection in the frontend. If you put a type, all layers of this tye will be in the list. The available layers and type can be found in the [Layers](https://citiwatts.github.io/wiki/layers) page
-  * `description` : The description is displayed in the frontend as a tooltip. It should help the user to choose a layer.
-  
-    Example:
-
-    ```json
-    "type_layer_needed": [
-        {
-            "name":"Heat demand density", 
-            "type": "heat",  // all layers of type heat
-            "description": "Choose a heat demand density layer."
-        },
-        {
-            "name":"Heat demand residential density", 
-            "type": "heat_res_curr_density",  // only layer heat density residential sector
-            "description": "Choose a heat demand density layer."
-        }
-    ]
-    ```
-
-    ![image](https://github.com/user-attachments/assets/97930f3e-66b3-44a8-92eb-6e6c182e823d)
-
-* **`type_vectors_needed`**: vector layers needed to run the calculation module.
-
-  * **name**: the name is shown above the input field in the frontend.
-  
-  * **type**: layers required by the CM; this will appear as a dropdown selection in the frontend. If you put a type, all layers of this type will be in the list. The available layers and types can be found in the [Layers](#layers) section.
-  
-  * **description**: description displayed in the frontend as a tooltip. It should help the user choose the correct layer.
-
-  Example:
-
-  ```json
-  "type_vectors_needed": [
-      {
-          "name": "Industrial emissions",
-          "type": "industrial_database_emissions",
-          "description": "You can choose the layer of type 'industrial_database_emissions'."
-      }
-  ]
-  ```
+* **`authorized_scale`**: Array that indicates what level of region selection can be used for this CM. If the array is empty, the CM can be used without selected regions. Different scales allowed: NUTS 0, NUTS 1, NUTS 2, NUTS 3, LAU 2, Hectare. Example: "authorized_scale":["NUTS 3", "LAU 2", "Hectare"]
+* **`inputs_calculation_module`**: Array of `input` objects. Contains all the user defined inputs for the same. See next section for details
 
 
 ## 4.1 Inputs
 
-A CM inputs are defined in the INPUTS_CALCULATION_MODULE constant. INPUTS_CALCULATION_MODULE is an array of input objects. Each input object is defined as a python dict and must contain all of the following fields:
+A CM inputs are defined in the INPUTS_CALCULATION_MODULE constant. INPUTS_CALCULATION_MODULE is an array of `input` objects. Each input object is defined as a python dict and must contain all of the following fields:
 
 #### Input Fields: 
 
 * **`input_name`**: name of the input that will be displayed on the frontend GUI
 
-* **`input_type`**: the input is the graphical control element that the user needs in order to enter data. There are five possible inputs, see https://getuikit.com/docs/form for more information about the implementation of the frontend GUI.
+* **`input_type`**: specifies the type of graphical control element that the user interacts with to provide data. The available input types are:
 
-    * **`input**: this is a textbox in which the user can enter a value  
-    ![image](https://github.com/user-attachments/assets/d0d60a67-b742-464d-9196-be1fdc17449d)
+    * **input**: a single-line **text box** where the user can type in a value.  
+      ![image](https://github.com/user-attachments/assets/d0d60a67-b742-464d-9196-be1fdc17449d)
 
-    * **select**: this is a drop down menu that allows the user to choose one value from a list  
-    ![image](https://github.com/user-attachments/assets/b8c263b0-99b2-4e9a-99c7-bb2422cb1998)
+    * **select**: a **drop-down menu** that lets the user choose one value from a predefined list.  
+      ![image](https://github.com/user-attachments/assets/b8c263b0-99b2-4e9a-99c7-bb2422cb1998)
 
-    * **radio**: this allows the user to select only one of the predefined choices  
-    ![image](https://github.com/user-attachments/assets/8bce19b9-a696-4d70-8cad-0042ee2738c2)
+    * **radio**: a set of **radio buttons** that allow the user to select exactly one option from multiple choices.  
+      ![image](https://github.com/user-attachments/assets/8bce19b9-a696-4d70-8cad-0042ee2738c2)
 
-    * **checkbox**: this allows the user to choose multiple options  
-    ![image](https://github.com/user-attachments/assets/6336eedb-30ce-480c-8022-a50fdb5376e2)
+    * **checkbox**: a group of **checkboxes** that allow the user to select one or more options.  
+      ![image](https://github.com/user-attachments/assets/6336eedb-30ce-480c-8022-a50fdb5376e2)
     
-    * **range**: this allows the user to set a value by moving an indicator  
-    ![image](https://github.com/user-attachments/assets/b3444f61-5a96-4305-a244-d72aa1a1078b)
+    * **range**: a **slider control** that allows the user to adjust a value by moving an indicator along a scale.  
+      ![image](https://github.com/user-attachments/assets/b3444f61-5a96-4305-a244-d72aa1a1078b)
+
+    * **layer**: a **layer selector** that lets the user choose a map layer, which will then be processed by the CM for calculation.  
+      See more in [Section 4.2: Layer Inputs](#42-layer-inputs).
+
 
 * **`input_description`**: description put in the tooltip, can be empty  
   ![image](https://github.com/user-attachments/assets/95b3a039-6d99-4f3b-9e15-593d34d218e8)
 
-* **`input_parameter_name`**: used as an identifying key to access the value of an input during the computation
+* **`input_parameter_name`**: Identifier for the input, this field must be unique to the CM signature as it is used to access the input value in the CM's `calculation()` method.
 
-* **`input_value`**: default value for the input that will be displayed on the user interface
+* **`input_value`**: default value for the input that will be displayed on the user interface. Not applicable for `layer` type inputs. For **checkbox** inputs, the `input_value` can be an array.
 
-* **`input_options_array`**: only for **radio** and **select** inputs, array that contains all the possible options the user can choose from. The input_value must correspond to one of the item in this array.
+* **`input_options_array`**: only for **radio**, **select** and **checkbox** inputs, array that contains all the possible options the user can choose from. The input_value must correspond to one of the item in this array.
 
 * **`input_priority`**: this parameter allows to categorize input in the user interface. The needed value is an integer from 0 to 4:
     * 0: input always visible
     * 1 : Basic inputs
     * 2 : Advanced inputs (level 1)
     * 3 : Advanced inputs (level 2)  
+    * 4 : Advanced inputs (level 3)  
+    * 5 : Layer inputs
     ![image](https://github.com/user-attachments/assets/36361640-36ae-493d-90ef-489ec1cb7c5d)
 
 * **`cm_id`**: do no change this value
@@ -387,7 +372,71 @@ INPUTS_CALCULATION_MODULE = [
 
 ![image](https://github.com/user-attachments/assets/0fc4294b-398f-4685-b1b1-74b3b7f6c964)
 
-## 4.2 Dynamic Inputs (beta)
+## 4.2 Layer Inputs:
+
+Layer inputs are a special type of input field designed for selecting geospatial layers that the Calculation Module (CM) will use in its computation.  
+When a user selects a layer, the CM receives the data **clipped to the user’s selected area**, ensuring that only the relevant portion of the dataset is processed inside the `calculation()` method.  
+
+### Field Definitions
+
+* **`input_name`**: name of the input that will be displayed on the frontend GUI.  
+* **`input_type`**: must be set to `"layer"`.  
+* **`input_description`**: a description displayed as a tooltip in the user interface.  
+* **`input_parameter_name`**: unique identifier for the input, used to access the layer in the CM’s `calculation()` method.  
+  - In the `calculation()` method, the value of `input_parameter_name` is a **dict** containing the keys `"path"` and `"workspacename"`.  
+  - Example usage:  
+    ```python
+    input_raster_selection_path = inputs_raster_selection["layer_to_process"]["path"]
+    input_raster_selection_workspacename = inputs_raster_selection["layer_to_process"]["workspacename"]
+    ```
+  - See the `base_calculation_module` `calculation()` method for usage example `calculation_modules\base_calculation_module\cm\app\api_v1\calculation_module.py`
+* **`cm_id`**: do not change this value.  
+* **`input_priority`**: preferably set to `5` for layer inputs. This ensures that the input is categorized correctly in the GUI.  
+* **`input_value`**: not applicable for layer inputs (set to `""`). The default value is the first option specified in `input_options_array`.
+* **`input_options_array`**: array of valid **workspacenames** that can be selected as the layer source.  
+  - List of layers with their workspacename can be found at https://citiwatts.github.io/wiki/layers-available/ 
+* **`layer_format`**: specifies whether the selected layer is a `"raster"` or `"vector"`.  
+
+---
+
+### Example 1: Heat demand density layer (raster)
+```python
+{
+    "input_name": "Heat demand density",
+    "input_type": "layer",
+    "input_description": "Choose a heat demand density layer.",
+    "input_parameter_name": "layer_to_process",
+    "cm_id": CM_ID,  // Do not change this value
+    "input_priority": 5,
+    "input_value": "",
+    "input_options_array": [
+        "heat_tot_curr_density",
+        "heat_res_curr_density",
+        "heat_nonres_curr_density",
+        "cool_tot_curr_density"
+    ],  // workspacenames only
+    "layer_format": "raster"
+}
+```
+
+### Example 2: Motorization rate layer (vector)
+```python
+{
+    "input_name": "Motorization rate",
+    "input_type": "layer",
+    "input_description": "Choose a motorization rate layer.",
+    "input_parameter_name": "motorization_rate_nuts2_view_to_process",
+    "cm_id": CM_ID,  // Do not change this value
+    "input_priority": 5,
+    "input_value": "",
+    "input_options_array": [
+        "motorization_rate_nuts2_view"
+    ],  // workspacenames only
+    "layer_format": "vector"
+}
+```
+
+## 4.3 Dynamic Inputs (beta)
 Special interactive inputs that have more functionalities than regular inputs. Dynamic Inputs are objects that can be added to the INPUTS_CALCULATION_MODULE constant.
 
 For usage examples of dynamic inputs, checkout the base_calculation_module branch `demo/dynamic-inputs`
@@ -396,6 +445,9 @@ For usage examples of dynamic inputs, checkout the base_calculation_module branc
 Used when a single input can occur multiple times. For example, a CM might ask for multiple coefficients or thresholds, and the user decides how many to provide (within defined min/max).
 
 This type allows the frontend to generate a repeatable input block based on a template.
+
+> [!NOTE]  
+> Inputs of type `layer` are not yet compatible with **Dynamic Input Array**
 
 #### Dynamic Input Array Fields: 
 
@@ -458,9 +510,13 @@ Used when the input tree changes based on the user's selection in a select or ra
 
 - **`~path_defined_in_parent_input~`**: An array of inputs that is displayed only when the corresponding value is selected in the parent input. There can be as many `~path_defined_in_parent_input~` as there are options in the parent input. The key must be an exact match to the parent input options. The inputs in this array can be regular inputs, dynamic input array or dynamic input options.
 
-/!\ Caution: when nesting dynamic input options into dynamic input options, you should:
-- make sure a regular input cannot be displayed multiple time simultaneously. If the hierarchy of dynamic input options can have different paths, leading to displaying the same regular input, make sure those paths cannot be used at the same time. Only the most recently changed value of the regular input will be received in the CM computation method. Ideally, avoid regular inputs being used in multiple paths.
-- avoid too many levels of nesting with dynamic input options
+
+> [!WARNING]  
+> When nesting dynamic input options into dynamic input options, you should:  
+> - Make sure a regular input cannot be displayed multiple times simultaneously.  
+>   If the hierarchy of dynamic input options can have different paths leading to the same regular input, ensure those paths cannot be used at the same time. Only the most recently changed value of the regular input will be received in the CM computation method. Ideally, avoid reusing regular inputs in multiple paths.  
+> - Avoid too many levels of nesting with dynamic input options.
+
 
 ```
     {
@@ -524,6 +580,8 @@ Used when the input tree changes based on the user's selection in a select or ra
 ![image](https://github.com/user-attachments/assets/95696717-1cbe-4034-9587-7e045adfc6b5)
 ![image](https://github.com/user-attachments/assets/60556785-642c-4804-be75-8e3763281e4f)
 
+> [!NOTE]  
+> Inputs of type `layer` can be used as the `parent_input` of a **Dynamic Input Options**. In this case, use the workspacenames of layers as the `input_options_array` and define the inputs needed for each layer by using the layer workspacename as the `~path_defined_in_parent_input~` key.
 
 **[Go To Top](#top)**
 
@@ -865,7 +923,10 @@ The `base_calculation_module` already contains a `/tests` folder with a `tests.p
             inputs_raster_selection = {}
             inputs_parameter_selection = {}
             inputs_vector_selection = {}
-            inputs_raster_selection["heat"]  = save_path
+            inputs_raster_selection["layer_to_processs"] = {
+                "path": save_path,
+                "workspacename": "heat_tot_curr_density",
+            }
             inputs_vector_selection["industrial_database_emissions"] = ''
             inputs_parameter_selection["multiplication_factor"] = 2
 
@@ -968,5 +1029,3 @@ This page was written by the citiwatts Team and namely by:
 ## Acknowledgement
 
 **[Go To Top](#top)**
-
-
