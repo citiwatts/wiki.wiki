@@ -396,7 +396,7 @@ In the layer of POIs collected from Open Street Map, the $W_k$ are the number of
 
 ## How To Cite
 
-Noémie Jeannin, Alejandro Pena Bello, Nicolas Wyrsch, in Hotmaps-Wiki, CM- electric vehicles charging needs — (March 2025)
+Noémie Jeannin, Alejandro Pena Bello, Nicolas Wyrsch, in citiwatts-Wiki, CM- electric vehicles charging needs — (March 2025)
 
 **[Go To Top](#top)**
 
