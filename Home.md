@@ -3,9 +3,10 @@
 
 ## Introduction
 
-[citiwatts.eu](https://citiwatts.eu/) offers an open-source online platform that supports the planning processes of the energy sector at local and national levels in a transparent manner. It is a website that allows you to provide a first estimation of the **heating and cooling demand** in any European region as well as the local **renewable energy potentials** to meet this demand. Subsequently, by using more detailed data and applying Citiwatts calculation modules, much more **comprehensive heating and cooling strategies** can be elaborated. Thanks to this software, you will be able to make practical decisions in your area of interest (village, town, city, region, etc.). Moreover, you can analyse scenarios for **electric vehicle charging needs in cities and their surroundings** and undertake **simplified energy system analyses to study flexibility options**.
+[citiwatts.eu](https://citiwatts.eu/) is an open-source online platform that supports the planning processes of the energy sector at local and national levels in a transparent manner. It is a web-app that allows you to conduct initial and quick estimations of the **heating and cooling demand** in any European region as well as the local **renewable energy potentials** to meet this demand. Subsequently, by using more detailed data and applying citiwatts calculation modules, **comprehensive heating and cooling strategies** can be elaborated strategies at village, town, city, regional or national levels. Moreover, you can analyse scenarios for **electric vehicle charging needs in cities and their surroundings** and undertake **simplified energy system analyses to study flexibility options**.
 
-![Screenshot_toolbox](https://github.com/user-attachments/assets/a5fab3d7-6da5-4429-9f33-ed25eeb1f296)
+
+<img width="1910" height="1033" alt="grafik" src="https://github.com/user-attachments/assets/b055e96b-b796-4a91-929c-87c249fe03c0" />
 
 
 **[Go To Top](#top)**
