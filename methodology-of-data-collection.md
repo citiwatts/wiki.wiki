@@ -38,7 +38,7 @@ NA
 
 ## Acknowledgement
 The work presented has been done within the framework of the joint programming initiative ERA-Net Smart Energy Systems’ focus initiative Digital Transformation for the Energy Transition, with support from the European Union’s Horizon 2020 research and innovation programme under grant agreement No [883973](https://www.sciencedirect.com/science/article/pii/S2352467724001978#GS1). The authors would like to convey their deepest appreciation to the Era-net OPENGIS4ET Project financed, for the Swiss partners, by the Swiss Federal Office for Energy. [Go To Top](https://github.com/citiwatts/wiki/wiki/open-data-repository/_edit#top)
-**[Go To Top](#top)**
 
 **[Go To Top](#top)**
+
 
