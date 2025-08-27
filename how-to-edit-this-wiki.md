@@ -85,6 +85,3 @@ To be able to edit this wiki, make sure that:
 
 **[Go To Top](#top)**
  -->
-
-
-**[Go To Top](#top)**
