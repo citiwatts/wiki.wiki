@@ -12,8 +12,6 @@ To be able to edit this wiki, make sure that:
 
 ## Edit Page
 
-**[Go To Top](#top)**
-
 - Click `Edit Page` at top right.
 - Edit content in GitHub wiki frontend.
 - Use `Preview` to see your changes.
@@ -21,8 +19,6 @@ To be able to edit this wiki, make sure that:
 - Changes take time to be visible in read frontend.
 
 ## Edit Page Title
-
-**[Go To Top](#top)**
 
 - Click `Edit Page` at top right.
 - Edit part after `title: ` in GitHub wiki frontend.
@@ -32,14 +28,10 @@ To be able to edit this wiki, make sure that:
 
 ## Markdown How To
 
-**[Go To Top](#top)**
-
 - [Markdown Cheat Sheet ~ markdownguide.org](https://www.markdownguide.org/cheat-sheet/)
 - [Markdown Basic Syntax ~ markdownguide.org](https://www.markdownguide.org/basic-syntax/)
 
 ## Create New Page
-
-**[Go To Top](#top)**
 
 - Click `Edit Page` at top right.
 - Click `New Page` in GitHub wiki frontend.
@@ -49,16 +41,12 @@ To be able to edit this wiki, make sure that:
 
 ## Delete Page
 
-**[Go To Top](#top)**
-
 - Click `Edit Page` at top right.
 - Click `Delete page` in GitHub wiki frontend.
 - Confirm `Are you sure?` dialogue.
 - Changes take time to be visible in read frontend.
 
 ## See Page History
-
-**[Go To Top](#top)**
 
 - Click `Edit Page` at top right.
 - Click `Page history` in GitHub wiki frontend.
@@ -70,9 +58,6 @@ To be able to edit this wiki, make sure that:
 
 
 ## Add Or Link To Image
-
-**[Go To Top](#top)**
-
 
 
 ## Add Or Link To Video
