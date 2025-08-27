@@ -11,7 +11,7 @@
 
 ## citiwatts Wiki structure
 
-The citiwatts Wiki hosts the documentation, guidance and manual of the citiwatts toolbox. It consists of the following main parts:
+The citiwatts Wiki hosts the documentation, training materials and tutorial of the citiwatts toolbox. It consists of the following main parts:
 
 **1. General Functionalities & Structure**
 
