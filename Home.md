@@ -1,4 +1,4 @@
-# Welcome to the Citiwatts wiki 👋
+# Welcome to the citiwatts wiki 👋
 
 
 ## Introduction
