@@ -110,6 +110,8 @@ The project “Open Geographic Information System for Energy Transition” (Open
 * Federal Ministry for Economic Affairs and Climate Action, Germany (Project No.: 03EI4050B), 
 * The Austrian Research Promotion Agency (FFG), Austria (Project No.: 889031), 
 * Swiss Federal Office of Energy (SFOE), Switzerland (Project No.: 502364).
+
+
 The OpenGIS4ET project builts on the H2020 [Hotmaps Project](https://www.hotmaps-project.eu/).
 
 **[Go To Top](#top)**
