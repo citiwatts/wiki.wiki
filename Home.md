@@ -52,7 +52,7 @@ The citiwatts Wiki hosts the documentation, guidance and manual of the citiwatts
 
 **4.	Learning Center**
 
-**5.	For Developers.**
+**5.	For Developers**
 
 These sections (1-5) are accessible from all wiki pages via the sidebar on the left-hand side.
 The **General Functionalities and Structure section** guides the user through the interface of the toolbox. The section describes all general aspects of the toolbox, which are related to the user experience, e.g. navigating through different parts of the toolbox, layer selection, retrieving indicators, data upload and export functionalities etc.
@@ -78,14 +78,10 @@ The **Developers section** contains all information required for developers to c
 
 **[Go To Top](#top)**
 
-## References
-
-**[Go To Top](#top)**
 
 ## How To Cite
 
 OpenGIS4ET Team, in citiwatts Wiki, Home page (August 2025)
-**[Go To Top](#top)**
 
 ## Authors And Reviewers
 
@@ -98,9 +94,13 @@ This page was written by the OpenGIS4ET Team and namely by
 ## License
 
 Copyright © 2022-2025: OpenGIS4ET team
+
 Creative Commons Attribution 4.0 International License
+
 This work is licensed under a Creative Commons CC BY 4.0 International License.
+
 SPDX-License-Identifier: CC-BY-4.0
+
 License-Text: [https://spdx.org/licenses/CC-BY-4.0.html](https://spdx.org/licenses/CC-BY-4.0.html)
 
 ## Acknowledgement
