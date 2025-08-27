@@ -34,7 +34,7 @@ In the OpenGIS4ET project three case studies have been undertaken to demonstrate
 
 ## How To Cite
 
-OpenGIS4ET Team, in citiwatts Wiki, Home page (August 2025)
+OpenGIS4ET Team, in citiwatts Wiki, Case Study Reports page (August 2025)
 
 ## Authors And Reviewers
 
@@ -56,6 +56,7 @@ This work is licensed under a Creative Commons CC BY 4.0 International License.
 SPDX-License-Identifier: CC-BY-4.0
 
 License-Text: [https://spdx.org/licenses/CC-BY-4.0.html](https://spdx.org/licenses/CC-BY-4.0.html)
+
 
 ## Acknowledgement
 
