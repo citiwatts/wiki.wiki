@@ -5,9 +5,7 @@
 
 [citiwatts.eu](https://citiwatts.eu/) is an open-source online platform that supports the planning processes of the energy sector at local and national levels in a transparent manner. It is a web-app that allows you to conduct initial and quick estimations of the **heating and cooling demand** in any European region as well as the local **renewable energy potentials** to meet this demand. Subsequently, by using more detailed data and applying citiwatts calculation modules, **comprehensive heating and cooling strategies** can be elaborated strategies at village, town, city, regional or national levels. Moreover, you can analyse scenarios for **electric vehicle charging needs in cities and their surroundings** and undertake **simplified energy system analyses to study flexibility options**.
 
-
-_Add a new screenshot here!_
-![Screenshot_toolbox](https://github.com/user-attachments/assets/a5fab3d7-6da5-4429-9f33-ed25eeb1f296)
+![Screenshot_toolbox](https://github.com/citiwatts/wiki/blob/a80e21a35e55a6fcaeaedbb428a2bd87ca67d097/assets/Screenshot_citiwatts3.png)
 
 **[Go To Top](#top)**
 
@@ -70,8 +68,7 @@ Here, also training materials and case study reports are available. This section
 
 This heat planning toolchain is depicted schematically below:
 
-_Add a new screenshot here!_
-![citiwatts_heat_toolchain](https://github.com/user-attachments/assets/e0eada59-0dff-4b40-bcc5-91d2059a7ffe)
+![citiwatts_heat_toolchain](https://github.com/citiwatts/wiki/blob/a80e21a35e55a6fcaeaedbb428a2bd87ca67d097/assets/Heat_toolchain_citiwatts.png)
 
 The **Developers section** contains all information required for developers to contribute to the citiwatts toolbox or to understand how it works. It explains the IT infrastructure of the citiwatts toolbox, dataset integration, contribution in calculation module development, etc.
 **The citiwatts Wiki is a living document**, i.e. it grows as the citiwatts toolbox grows. The citiwatts developers continue updating the wiki pages by the introduction of new updates, improvements, functionalities, and calculation modules.
