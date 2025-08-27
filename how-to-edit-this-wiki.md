@@ -57,10 +57,14 @@ To be able to edit this wiki, make sure that:
  -->
 
 
-## Add Or Link To Image
+## Add Or Link to Image
 
 
-## Add Or Link To Video
+
+
+## Add or Link to Video
+
+
 
 **[Go To Top](#top)**
 
