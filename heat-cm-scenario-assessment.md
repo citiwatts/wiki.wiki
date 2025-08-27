@@ -2,51 +2,12 @@
 title: "Heat CM: Scenario Assessment"
 ---
 
-Previous wiki: https://wiki.hotmaps.hevs.ch/en/CM-Scenario-assessment
+The Scenario Assessment Excel tool was updated in the OpenGIS4ET project.
 
-## In A Glance
+[test_upload_github.xlsx](https://github.com/user-attachments/files/22014062/test_upload_github.xlsx)
 
-**[Go To Top](#top)**
 
-## Introduction
+Please find the Wiki page of the previous version here:
 
-**[Go To Top](#top)**
-
-## Inputs And Outputs
-
-**[Go To Top](#top)**
-
-## Method
-
-**[Go To Top](#top)**
-
-## GitHub Repository Of This Calculation Module
-
-**[Go To Top](#top)**
-
-## Sample Run
-
-**[Go To Top](#top)**
-
-## References
-
-**[Go To Top](#top)**
-
-## How To Cite
-
-**[Go To Top](#top)**
-
-## Authors And Reviewers
-
-**[Go To Top](#top)**
-
-## License
-
-**[Go To Top](#top)**
-
-## Acknowledgement
-
-**[Go To Top](#top)**
-
-**[Go To Top](#top)**
+https://wiki.hotmaps.hevs.ch/en/CM-Scenario-assessment
 
