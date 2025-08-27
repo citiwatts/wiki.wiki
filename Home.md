@@ -50,9 +50,9 @@ The citiwatts Wiki hosts the documentation, guidance and manual of the citiwatts
 **5.	For Developers.**
 
 These sections (1-5) are accessible from all wiki pages via the sidebar on the left-hand side.
-The **General Functionalities and Structure section** guides the user through the interface of the toolbox. The section covers all general aspects of the toolbox, which are related to the user experience, e.g. navigating through different parts of the toolbox, layer selection, retrieving indicators, data upload and export functionalities etc.
+The **General Functionalities and Structure section** guides the user through the interface of the toolbox. The section describes all general aspects of the toolbox, which are related to the user experience, e.g. navigating through different parts of the toolbox, layer selection, retrieving indicators, data upload and export functionalities etc.
 The **Datasets section** provides information about the dataset repositories as well as methodologies for gathering these data sets.
-The **Calculation Modules section** provides an in-depth explanation of concepts and methodologies behind the calculation modules. Besides the explanation of the methodology, the provided examples and test runs for each calculation module help the user to obtain an understanding of input parameters and output results. Some calculation modules are integrated into the toolbox, while others are stand-alone.
+The **Calculation Modules section** contains in-depth explanations of concepts and methodologies behind the calculation modules. Besides the descriptions of the methodologies, the provided examples and test runs for each calculation module help the user to obtain an understanding of input parameters and resulting outputs. Some calculation modules are integrated into the toolbox, while others are stand-alone.
 The section **Learning Center** helps citiwatts users to understand and apply the citiwatts calculation modules and their combinations (so-called toolchains) to derive scenarios for certain areas:
 
 * Heating and cooling planning
