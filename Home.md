@@ -7,10 +7,6 @@
 
 ![Screenshot_toolbox](https://github.com/citiwatts/wiki/blob/be91e144b8d131fa89f3215062bbcba1ac14e33e/assets/Screenshot_citiwatts3.png)
 
-
-[[/assets/Screenshot_citiwatts3.png]]
-
-
 **[Go To Top](#top)**
 
 ## citiwatts Wiki structure
@@ -86,7 +82,7 @@ Here, also training materials and case study reports are available. This section
 
 This heat planning toolchain is depicted schematically below:
 
-[[assets/Heat_toolchain_citiwatts.png]]
+![Heat_toolchain_citiwatts](https://github.com/citiwatts/wiki/blob/be91e144b8d131fa89f3215062bbcba1ac14e33e/assets/Heat_toolchain_citiwatts.png)
 
 The **Developers section** contains all information required for developers to contribute to the citiwatts toolbox or to understand how it works. It explains the IT infrastructure of the citiwatts toolbox, dataset integration, contribution in calculation module development, etc.
 **The citiwatts Wiki is a living document**, i.e. it grows as the citiwatts toolbox grows. The citiwatts developers continue updating the wiki pages by the introduction of new updates, improvements, functionalities, and calculation modules.
@@ -110,6 +106,7 @@ This page was written by the OpenGIS4ET Team and namely by
 [ModulDrei](https://www.moduldrei.de/): Midjana Mujkanovic
 
 ☑ This page was reviewed by none.
+
 
 ## License
 
