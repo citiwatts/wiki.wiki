@@ -146,6 +146,3 @@ License-Text: https://spdx.org/licenses/CC-BY-4.0.html
 We would like to convey our deepest appreciation to the Eranet OPENGIS4ET Project (Grant Agreement number 111786), and for the Swiss partners, the Swiss Federal Office for Energy, which provided the funding to carry out the present investigation.
 
 **[Go To Top](#top)**
-
-**[Go To Top](#top)**
-
