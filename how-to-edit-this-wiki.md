@@ -57,7 +57,7 @@ To be able to edit this wiki, make sure that:
  -->
 
 
-## Add Or Link to Image
+## Add or Link to Image
 
 
 
