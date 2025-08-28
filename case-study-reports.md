@@ -2,7 +2,7 @@
 title: "Case Study Reports"
 ---
 
-## Introduction
+## Overview
 
 In the OpenGIS4ET project three case studies have been undertaken to demonstrate and describe the application of the citiwatts platform and its Calculation Modules:
 
