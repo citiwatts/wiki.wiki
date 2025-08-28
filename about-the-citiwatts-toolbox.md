@@ -2,6 +2,12 @@
 title: "About the Citiwatts Toolbox"
 ---
 
+[Home](Home)
+[[Home]]
+
+![screenshot](https://github.com/citiwatts/wiki/blob/main/assets/Screenshot_citiwatts3.png)
+
+
 [citiwatts.eu](https://citiwatts.eu/) is an open-source online platform that supports the planning processes of the energy sector at local and national levels in a transparent manner. It is a web-app that allows you to gain initial and fast estimations of the **heating and cooling demand** in any European region as well as the local **renewable energy potentials** to meet this demand. Subsequently, by using more detailed data and applying citiwatts calculation modules, much more **comprehensive heating and cooling strategies** can be elaborated for an area of your interest (village, town, city, region, etc.).
 Moreover, you can analyse **scenarios for charging demands of electric vehicles in cities and their surroundings** and undertake **simplified energy system analyses to study flexibility options**.
 
