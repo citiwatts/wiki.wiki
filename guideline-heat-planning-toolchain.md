@@ -4,6 +4,8 @@ title: "Guideline: Heat Planning Toolchain"
 
 ## Introduction
 
+![image](https://github.com/user-attachments/assets/07896788-59ba-470b-9a67-f1efd1f9fc11)
+
 **[Go To Top](#top)**
 
 ## References
