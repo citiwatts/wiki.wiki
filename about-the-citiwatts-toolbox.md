@@ -2,8 +2,7 @@
 title: "About the Citiwatts Toolbox"
 ---
 
-[Home](Home)
-[[Home]]
+
 
 ![screenshot](https://github.com/citiwatts/wiki/blob/main/assets/Screenshot_citiwatts3.png)
 
