@@ -15,7 +15,7 @@ Text and link to wiki page.
 
 ## How To Cite
 
-OpenGIS4ET Team, in citiwatts Wiki, Toolchain Approach page (August/September 2025)
+OpenGIS4ET Team, in citiwatts Wiki, Cool planning page in the Learning Center section (August/September 2025)
 
 ## Authors And Reviewers
 
