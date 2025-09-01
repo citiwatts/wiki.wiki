@@ -35,7 +35,7 @@ The Scenario Assessment Excel tool was updated in the OpenGIS4ET project. Please
 
 ## How To Cite
 
-OpenGIS4ET Team, in citiwatts Wiki, EnergyPLAN CM Scenario Assessment page (August/September 2025)
+OpenGIS4ET Team, in citiwatts Wiki, Heat Scenario Assessment page (August/September 2025)
 
 
 ## Authors And Reviewers
