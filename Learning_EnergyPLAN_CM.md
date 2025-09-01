@@ -18,7 +18,7 @@ Text and link to wiki page.
 
 ## How To Cite
 
-OpenGIS4ET Team, in citiwatts Wiki, Heat Planning page in the Learning Center section (August/September 2025)
+OpenGIS4ET Team, in citiwatts Wiki, Energy System Analysis and Flexibility (EnergyPLAN CM) page in the Learning Center section (August/September 2025)
 
 ## Authors And Reviewers
 
