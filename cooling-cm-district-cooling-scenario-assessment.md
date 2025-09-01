@@ -10,7 +10,7 @@ For the District Cooling scenario assessment only one calculation module is requ
 
 ## Download: District Cooling Scenario Assessment Excel Tool
 
-To support users in documenting, comparing and analysing input parameters and results of examined scenarios an Excel tool was developed. It also provides some result diagrams. It can be downloaded here:
+To support users in documenting, comparing and analysing input parameters and results of examined scenarios an Excel tool was developed. It also provides some result diagrams and can be downloaded here:
 
 [citiwatts_DistrictCooling_ScenarioAssessment_08_2025.xlsx](https://github.com/user-attachments/files/22084648/citiwatts_DistrictCooling_ScenarioAssessment_08_2025.xlsx)
 
