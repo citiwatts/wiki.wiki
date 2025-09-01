@@ -1,4 +1,6 @@
-# EnergyPLAN CM Scenario Assessment
+---
+title: "Energy System CM: EnergyPLAN CM  Scenario Assessment"
+---
 
 ## Toolchain
 
