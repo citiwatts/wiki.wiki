@@ -6,7 +6,7 @@ A toolchain is the combination of different citiwatts calculation modules (CM) t
 
 
 Toolchain Example:
-![citiwatts_heat_toolchain](https://github.com/user-attachments/assets/e0eada59-0dff-4b40-bcc5-91d2059a7ffe)
+![citiwatts_heat_toolchain](https://github.com/citiwatts/wiki/blob/main/assets/Heat_toolchain_citiwatts.png)
 
 
 ## Which toolchains are provided?
