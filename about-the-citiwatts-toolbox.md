@@ -14,19 +14,19 @@ Citiwatts is the platform developed in the OpenGIS4ET project. It extended the H
 
 ![Logos_consortium](https://github.com/user-attachments/assets/d1de0d00-841e-45d2-89fd-9df20b21ec5f)
 
-The University of Applied Sciences and Arts Western Switzerland (Haute école spécialisée de Suisse occidentale, HES-SO) coordinated the project OpenGIS4ET in which
+The **University of Applied Sciences and Arts Western Switzerland** (Haute école spécialisée de Suisse occidentale, HES-SO) coordinated the project OpenGIS4ET in which
 
 * the Institute of Informatics (II) und the Institute Energy and Environment (IEE) at HES-SO, Switzerland,
 
-* the PV-Lab at Ecole polytechnique fédérale de Lausanne (EPFL), in Neuchâtel, Switzerland,
+* the PV-Lab at **Ecole polytechnique fédérale de Lausanne** (EPFL), in Neuchâtel, Switzerland,
 
-* the Energy Economics Group at TU Wien, Vienna, Austria and
+* the Energy Economics Group at **TU Wien**, Vienna, Austria and
 
-* the department for Sustainability and Planning at Aalborg University (AAU), Denmark,
+* the department for Sustainability and Planning at **Aalborg University** (AAU), Denmark,
 
 worked on the technical improvement and extension of the online platform.
-During the project e-think from Austria and PlanEnergi from Denmark constantly gathered feedback from the users’ perspective when the platform was tested and demonstrated. So, it was continuously incorporated into the platform’s development. For this, they closely cooperated with two energy agencies: LandesEnergieAgentur (LEA) Hessen, Hesse / Germany and Energieagentur Steiermark, Styria / Austria. While testing, demonstrating and introducing the toolbox application in pilot areas the case study report in hand was developed.
-ModulDrei from Germany had the task of supporting the external project communication.
+During the project **e-think** from Austria and **PlanEnergi** from Denmark constantly gathered feedback from the users’ perspective when the platform was tested and demonstrated. So, it was continuously incorporated into the platform’s development. For this, they closely cooperated with two energy agencies: **LandesEnergieAgentur (LEA) Hessen**, Hesse / Germany and **Energieagentur Steiermark**, Styria / Austria. While testing, demonstrating and introducing the toolbox application in pilot areas the case study report in hand was developed.
+**ModulDrei** from Germany had the task of supporting the external project communication.
 
 
 **The funding received:**
@@ -36,4 +36,6 @@ ModulDrei from Germany had the task of supporting the external project communica
 
 **Disclaimers:**
 
-The content and views expressed in this material are those of the authors and do not necessarily reflect the views or opinion of the ERA-Net SES initiative. Any reference given does not necessarily imply the endorsement by ERA-Net SES. 
+The content and views expressed in this material are those of the authors and do not necessarily reflect the views or opinion of the ERA-Net SES initiative. Any reference given does not necessarily imply the endorsement by ERA-Net SES.
+
+The citiwatts toolbox is a living platform: As the research project as well as its sister and follow-up projects evolve, (new) functionalities are refined and bugs are addressed and solved. The toolbox is hosted in two environments: the development server and the production server. The development server has the most up-to-date version, with most of issues and bugs solved, but it might be unstable as developers keep working on it daily. The production server instead is a stable environment.
