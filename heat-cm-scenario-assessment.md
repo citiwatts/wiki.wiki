@@ -21,7 +21,7 @@ However, the toolchain primary consist of the application of:
 
 ## Download: Heat Scenario Assessment Excel Tool
 
-To support the users' the documentation, comparison and analysis of input parameters and results of examined scenarios an Excel tool was developed. It also provides some result diagrams. It can be downloaded here:
+To support users in documenting, comparing and analysing input parameters and results of examined scenarios an Excel tool was developed. It also provides some result diagrams and can be downloaded here:
 
 [citiwatts_Heat_ScenarioAssessment_08_2025.xlsx](https://github.com/user-attachments/files/22084060/citiwatts_Heat_ScenarioAssessment_08_2025.xlsx)
 
