@@ -10,13 +10,16 @@ Moreover, you can analyse **scenarios for charging demands of electric vehicles 
 
 Citiwatts is the platform developed in the OpenGIS4ET project. It extended the H2020 Hotmaps platform, being a toolbox with database. The Hotmaps platform reached TRL-7. The OpenGIS4ET team improved the platform's usability and added additional tools, so-called calculation modules (CM). The target is to help authorities and other users to develop local, regional, and national heating, cooling, mobility, and sector coupling flexibility strategies, that are in line with Renewable Energies and CO2 emission reduction targets at national and European level. Newly developed calculation modules and functionalities were demonstrated by need-owners to reach TRL-8.
 
+If you wish to come to the [start page of this wiki](https://citiwatts.github.io/wiki/), which describes its structure and content, please click on the logo in the header.
+
+
 **The consortium behind:**
 
 ![Logos_consortium](https://github.com/user-attachments/assets/d1de0d00-841e-45d2-89fd-9df20b21ec5f)
 
 The **University of Applied Sciences and Arts Western Switzerland** (Haute école spécialisée de Suisse occidentale, HES-SO) coordinated the project OpenGIS4ET in which
 
-* the Institute of Informatics (II) und the Institute Energy and Environment (IEE) at HES-SO, Switzerland,
+* the Institute of Informatics (II) and the Institute Energy and Environment (IEE) at HES-SO, Switzerland,
 
 * the PV-Lab at **Ecole polytechnique fédérale de Lausanne** (EPFL), in Neuchâtel, Switzerland,
 
@@ -31,7 +34,7 @@ During the project **e-think** from Austria and **PlanEnergi** from Denmark cons
 
 **The funding received:**
 
-<img width="545" height="504" alt="grafik" src="https://github.com/user-attachments/assets/571956d6-4295-472c-bbb6-e10e606077ff" />
+<img width="545" height="504" alt="Funding agencies" src="https://github.com/user-attachments/assets/571956d6-4295-472c-bbb6-e10e606077ff" />
 
 
 **Disclaimers:**
