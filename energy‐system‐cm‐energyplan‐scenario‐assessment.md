@@ -8,7 +8,9 @@ title: "Energy System CM: EnergyPLAN CM  Scenario Assessment"
 
 
 The toolchain developed in the OpenGIS4ET project involves:
+
 * [Energy System CM: EnergyPLAN CM](https://citiwatts.github.io/wiki/Energy-System-CM-EnergyPLAN-CM/)
+
 As the figure shows, other calculation modules can be integrated into the toolchain.
 
 
