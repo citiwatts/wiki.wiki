@@ -27,7 +27,7 @@ Toolchain Example:
 
 ## How To Cite
 
-OpenGIS4ET Team, in citiwatts Wiki, Home page (August 2025)
+OpenGIS4ET Team, in citiwatts Wiki, Toolchain Approach page (August/September 2025)
 
 ## Authors And Reviewers
 
