@@ -1,5 +1,5 @@
 ---
-# Energy System CM: EnergyPLAN
+# Energy System CM: EnergyPLAN CM
 ---
 
 ## In A Glance
