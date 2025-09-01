@@ -13,7 +13,7 @@ The toolchain developed in the OpenGIS4ET project involves two electric vehicle 
 
 ## Download of Electric Vehicle Scenario Assessment Excel Tool
 
-For the documentation, comparison and analysis of input parameters and results of examined scenarios an Excel tool was developed. It also provides some result diagrams. It can be downloaded here:
+For the documentation, comparison and analysis of input parameters and results of examined scenarios an Excel tool was developed. It also provides some result diagrams and can be downloaded here:
 
 [citiwatts_EV_Mobility_ScenarioAssessment_08_2025.xlsx](https://github.com/user-attachments/files/22079540/citiwatts_EV_Mobility_ScenarioAssessment_08_2025.xlsx)
 
