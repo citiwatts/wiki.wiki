@@ -1,4 +1,4 @@
-# Learning Center: Heat Planning
+# I: Heat Planning
 
 ## Tutorial
 
