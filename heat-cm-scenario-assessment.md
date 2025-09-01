@@ -7,19 +7,19 @@ title: "Heat CM: Heat Scenario Assessment"
 <img width="1467" height="753" alt="Heat_toolchain_citiwatts" src="https://github.com/user-attachments/assets/c9e30edb-4706-4c8d-8b68-5b081db9de7a" />
 
 
-The toolchain developed in the OpenGIS4ET project can involve:
+The heat planning toolchain developed in the OpenGIS4ET project can involve:
 
 * [Heat CM: Scale Heat And Cool Density Maps](https://citiwatts.github.io/wiki/heat-cm-scale-heat-and-cool-density-maps/) or
 * [Heat CM: Demand Projection](https://citiwatts.github.io/wiki/heat-cm-demand-projection/)
 
-It consist primary of:
+However, the toolchain primary consist of the application of:
 
 * [Heat CM: District Heating Potential: Economic Assessment](https://citiwatts.github.io/wiki/heat-cm-district-heating-potential-economic-assessment/)
 * [Heat CM: District Heating Supply](https://citiwatts.github.io/wiki/heat-cm-district-heating-supply/) and
 * Individual Heat Supply (integrated directly into the Scenario Assessment Excel Tool.
 
 
-## Download: EnergyPLAN Scenario Assessment Excel Tool
+## Download: Heat Scenario Assessment Excel Tool
 
 To support the users' the documentation, comparison and analysis of input parameters and results of examined scenarios an Excel tool was developed. It also provides some result diagrams. It can be downloaded here:
 
