@@ -13,7 +13,7 @@ Citiwatts is the platform developed in the OpenGIS4ET project. It extended the H
 If you wish to come to the [start page of this wiki](https://citiwatts.github.io/wiki/), which describes its structure and content, please click on the logo in the header.
 
 
-## The consortium behind:
+## The consortium behind
 
 ![Logos_consortium](https://github.com/user-attachments/assets/d1de0d00-841e-45d2-89fd-9df20b21ec5f)
 
@@ -32,12 +32,12 @@ During the project **e-think** from Austria and **PlanEnergi** from Denmark cons
 **ModulDrei** from Germany had the task of supporting the external project communication.
 
 
-## The funding received:
+## The funding received
 
 <img width="545" height="504" alt="Funding agencies" src="https://github.com/user-attachments/assets/571956d6-4295-472c-bbb6-e10e606077ff" />
 
 
-## Disclaimers:
+## Disclaimers
 
 The content and views expressed in this material are those of the authors and do not necessarily reflect the views or opinion of the ERA-Net SES initiative. Any reference given does not necessarily imply the endorsement by ERA-Net SES.
 
