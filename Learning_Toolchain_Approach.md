@@ -4,9 +4,9 @@
 
 A toolchain is the combination of different citiwatts calculation modules (CM) to analyse a certain topic.
 
-Toolchain Example:
+Example Toolchain:
 
-<img width="1913" height="1039" alt="citiwatts Heat Toolchain" src="https://github.com/citiwatts/wiki/blob/a4362ebc6b21a662fddf9b8bd9622afac8ab1ed9/assets/Heat_toolchain_citiwatts.png" />
+<img width="1467" height="753" alt="Heat_toolchain_citiwatts" src="https://github.com/user-attachments/assets/16d2a815-1b20-47d7-a054-472d99e8876d" />
 
 
 ## Which toolchains are provided?
@@ -24,6 +24,7 @@ Toolchain Example:
 * Scenario Assessment Excel tools
 
 **[Go To Top](#top)**
+
 
 ## How To Cite
 
