@@ -4,6 +4,10 @@
 
 Text and link to videos...
 
+## Toolchain overview
+
+<img width="1467" height="753" alt="Heat_toolchain_citiwatts" src="https://github.com/user-attachments/assets/f0266857-4989-4299-9ba9-79263ad5fd37" />
+
 
 ## CSV input generator
 
