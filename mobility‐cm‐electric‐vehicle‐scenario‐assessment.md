@@ -1,4 +1,6 @@
-# Electric Vehicle Mobility Scenario Assessment
+---
+title: "Mobility CM: Electric Vehicle Mobility Scenario Assessment"
+---
 
 ## Toolchain
 
