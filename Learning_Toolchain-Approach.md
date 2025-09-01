@@ -1,1 +1,1 @@
-# The Toolchain Approach: Conducting Scenario Assessments in the Citiwatts-Platform
+# The Toolchain Approach: Conducting Scenario Assessments in the citiwatts platform
