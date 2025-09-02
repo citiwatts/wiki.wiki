@@ -9,6 +9,8 @@ Text and link to videos...
 
 Text and link to wiki page.
 
+We prepared an Excel tool that compiles inputs, outputs, and result diagrams from District Cooling-related CM runs. It is called "District Cooling Scenario Assessment". It can be downloaded [here](https://citiwatts.github.io/wiki/cooling-cm-district-cooling-scenario-assessment/) and filled out in parallel with the online module calculations.
+
 
 **[Go To Top](#top)**
 
