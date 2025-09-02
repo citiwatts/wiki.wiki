@@ -16,7 +16,7 @@ Text and link to wiki page.
 
 ## Scenario Assessment
 
-We prepared an Excel tool that compiles inputs, outputs, and result diagrams from heat-related CM runs. It is called "Scenario Assessment" and also includes calculations for the decentralized heat supply scenarios. It can be downloaded [here](https://citiwatts.github.io/wiki/heat-cm-scenario-assessment/) and filled out in parallel with the online module calculations.
+We prepared an Excel tool that compiles inputs, outputs, and result diagrams from heat-related CM runs. It is called "Scenario Assessment" and also includes calculations for the decentralized heat supply scenarios. It can be downloaded [here](https://citiwatts.github.io/wiki/heat-cm-scenario-assessment/) and filled out in parallel with the execution of online module calculations.
 
 
 **[Go To Top](#top)**
