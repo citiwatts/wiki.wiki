@@ -57,9 +57,7 @@ The citiwatts Wiki hosts the documentation, training materials and tutorial of t
 
 **4.	Learning Center**
 
-* Training Materials
-
-* Tutorials
+* Tutorials and Training Materials
 
 * Case Study Reports
 
