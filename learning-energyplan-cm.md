@@ -11,7 +11,7 @@ Text and link to videos...
 
 ## Scenario Assessment
 
-Text and link to wiki page.
+We prepared an Excel tool that compiles inputs, outputs, and result diagrams from  EnergyPLAN CM runs. It is called "EnergyPLAN CM Scenario Assessment". It can be downloaded [here](https://citiwatts.github.io/wiki/energy-system-cm-energyplan-scenario-assessment/) and filled out in parallel with the execution of online module calculations.
 
 **[Go To Top](#top)**
 
