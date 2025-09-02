@@ -15,6 +15,13 @@ CM = calculations modules
 ###  Bug in correction
 - Added a security of size limit for CM run (if big distance between 2 regions selected)
 
+## Release 3.0.1/2 - 02.09.2025
+### Fix
+- Display current value of slider in CM
+- 1000-separator export CSV
+- Feedback form
+- Description of inputs of type layer in CM
+
 ## Release 3.0.0 - 26.08.2025
 
 ### New functionalities
