@@ -19,17 +19,25 @@ In the OpenGIS4ET project three case studies have been undertaken to demonstrate
 
 * Content: A screening for district heating potentials in Blans-Ullerup-Avnbøl, as well as electric vehicle charging scenarios and simplified flexibility-studying energy system scenarios for the entire municipality of Sønderborg.
 
+* Status: In review process. Report will soon be published here.
+
+
 ### Offenbach Fallstudie
 
 * Case Study Report in German language, with summary in English.
 
-* Inhalt: Wärme- und Kälteplanungsbetrachtungen für Bürgel und Elektroauto-Szenarien für den „Regierungsbezirk Darmstadt“ sowie der Untersuchung von Flexibilitäten in Energiesystem für die kreisfreie Stadt Offenbach am Main.
+* Content: Wärme- und Kälteplanungsbetrachtungen für Bürgel und Elektroauto-Szenarien für den „Regierungsbezirk Darmstadt“ sowie der Untersuchung von Flexibilitäten in Energiesystem für die kreisfreie Stadt Offenbach am Main.
+
+* Status: In review process. Report will soon be published here.
+
 
 ### Almenland Fallstudie
 
 * Case Study Report in German language.
 
-* Inhalt: Untersuchung von zwei Gemeinden.
+* Content: Untersuchung von zwei Gemeinden.
+
+* Status: In review process. Report will be published here.
 
 
 ## How To Cite
