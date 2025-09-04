@@ -2,7 +2,7 @@
 
 ## Tutorial
 
-Text and link to videos...
+Text, slides and link to videos...
 
 
 ## Scenario Assessment
