@@ -21,7 +21,7 @@ That means on the one hand for example that if you select a vector layer which i
 On the other hand, raster layers are aggregated and disaggregated "arbitrarily"*
 *by the containing cells within the region you selected (naturally within the limit of the raster resolution itself)
 
----
+
 **[Go To Top](#top)**
 ---
 
