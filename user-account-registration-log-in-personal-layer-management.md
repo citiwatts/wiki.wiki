@@ -83,7 +83,7 @@ The sharing layer functionality allows users to upload, share, and manage person
 - Users can change a layer from `Private` to `Shared` and vice versa by adding or removing email addresses.
 - The system tracks disk space usage for uploaded layers.
 
----
+
 **[Go To Top](#top)**
 ---
 
