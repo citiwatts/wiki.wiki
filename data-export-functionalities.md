@@ -18,7 +18,6 @@ Once all these steps are done you will have an export of one of the layers.
 
 You can then use it with your own tools and even edit it to import it back to the platform.
 
----
 **[Go To Top](#top)**
 ---
 
