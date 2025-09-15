@@ -15,7 +15,7 @@ Uploaded data should respect the data formats and projection defined by the tool
 * The raster should refer to a location in Europe.
 * pay attention to the units of the original data set shown on the toolbox. For example, the heat density map has the unit of MWh/ha and if your uploaded layer has another unit, you may encounter with difficulty in visualizing your data. Furthermore, you will not get a correct answer from the calculation modules.
 
----
+
 **[Go To Top](#top)**
 ---
 
