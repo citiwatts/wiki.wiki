@@ -60,7 +60,7 @@ You can choose the **territorial scale** that you want to analyze (regional or h
 The citiwatts and Hotmaps teams, in citiwatts wiki, Introduction to user interface (2025)
 
 
-## Authors And Reviewers
+### Authors And Reviewers
 Written by the citiwatts and Hotmaps teams and namely by:
 
 [EASILab - HES-SO](https://www.hevs.ch/easilab) Marie-Esther Mabillard
