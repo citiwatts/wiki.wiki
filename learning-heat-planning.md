@@ -17,7 +17,7 @@ However, the toolchain primary consist of the application of:
 
 * [Heat CM: District Heating Potential: Economic Assessment](https://citiwatts.github.io/wiki/heat-cm-district-heating-potential-economic-assessment/)
 * [Heat CM: District Heating Supply](https://citiwatts.github.io/wiki/heat-cm-district-heating-supply/) and
-* Individual Heat Supply (integrated directly into the Scenario Assessment Excel Tool.
+* Individual Heat Supply (integrated directly into the Scenario Assessment Excel Tool).
 
 ## CSV input generator
 
