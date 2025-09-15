@@ -68,7 +68,7 @@ Written by the citiwatts and Hotmaps teams and namely by:
 
 ## License
 
-Copyright © 2016-2025: OpenGIS4ET and Hotmaps team
+Copyright © 2016-2025: OpenGIS4ET / citiwatts and Hotmaps team
 
 Creative Commons Attribution 4.0 International License
 
