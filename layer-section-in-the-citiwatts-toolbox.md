@@ -29,11 +29,10 @@ Each layer has a set of tools as shown below
 
 Depending on the selected layers and region, results are shown in a sidebar on the right side of your screen.
 
----
 
 **[Go To Top](#top)**
+---
 
-***
 
 ## Final remarks
 
