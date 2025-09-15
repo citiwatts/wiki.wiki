@@ -61,7 +61,7 @@ The citiwatts and Hotmaps teams, in citiwatts wiki, Introduction to user interfa
 
 
 ### Authors And Reviewers
-Written by the citiwatts and Hotmaps teams and namely by:
+Written by the OpenGIS4ET/citiwatts and Hotmaps teams and namely by:
 
 [EASILab - HES-SO](https://www.hevs.ch/easilab) Marie-Esther Mabillard
 [EEG - TU Wien](https://eeg.tuwien.ac.at/) Jeton Hasani
@@ -69,7 +69,7 @@ Written by the citiwatts and Hotmaps teams and namely by:
 
 ### License
 
-Copyright © 2016-2025: OpenGIS4ET / citiwatts and Hotmaps teams
+Copyright © 2016-2025: OpenGIS4ET/citiwatts and Hotmaps teams
 
 Creative Commons Attribution 4.0 International License
 
