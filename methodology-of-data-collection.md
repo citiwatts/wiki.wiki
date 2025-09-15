@@ -12,9 +12,8 @@ In cases where no adequate European-wide data exists, the citiwatts team collabo
 
 This methodology ensures consistency across the different layers used in the platform and maintains a balance between data quality, coverage, and usability for local to EU-wide energy system analyses.
 
----
 **[Go To Top](#top)**
----
+
 
 ## Final remarks
 
