@@ -2,12 +2,22 @@
 
 ## Tutorial
 
-Text, slides and link to videos...
+Text, slides (and scenario assessment from google classroom??) and link to videos...
 
 ## Toolchain overview
 
 <img width="1467" height="753" alt="Heat_toolchain_citiwatts" src="https://github.com/user-attachments/assets/f0266857-4989-4299-9ba9-79263ad5fd37" />
 
+The heat planning toolchain developed in the OpenGIS4ET project can involve:
+
+* [Heat CM: Scale Heat And Cool Density Maps](https://citiwatts.github.io/wiki/heat-cm-scale-heat-and-cool-density-maps/) or
+* [Heat CM: Demand Projection](https://citiwatts.github.io/wiki/heat-cm-demand-projection/)
+
+However, the toolchain primary consist of the application of:
+
+* [Heat CM: District Heating Potential: Economic Assessment](https://citiwatts.github.io/wiki/heat-cm-district-heating-potential-economic-assessment/)
+* [Heat CM: District Heating Supply](https://citiwatts.github.io/wiki/heat-cm-district-heating-supply/) and
+* Individual Heat Supply (integrated directly into the Scenario Assessment Excel Tool.
 
 ## CSV input generator
 
@@ -16,7 +26,19 @@ Text and link to wiki page.
 
 ## Scenario Assessment
 
-We prepared an Excel tool that compiles inputs, outputs, and result diagrams from heat-related CM runs. It is called "Scenario Assessment" and also includes calculations for the decentralized heat supply scenarios. It can be downloaded [here](https://citiwatts.github.io/wiki/heat-cm-scenario-assessment/) and filled out in parallel with the execution of online module calculations.
+We prepared an Excel tool that compiles inputs, outputs, and result diagrams from heat-related CM runs. It is called "Scenario Assessment" and also includes calculations for the decentralized heat supply scenarios. It can be downloaded below and filled out in parallel with the execution of online module calculations.
+
+### Download: Heat Scenario Assessment Excel Tool
+
+To support users in documenting, comparing and analysing input parameters and results of examined scenarios an Excel tool was developed. It also provides some result diagrams and can be downloaded here:
+
+[citiwatts_Heat_ScenarioAssessment_09_2025.xlsx](https://github.com/user-attachments/files/22336266/citiwatts_Heat_ScenarioAssessment_09_2025.xlsx)
+
+
+### Versioning
+
+The Scenario Assessment Excel tool was updated in the OpenGIS4ET project. Please find the wiki page of the Hotmaps version [here](https://wiki.hotmaps.hevs.ch/en/CM-Scenario-assessment).
+
 
 
 **[Go To Top](#top)**
