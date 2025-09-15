@@ -10,9 +10,8 @@ As part of the citiwatts project, the repository has been expanded with new data
 
 In addition to the data layers, the calculation modules (CMs) developed during citiwatts are also preserved through [Software Heritage](https://www.softwareheritage.org/), ensuring long-term availability and traceability. These modules are accompanied by their own metadata and documentation, allowing users to understand and replicate the methods used in energy planning workflows.
 
----
 **[Go To Top](#top)**
----
+
 
 ## Final remarks
 
