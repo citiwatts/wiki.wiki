@@ -2,17 +2,27 @@
 
 ## Tutorial
 
-Text, slides and link to videos...
+Text, slides (and scenario assessment from googleclassroom?) and link to videos...
 
 
 ## Toolchain overview
 
 <img width="605" height="215" alt="EV_scenarios_toolchain_citiwatts" src="https://github.com/user-attachments/assets/0bc7768a-e9f0-4c08-bfe3-3c3fd6c6fa05" />
 
+The toolchain developed in the OpenGIS4ET project involves two electric vehicle related calculation modules:
+
+* [Electric Vehicle Density CM](https://citiwatts.github.io/wiki/mobility-cm-electric-vehicle-density/)
+* [Electric Vehicles Charging Needs](https://citiwatts.github.io/wiki/mobility-cm-electric-vehicles-charging-needs/)
 
 ## Scenario Assessment
 
-We prepared an Excel tool that compiles inputs, outputs, and result diagrams from Electric Vehicle Mobility-related CM runs. It is called "Electric-Vehicle Scenario Assessment". It can be downloaded [here](https://citiwatts.github.io/wiki/mobility-cm-electric-vehicle-scenario-assessment/) and filled out in parallel with the execution of online module calculations.
+We prepared an Excel tool that compiles inputs, outputs, and result diagrams from Electric Vehicle Mobility-related CM runs. It is called "Electric-Vehicle Scenario Assessment". It can be downloaded below and filled out in parallel with the execution of online module calculations.
+
+
+### Download of Electric Vehicle Scenario Assessment Excel Tool
+
+For the documentation, comparison and analysis of input parameters and results of examined scenarios an Excel tool was developed. It also provides some result diagrams and can be downloaded here:
+[citiwatts_EV_Mobility_ScenarioAssessment_09_2025.xlsx](https://github.com/user-attachments/files/22336475/citiwatts_EV_Mobility_ScenarioAssessment_09_2025.xlsx)
 
 
 **[Go To Top](#top)**
