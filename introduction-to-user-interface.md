@@ -50,10 +50,10 @@ You can choose the **territorial scale** that you want to analyze (regional or h
 - 🔍 **Zoom in and out of the map**
 - 🏙️ **Show regional boundaries to select specific regions**
 
-
-**[Go To Top](#top)**
-
 ---
+**[Go To Top](#top)**
+---
+
 ## Final remarks
 
 ### How To Cite
