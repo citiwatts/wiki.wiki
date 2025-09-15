@@ -2,14 +2,23 @@
 
 ## Tutorial
 
-Text, slides and link to videos...
+Text, slides (and Scenario Assessment from Google Classroom) and link to videos...
+
+## Toolchain
+
+For the District Cooling scenario assessment only one calculation module is required:
+
+* [Cooling CM: District Cooling](https://citiwatts.github.io/wiki/cooling-cm-district-cooling/)
 
 
 ## Scenario Assessment
 
-Text and link to wiki page.
-
 We prepared an Excel tool that compiles inputs, outputs, and result diagrams from District Cooling-related CM runs. It is called "District Cooling Scenario Assessment". It can be downloaded [here](https://citiwatts.github.io/wiki/cooling-cm-district-cooling-scenario-assessment/) and filled out in parallel with the execution of online module calculations.
+
+### Download: District Cooling Scenario Assessment Excel Tool
+
+To support users in documenting, comparing and analysing input parameters and results of examined scenarios an Excel tool was developed. It also provides some result diagrams and can be downloaded here:
+[citiwatts_DistrictCooling_ScenarioAssessment_09_2025.xlsx](https://github.com/user-attachments/files/22336681/citiwatts_DistrictCooling_ScenarioAssessment_09_2025.xlsx)
 
 
 **[Go To Top](#top)**
