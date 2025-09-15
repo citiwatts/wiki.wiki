@@ -2,8 +2,6 @@
 title: "Introduction To User Interface"
 ---
 
-***
-
 ## Introduction
 Once the citiwatts platform is opened, the disclaimer page is shown. Besides the disclaimer message, additional information regarding supported browsers, the objectives of the citiwatts project, the link to the Citiwatts project website, and the data repositories is provided.
 
@@ -54,6 +52,7 @@ You can choose the **territorial scale** that you want to analyze (regional or h
 
 
 **[Go To Top](#top)**
+---
 
 ## How To Cite
 The citiwatts and Hotmaps teams, in citiwatts wiki, Introduction to user interface (2025)
@@ -68,7 +67,7 @@ Written by the citiwatts and Hotmaps teams and namely by:
 
 ## License
 
-Copyright © 2016-2025: OpenGIS4ET / citiwatts and Hotmaps team
+Copyright © 2016-2025: OpenGIS4ET / citiwatts and Hotmaps teams
 
 Creative Commons Attribution 4.0 International License
 
@@ -103,6 +102,3 @@ The content and views expressed in this material are those of the authors and do
 The citiwatts toolbox is a living platform: As the research project as well as its sister and follow-up projects evolve, (new) functionalities are refined and bugs are addressed and solved. The toolbox is hosted in two environments: the development server and the production server. The development server has the most up-to-date version, with most of issues and bugs solved, but it might be unstable as developers keep working on it daily. The production server instead is a stable environment.
 
 **[Go To Top](#top)**
-
-***
----
