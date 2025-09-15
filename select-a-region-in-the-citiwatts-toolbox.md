@@ -33,7 +33,7 @@ By pressing this button, the selection tools will appear on the left side of you
 - **Button to load results for the selected region and layers**
 - **Button to unselect regions**
 
----
+
 **[Go To Top](#top)**
 ---
 
