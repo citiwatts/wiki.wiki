@@ -2,16 +2,28 @@
 
 ## Tutorial
 
-Text, slides and link to videos...
+Text, slides (and Scenario Assessment from googleclass room?) and link to videos...
 
 ## Toolchain overview
 
 <img width="1272" height="804" alt="EnergyPLAN_toolchain_citiwatts" src="https://github.com/user-attachments/assets/7d27cbe9-73a2-49a7-9799-f4de66b1a9a2" />
 
+The toolchain developed in the OpenGIS4ET project involves:
+
+* [Energy System CM: EnergyPLAN CM](https://citiwatts.github.io/wiki/Energy-System-CM-EnergyPLAN-CM/)
+
+As the figure shows, other calculation modules can be integrated into the toolchain.
 
 ## Scenario Assessment
 
-We prepared an Excel tool that compiles inputs, outputs, and result diagrams from  EnergyPLAN CM runs. It is called "EnergyPLAN CM Scenario Assessment". It can be downloaded [here](https://citiwatts.github.io/wiki/energy-system-cm-energyplan-scenario-assessment/) and filled out in parallel with the execution of online module calculations.
+We prepared an Excel tool that compiles inputs, outputs, and result diagrams from  EnergyPLAN CM runs. It is called "EnergyPLAN CM Scenario Assessment". It can be downloaded below and filled out in parallel with the execution of online module calculations.
+
+### Download of EnergyPLAN Scenario Assessment Excel Tool
+
+To support users in documenting, comparing and analysing input parameters and results of examined scenarios an Excel tool was developed. It also provides some result diagrams and can be downloaded here:
+
+[citiwatts_EnergyPLAN_ScenarioAssessment_09_2025.xlsx](https://github.com/user-attachments/files/22336611/citiwatts_EnergyPLAN_ScenarioAssessment_09_2025.xlsx)
+
 
 **[Go To Top](#top)**
 
