@@ -41,6 +41,8 @@ License-Text: [https://spdx.org/licenses/CC-BY-4.0.html](https://spdx.org/licens
 
 ### Acknowledgement
 
+The authors would like to convey their deepest appreciation to the ERA-Net OpenGIS4ET Project financed, for the Swiss partners, by the Swiss Federal Office for Energy.
+
 The project “Open Geographic Information System for Energy Transition” (OpenGIS4ET, Project Number 111 786) has been supported by partners of the [ERA-Net Smart Energy Systems](https://www.eranet-smartenergysystems.eu/) and [Mission Innovation](https://mission-innovation.net/) through the Joint Call 2020. As such, this project has received funding from the
 
 * Energy Technology Development and Demonstration (EUDP), Denmark (Project No.: 64021-6026), 
