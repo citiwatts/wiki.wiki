@@ -49,6 +49,7 @@ The Scenario Assessment Excel tool was updated in the OpenGIS4ET project. Please
 
 OpenGIS4ET Team, in citiwatts Wiki, Heat Planning page in the Learning Center section (August/September 2025)
 
+
 ### Authors And Reviewers
 
 This page was written by the OpenGIS4ET Team and namely by
