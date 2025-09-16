@@ -53,8 +53,6 @@ This page was written by the OpenGIS4ET Team and namely by
 
 [PlanEnergi](https://planenergi.dk/): Max Guddat and Eva Wiechers
 
-☑ This page was reviewed by none.
-
 
 ## License
 
