@@ -2,7 +2,7 @@
 
 ## Tutorial
 
-Text, slides (and Scenario Assessment from Google Classroom) and link to videos...
+Text, slides and link to videos...
 
 ## Toolchain
 
