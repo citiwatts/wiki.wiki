@@ -37,7 +37,7 @@ To support users in documenting, comparing and analysing input parameters and re
 
 ### Versioning
 
-The Scenario Assessment Excel tool was updated in the OpenGIS4ET project. Please find the wiki page of the Hotmaps version [here](https://wiki.hotmaps.hevs.ch/en/CM-Scenario-assessment).
+The Scenario Assessment Excel tool was updated in the OpenGIS4ET project. Please find the wiki page of the Hotmaps version [here](https://wiki.hotmaps.hevs.ch/en/CM-Scenario-assessment) and its github page [here](https://github.com/HotMaps/scenario_assessment).
 
 
 
