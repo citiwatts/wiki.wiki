@@ -36,7 +36,7 @@ By pressing this button, the selection tools will appear on the left side of you
 
 **[Go To Top](#top)**
 
----
+
 
 ## Final remarks
 
