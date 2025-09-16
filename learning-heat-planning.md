@@ -43,18 +43,20 @@ The Scenario Assessment Excel tool was updated in the OpenGIS4ET project. Please
 
 **[Go To Top](#top)**
 
-## How To Cite
+## Final remarks
+
+### How To Cite
 
 OpenGIS4ET Team, in citiwatts Wiki, Heat Planning page in the Learning Center section (August/September 2025)
 
-## Authors And Reviewers
+### Authors And Reviewers
 
 This page was written by the OpenGIS4ET Team and namely by
 
 [PlanEnergi](https://planenergi.dk/): Max Guddat and Eva Wiechers
 
 
-## License
+### License
 
 Copyright © 2022-2025: OpenGIS4ET team
 
@@ -67,7 +69,7 @@ SPDX-License-Identifier: CC-BY-4.0
 License-Text: [https://spdx.org/licenses/CC-BY-4.0.html](https://spdx.org/licenses/CC-BY-4.0.html)
 
 
-## Acknowledgement
+### Acknowledgement
 
 The project “Open Geographic Information System for Energy Transition” (OpenGIS4ET, Project Number 111 786) has been supported by partners of the [ERA-Net Smart Energy Systems](https://www.eranet-smartenergysystems.eu/) and [Mission Innovation](https://mission-innovation.net/) through the Joint Call 2020. As such, this project has received funding from the
 
@@ -84,7 +86,7 @@ The OpenGIS4ET project builts on the H2020 [Hotmaps Project](https://www.hotmaps
 
 For more details please refer to the [About page of this wiki](https://citiwatts.github.io/wiki/about-the-citiwatts-toolbox/).
 
-## Disclaimers
+### Disclaimers
 
 The content and views expressed in this material are those of the authors and do not necessarily reflect the views or opinion of the ERA-Net SES initiative. Any reference given does not necessarily imply the endorsement by ERA-Net SES.
 
