@@ -24,7 +24,7 @@ On the other hand, raster layers are aggregated and disaggregated "arbitrarily"*
 
 **[Go To Top](#top)**
 
----
+
 
 ## Final remarks
 
