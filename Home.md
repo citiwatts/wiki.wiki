@@ -102,8 +102,6 @@ This page was written by the OpenGIS4ET Team and namely by
 
 [ModulDrei](https://www.moduldrei.de/): Midjana Mujkanovic
 
-☑ This page was reviewed by none.
-
 
 ## License
 
