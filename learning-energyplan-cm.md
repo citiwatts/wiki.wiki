@@ -2,7 +2,7 @@
 
 ## Tutorial
 
-Text, slides (and Scenario Assessment from googleclass room?) and link to videos...
+Text, slides and link to videos...
 
 ## Toolchain overview
 
@@ -37,8 +37,6 @@ OpenGIS4ET Team, in citiwatts Wiki, Energy System Analysis and Flexibility (Ener
 This page was written by the OpenGIS4ET Team and namely by
 
 [PlanEnergi](https://planenergi.dk/): Max Guddat and Eva Wiechers
-
-☑ This page was reviewed by none.
 
 
 ## License
