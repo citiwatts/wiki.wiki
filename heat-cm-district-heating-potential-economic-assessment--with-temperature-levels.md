@@ -129,26 +129,50 @@ Operational & Maintenance costs for reference supply/return temperature (90°C/6
 
 **[Go To Top](#top)**
 
-## How To Cite
+## Final remarks
+
+### How To Cite
+
+OpenGIS4ET Team, in citiwatts Wiki, District Heating Potential Economic Assessment with Temperature Levels (2025)
+
+### Authors And Reviewers
+
+Energy Economics Group at TU Wien
+
+### License
+
+Copyright © 2016-2025: OpenGIS4ET/citiwatts and Hotmaps teams
+
+Creative Commons Attribution 4.0 International License
+
+This work is licensed under a Creative Commons CC BY 4.0 International License.
+
+SPDX-License-Identifier: CC-BY-4.0
+
+License-Text: [https://spdx.org/licenses/CC-BY-4.0.html](https://spdx.org/licenses/CC-BY-4.0.html)
 
 
+### Acknowledgement
+
+The project “Open Geographic Information System for Energy Transition” (OpenGIS4ET, Project Number 111 786) has been supported by partners of the [ERA-Net Smart Energy Systems](https://www.eranet-smartenergysystems.eu/) and [Mission Innovation](https://mission-innovation.net/) through the Joint Call 2020. As such, this project has received funding from the
+
+* Energy Technology Development and Demonstration (EUDP), Denmark (Project No.: 64021-6026), 
+
+* Federal Ministry for Economic Affairs and Climate Action, Germany (Project No.: 03EI4050B), 
+
+* The Austrian Research Promotion Agency (FFG), Austria (Project No.: 889031), 
+
+* Swiss Federal Office of Energy (SFOE), Switzerland (Project No.: 502364).
+
+
+The OpenGIS4ET project builts on the H2020 [Hotmaps Project](https://www.hotmaps-project.eu/).
+
+For more details please refer to the [About page of this wiki](https://citiwatts.github.io/wiki/about-the-citiwatts-toolbox/).
+
+### Disclaimers
+
+The content and views expressed in this material are those of the authors and do not necessarily reflect the views or opinion of the ERA-Net SES initiative. Any reference given does not necessarily imply the endorsement by ERA-Net SES.
+
+The citiwatts toolbox is a living platform: As the research project as well as its sister and follow-up projects evolve, (new) functionalities are refined and bugs are addressed and solved. The toolbox is hosted in two environments: the development server and the production server. The development server has the most up-to-date version, with most of issues and bugs solved, but it might be unstable as developers keep working on it daily. The production server instead is a stable environment.
 
 **[Go To Top](#top)**
-
-## Authors And Reviewers
-
-**[Go To Top](#top)**
-
-## License
-
-**[Go To Top](#top)**
-
-## Acknowledgement
-
-This project has received funding in the framework of the joint programming initiative ERA-Net Smart Energy Systems's focus initiative Digital Transformation for the Energy Transition, with support from the European Unions's Horizon 2020 research and innovation programme grant agreement No 883973.
-
-**[Go To Top](#top)**
-
-
-
-
