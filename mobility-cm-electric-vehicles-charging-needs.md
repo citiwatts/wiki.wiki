@@ -439,7 +439,7 @@ The OpenGIS4ET project builts on the H2020 [Hotmaps Project](https://www.hotmaps
 
 For more details please refer to the [About page of this wiki](https://citiwatts.github.io/wiki/about-the-citiwatts-toolbox/).
 
-### Disclaimers
+## Disclaimers
 
 The content and views expressed in this material are those of the authors and do not necessarily reflect the views or opinion of the ERA-Net SES initiative. Any reference given does not necessarily imply the endorsement by ERA-Net SES.
 
