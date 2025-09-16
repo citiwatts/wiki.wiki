@@ -7,7 +7,7 @@ The platform allows you to upload custom data from your computer to your Hotmaps
 
 This operation requires a user account. The registration and login processes are explained on the User account page.
 
-Uploaded data should respect the data formats and projection defined by the toolbox. To assure that you are uploading right data set, you can always download a sample data from the toolbox for a small area and subsequently, update and fill it with your own data. In case of CSV files, makes sure that you keep all the columns, column separator, and data types as of the downloaded sample. **We suggest to open CSV files in text editor rather than MS Excel in order to see all characters inside it". Regarding the upload of raster files, following aspects should be considered:
+Uploaded data should respect the data formats and projection defined by the toolbox. To assure that you are uploading right data set, you can always download a sample data from the toolbox for a small area and subsequently, update and fill it with your own data. In case of CSV files, makes sure that you keep all the columns, column separator, and data types as of the downloaded sample. **We suggest to open CSV files in text editor rather than MS Excel in order to see all characters inside it**. Regarding the upload of raster files, following aspects should be considered:
 
 * The raster should have the coordinate reference system of ETRS89-extended / LAEA Europe - EPSG:3035;
 * The coordinate of the raster origin (top-left corner of the raster) should be a multiplicand of 100, e.g. (4334900, 3019700);
