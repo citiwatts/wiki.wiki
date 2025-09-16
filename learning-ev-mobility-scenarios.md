@@ -2,7 +2,7 @@
 
 ## Tutorial
 
-Text, slides (and scenario assessment from googleclassroom?) and link to videos...
+Text, slides and link to videos...
 
 
 ## Toolchain overview
@@ -36,8 +36,6 @@ OpenGIS4ET Team, in citiwatts Wiki, Electric Vehicle Scenarios page in the Learn
 This page was written by the OpenGIS4ET Team and namely by
 
 [PlanEnergi](https://planenergi.dk/): Max Guddat and Eva Wiechers
-
-☑ This page was reviewed by none.
 
 
 ## License
