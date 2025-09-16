@@ -93,17 +93,17 @@ The sharing layer functionality allows users to upload, share, and manage person
 ## Final remarks
 
 ### How To Cite
-OpenGIS4ET / citiwatts team, in citiwatts wiki, User account (2025)
+citiwatts team, in citiwatts wiki, User account (2025)
 
 
 ### Authors And Reviewers
-Written by the citiwatts team and namely by:
+Written by the OpenGIS4ET / citiwatts team and namely by:
 [EASILab - HES-SO](https://www.hevs.ch/easilab) Marie-Esther Mabillard
 
 
 ### License
 
-Copyright © 2022-2025: OpenGIS4ET team
+Copyright © 2022-2025: OpenGIS4ET / citiwatts team
 
 Creative Commons Attribution 4.0 International License
 
