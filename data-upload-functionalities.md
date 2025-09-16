@@ -18,7 +18,6 @@ Uploaded data should respect the data formats and projection defined by the tool
 
 **[Go To Top](#top)**
 
----
 
 ## Final remarks
 
