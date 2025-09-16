@@ -83,6 +83,8 @@ The sharing layer functionality allows users to upload, share, and manage person
 - Users can change a layer from `Private` to `Shared` and vice versa by adding or removing email addresses.
 - The system tracks disk space usage for uploaded layers.
 
+---
+
 
 **[Go To Top](#top)**
 
@@ -136,4 +138,9 @@ The content and views expressed in this material are those of the authors and do
 
 The citiwatts toolbox is a living platform: As the research project as well as its sister and follow-up projects evolve, (new) functionalities are refined and bugs are addressed and solved. The toolbox is hosted in two environments: the development server and the production server. The development server has the most up-to-date version, with most of issues and bugs solved, but it might be unstable as developers keep working on it daily. The production server instead is a stable environment.
 
+---
+
+
 **[Go To Top](#top)**
+
+---
