@@ -37,7 +37,7 @@ Simon Pezzutto, Stefano Zambotti, Silvia Croce, Pietro Zambelli, Giulia Garegnan
 
 **[Go To Top](#top)**
 
----
+
 
 ## Final remarks
 
