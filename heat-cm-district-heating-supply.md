@@ -43,7 +43,15 @@ District Heating Supply CM relies on various inputs. Some inputs are provided di
 - Technical (efficiencies) and financial parameters(OPEX, CAPEX, lifetime) of heat generators
 - Profiles (time series of the heat demand, solar radiation, temperature, electricity prices, etc.)
 
-The inputs are organized into several levels, ranging from the most basic to the most advanced. The following subsections give an complete list of inputs by their level.
+The inputs are organized into several levels, ranging from the most basic to the most advanced. The following subsections give a complete list of inputs by their level.
+
+### Input Generator
+To simplify the process of populating and documenting the numerous input parameters required by the CM, an input generator has been created. This input generator is a macro file that allows users to fill in the required fields and click the "Generate Input" button to create a CSV input file. 
+
+The generated CSV file will be saved in the same directory as the input generator and can be imported into the CM by using the "Import File" button on the platform.
+The input generator can be accessed [here](https://github.com/citiwatts/wiki/raw/main/assets/Citiwatts_InputGenerator_20250916_V1.3.xlsm).
+
+Note: Users must grant the necessary permissions to the macro file to successfully generate the CSV input file.
 
 **[Go To Top](#top)**
 
