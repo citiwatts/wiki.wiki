@@ -2,26 +2,37 @@
 
 ## What does toolchain mean?
 
-A toolchain is the combination of different citiwatts calculation modules (CM) to analyse a certain topic.
+The Citiwatts toolbox contains a large variety of default datasets and calculation modules (CM). All of these can be used as they are for certain purposes and analyses. However, linking these and using output from one CM as input for another can create added value and extend the applicability of the toolbox for your energy analyses. **We call the chaining of components "toolchains".**
 
-Example Toolchain:
+The **toolchain-concept in the Citiwatts tool** is our way to give you examples of how to select different elements and components of the tool, including (default) data and calculation modules. For all calculation modules the toolbox provides default datasets for an initial screening.
+
+We encourage you to explore the different modules and create toolchains that fit your field and needs. If available, feel free to use your own-buttom-up data (e.g. for heat demand or ressources for district heating) in the analyses. The approaches to use uploaded data is demonstrated in our webinar-series.
+
+### Example Toolchain:
 
 <img width="1467" height="753" alt="Heat_toolchain_citiwatts" src="https://github.com/user-attachments/assets/16d2a815-1b20-47d7-a054-472d99e8876d" />
 
+The heat planning toolchain serves here as an example. The overall goal of this toolchain is to evaluate the borders between areas where it is feasible to develop district heating and those where it isn’t.
 
-## Which toolchains are provided?
+1. The first step is to map the heat demand and gross floor area data available in the toolbox. These data can be adapted in the Scale Heat and Cool Density Maps. This feature is valuable if you for instance have local data for the total heat demand and wish to quickly scale it to a platform-compatible resolution.  
+2. A rough estimate of the district heating potentials in the calculation module District Heating Potential: Economic Assessment is found in the second step.
+3. Afterwards, the possible supply option(s) for these areas can be evaluated in the calculation module District Heating Supply.
 
-* Heat Planning
-* Cooling Planning
-* Electric vehicle mobility
-* Flexibilities in the Energy System (EnergyPLAN CM)
+All these steps are performed in the browser-based platform itself. However to feed the results of the different calculation modules, we have also prepared a **spreadsheet called “Scenario Assessment”**. The spreadsheets for the example-toolchains can be found on the corresponding pages for the different planning aspects. Please see these spreadsheets for inspiration on how to structure the inputs and outputs from the platform for further analyses.
 
+## Toolchains and supporting materials
 
-## Which supporting materials are available?
+There are prepared training materials and demonstrations for four topics of energy planning that are currently possible in the Citiwatts toolbox:
 
-* Tutorials
-* Toolchain diagrams
-* Scenario Assessment Excel tools
+* [Heat Planning](https://citiwatts.github.io/wiki/learning-heat-planning/)
+* [Cooling Planning](https://citiwatts.github.io/wiki/learning-cool-planning/)
+* [Electric vehicle mobility](https://citiwatts.github.io/wiki/learning-ev-mobility-scenarios/)
+* [Flexibilities in the Energy System (EnergyPLAN CM)](https://citiwatts.github.io/wiki/learning-energyplan-cm/)
+
+Please check out the corresponding sub-pages to explore the:
+1. tutorials (intro-videos)
+2. webinar recordings (detailed presentation of the corresponding calculation modules) 
+3. Exercises and scenario assessment spreadsheets (application of the datasets and calculation modules)
 
 **[Go To Top](#top)**
 
