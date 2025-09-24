@@ -30,6 +30,7 @@ There are prepared training materials and demonstrations for four topics of ener
 
 
 Please check out the corresponding sub-pages to explore the topics:
+
 1. [Heat Planning](https://citiwatts.github.io/wiki/learning-heat-planning/)
 2. [Cooling Planning](https://citiwatts.github.io/wiki/learning-cool-planning/)
 3. [Electric vehicle mobility](https://citiwatts.github.io/wiki/learning-ev-mobility-scenarios/)
