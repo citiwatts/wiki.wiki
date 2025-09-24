@@ -24,10 +24,10 @@ All these steps are performed in the browser-based platform itself. However to f
 
 There are prepared training materials and demonstrations for four topics of energy planning that are currently possible in the Citiwatts toolbox:
 
-* [Heat Planning](https://citiwatts.github.io/wiki/learning-heat-planning/)
-* [Cooling Planning](https://citiwatts.github.io/wiki/learning-cool-planning/)
-* [Electric vehicle mobility](https://citiwatts.github.io/wiki/learning-ev-mobility-scenarios/)
-* [Flexibilities in the Energy System (EnergyPLAN CM)](https://citiwatts.github.io/wiki/learning-energyplan-cm/)
+1. [Heat Planning](https://citiwatts.github.io/wiki/learning-heat-planning/)
+2. [Cooling Planning](https://citiwatts.github.io/wiki/learning-cool-planning/)
+3. [Electric vehicle mobility](https://citiwatts.github.io/wiki/learning-ev-mobility-scenarios/)
+4. [Flexibilities in the Energy System (EnergyPLAN CM)](https://citiwatts.github.io/wiki/learning-energyplan-cm/)
 
 Please check out the corresponding sub-pages to explore the:
 
