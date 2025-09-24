@@ -30,9 +30,13 @@ There are prepared training materials and demonstrations for four topics of ener
 * [Flexibilities in the Energy System (EnergyPLAN CM)](https://citiwatts.github.io/wiki/learning-energyplan-cm/)
 
 Please check out the corresponding sub-pages to explore the:
+
 1. Tutorials (intro-videos)
+
 2. Webinar recordings (detailed presentation of the corresponding calculation modules)
+
 3. Exercises and scenario assessment spreadsheets (application of the datasets and calculation modules)
+
 
 **[Go To Top](#top)**
 
