@@ -21,7 +21,7 @@ However, the toolchain primary consist of the application of:
 
 ## CSV input generator
 
-In the District Heating Supply many input parameters can be defined. To make the scenario definition easier the [CSV input generator Excel tool](https://citiwatts.github.io/wiki/heat-cm-district-heating-supply/#input-generator) was developed and can be used to upload assumptions into the CM.
+In the District Heating Supply CM many input parameters are pre-defined and can be adjusted. To make the scenario definition easier the [CSV input generator Excel tool](https://citiwatts.github.io/wiki/heat-cm-district-heating-supply/#input-generator) was developed and can be used to upload assumptions into the CM.
 
 
 ## Scenario Assessment
