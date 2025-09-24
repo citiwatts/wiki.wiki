@@ -1,6 +1,6 @@
 # The Toolchain Approach: Conducting Scenario Assessments in the citiwatts platform
 
-## What does toolchain mean?
+## What is a Toolchain in Citiwatts?
 
 The Citiwatts toolbox contains a large variety of default datasets and calculation modules (CM). All of these can be used as they are for certain purposes and analyses. However, linking these and using output from one CM as input for another can create added value and extend the applicability of the toolbox for your energy analyses. **We call the chaining of components "toolchains".**
 
