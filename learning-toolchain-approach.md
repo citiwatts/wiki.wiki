@@ -31,9 +31,9 @@ There are prepared training materials and demonstrations for four topics of ener
 
 Please check out the corresponding sub-pages to explore the:
 
-a. Tutorials (intro-videos)
-b. Webinar recordings (detailed presentation of the corresponding calculation modules)
-c. Exercises and scenario assessment spreadsheets (application of the datasets and calculation modules)
+* Tutorials (intro-videos)
+* Webinar recordings (detailed presentation of the corresponding calculation modules)
+* Exercises and scenario assessment spreadsheets (application of the datasets and calculation modules)
 
 **[Go To Top](#top)**
 
