@@ -20,7 +20,7 @@ The heat planning toolchain serves here as an example. The overall goal of this 
 
 All these steps are performed in the browser-based platform itself. However to feed the results of the different calculation modules, we have also prepared a **spreadsheet called “Scenario Assessment”**. The spreadsheets for the example-toolchains can be found on the corresponding pages for the different planning aspects. Please see these spreadsheets for inspiration on how to structure the inputs and outputs from the platform for further analyses.
 
-## Toolchains and supporting materials
+## Webinars and Training Materials
 
 There are prepared training materials and demonstrations for four topics of energy planning that are currently possible in the Citiwatts toolbox:
 
