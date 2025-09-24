@@ -14,9 +14,9 @@ We encourage you to explore the different modules and create toolchains that fit
 
 The heat planning toolchain serves here as an example. The overall goal of this toolchain is to evaluate the borders between areas where it is feasible to develop district heating and those where it isn’t.
 
-1. The first step is to map the heat demand and gross floor area data available in the toolbox. These data can be adapted in the Scale Heat and Cool Density Maps. This feature is valuable if you for instance have local data for the total heat demand and wish to quickly scale it to a platform-compatible resolution.  
-2. A rough estimate of the district heating potentials in the calculation module District Heating Potential: Economic Assessment is found in the second step.
-3. Afterwards, the possible supply option(s) for these areas can be evaluated in the calculation module District Heating Supply.
+1. The first step is to map the heat demand and gross floor area data available in the toolbox. These data can be adapted in the **Scale Heat and Cool Density Maps**. This feature is valuable if you for instance have local data for the total heat demand and wish to quickly scale it to a platform-compatible resolution.  
+2. A rough estimate of the district heating potentials in the calculation module **District Heating Potential: Economic Assessment** is found in the second step.
+3. Afterwards, the possible supply option(s) for these areas can be evaluated in the calculation module **District Heating Supply**.
 
 All these steps are performed in the browser-based platform itself. However to feed the results of the different calculation modules, we have also prepared a **spreadsheet called “Scenario Assessment”**. The spreadsheets for the example-toolchains can be found on the corresponding pages for the different planning aspects. Please see these spreadsheets for inspiration on how to structure the inputs and outputs from the platform for further analyses.
 
