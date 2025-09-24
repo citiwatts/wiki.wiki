@@ -8,7 +8,7 @@ The **toolchain-concept in the Citiwatts tool** is our way to give you examples 
 
 We encourage you to explore the different modules and create toolchains that fit your field and needs. If available, feel free to use your own-buttom-up data (e.g. for heat demand or ressources for district heating) in the analyses. The approaches to use uploaded data is demonstrated in our webinar-series.
 
-### Example Toolchain:
+### Example Toolchain: Heat Planning
 
 <img width="1467" height="753" alt="Heat_toolchain_citiwatts" src="https://github.com/user-attachments/assets/16d2a815-1b20-47d7-a054-472d99e8876d" />
 
@@ -24,16 +24,18 @@ All these steps are performed in the browser-based platform itself. However to f
 
 There are prepared training materials and demonstrations for four topics of energy planning that are currently possible in the Citiwatts toolbox:
 
+* Tutorials (intro-videos)
+* Webinar recordings (detailed presentation of the corresponding calculation modules)
+* Presentations and scenario assessment spreadsheets (application of the datasets and calculation modules incl. exercises)
+
+
+Please check out the corresponding sub-pages to explore the topics:
 1. [Heat Planning](https://citiwatts.github.io/wiki/learning-heat-planning/)
 2. [Cooling Planning](https://citiwatts.github.io/wiki/learning-cool-planning/)
 3. [Electric vehicle mobility](https://citiwatts.github.io/wiki/learning-ev-mobility-scenarios/)
 4. [Flexibilities in the Energy System (EnergyPLAN CM)](https://citiwatts.github.io/wiki/learning-energyplan-cm/)
 
-Please check out the corresponding sub-pages to explore the:
 
-* Tutorials (intro-videos)
-* Webinar recordings (detailed presentation of the corresponding calculation modules)
-* Exercises and scenario assessment spreadsheets (application of the datasets and calculation modules)
 
 **[Go To Top](#top)**
 
