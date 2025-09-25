@@ -20,6 +20,8 @@ The heat planning toolchain serves here as an example. The overall goal of this 
 
 All these steps are performed in the browser-based platform itself. However to feed the results of the different calculation modules, we have also prepared a **spreadsheet called “Scenario Assessment”**. The spreadsheets for the example-toolchains can be found on the corresponding pages for the different planning aspects. Please see these spreadsheets for inspiration on how to structure the inputs and outputs from the platform for further analyses.
 
+***
+
 ## Webinars and Training Materials
 The Citiwatts-toolbox was developed in the OpenGIS4ET-project. For this project, an eLearning class was conducted, in which four energy planning topics were addressed in a series of four webinars (1 Introduction, 2 Heat and Cold Planning, 3 EV and Charging and 4 Sector Coupling and Flexibility).
 
@@ -33,7 +35,11 @@ The eLearning Class was kicked off with an introductory webinar, which you can f
 
 <a href="https://www.youtube.com/watch?v=01VK8LFANGE" target="_blank">
 <img width="719" height="403" alt="1 Heat Planning_YT" src="https://github.com/user-attachments/assets/04c83731-a939-4511-9114-7004a1baeeed" />
-</a>
+</a>  
+ 
+
+**Download** the presentation for this introductory webinar: 
+[20250403_citiwatts_eLearning_I Introduction.pdf](https://github.com/user-attachments/files/22539140/20250403_citiwatts_eLearning_I.Introduction.pdf)
 
 ### Toolchains and eLearning-Materials for Four Topics
 Please check out the corresponding sub-pages to explore these topics in more details:
@@ -44,7 +50,7 @@ Please check out the corresponding sub-pages to explore these topics in more det
 4. [Flexibilities in the Energy System (EnergyPLAN CM)](https://citiwatts.github.io/wiki/learning-energyplan-cm/)
 
 **[Go To Top](#top)**
-
+***
 ## Final remarks
 
 ### How To Cite
