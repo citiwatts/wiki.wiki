@@ -17,7 +17,7 @@ However, the toolchain primary consist of the application of:
 * [Heat CM: District Heating Potential: Economic Assessment](https://citiwatts.github.io/wiki/heat-cm-district-heating-potential-economic-assessment/)
 * [Heat CM: District Heating Supply](https://citiwatts.github.io/wiki/heat-cm-district-heating-supply/) and
 * Individual Heat Supply (integrated directly into the Scenario Assessment Excel Tool).
-
+***
 ## eLearning Materials for the Heat Planning Toolchain
 The Citiwatts-toolbox, incl. this toolchain was developed in the OpenGIS4ET-project. For this project, an eLearning class was conducted, in which this toolchain was applied for a lecture and exercises. The materials from this class are presented in this section.
 
@@ -48,11 +48,8 @@ The Scenario Assessment Excel tool was updated in the OpenGIS4ET project. Please
 
 In the District Heating Supply CM many input parameters are pre-defined and can be adjusted. To make the scenario definition easier the [CSV input generator Excel tool](https://citiwatts.github.io/wiki/heat-cm-district-heating-supply/#input-generator) was developed and can be used to upload assumptions into the CM.
 
-
-
-
 **[Go To Top](#top)**
-
+***
 ## Final remarks
 
 ### How To Cite
