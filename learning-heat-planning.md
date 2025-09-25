@@ -23,7 +23,7 @@ The Citiwatts-toolbox, incl. this toolchain was developed in the OpenGIS4ET-proj
 
 ### Webinar (Recording & Presentation)
 
-Please find a recording of the webinar to this toolchain on our Youtube-Channel (click on the picture):
+Please find a recording of the webinar to this toolchain on our <a href="https://www.youtube.com/@citiwatts" target="_blank" rel="noopener noreferrer">Youtube-Channel</a> (click on the picture):
 
 <a href="https://youtu.be/x5CNSsHIig0?si=u8w08OW4D7ARdWAG" target="_blank">
 <img width="719" height="403" alt="1 Heat Planning_YT" src="https://github.com/user-attachments/assets/afd39ab7-54d2-4f45-a6f9-0f7c0b798619" />
