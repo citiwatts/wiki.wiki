@@ -9,7 +9,7 @@ For the District Cooling scenario assessment only one calculation module is requ
 
 * [Cooling CM: District Cooling](https://citiwatts.github.io/wiki/cooling-cm-district-cooling/)
 
-
+***
 ## eLearning Materials for the Cool Planning Toolchain
 The Citiwatts-toolbox, incl. the cool planning components, was developed in the OpenGIS4ET-project. For this project, an eLearning class was conducted, in which this toolchain was applied for a lecture and exercises. The materials from this class are presented in this section.
 
@@ -32,7 +32,7 @@ To support users in documenting, comparing and analysing input parameters and re
 
 
 **[Go To Top](#top)**
-
+***
 ## Final remarks
 
 ### How To Cite
