@@ -1,6 +1,4 @@
 # I: Heat Planning
-
-
 The aim, context and further information about this toolchain are presented in a video-tutorial:
 
 <mark>!!!INSERT TUTORIAL VIDEO FROM YOUTUBE!!!</mark>
@@ -26,7 +24,10 @@ The Citiwatts-toolbox, incl. this toolchain was developed in the OpenGIS4ET-proj
 ### Webinar Recording
 
 Please find a recording of the webinar to this toolchain on our Youtube-Channel (click on the picture):
-[![Click to go to the Citiwatts-Youtube-Channel](https://github.com/user-attachments/assets/df258a27-7394-4315-a3d2-5557a41760ba)](https://youtu.be/x5CNSsHIig0?si=u8w08OW4D7ARdWAG)
+
+EDIT <a href="https://youtu.be/x5CNSsHIig0?si=u8w08OW4D7ARdWAG" target="_blank">![alt](https://github.com/user-attachments/assets/df258a27-7394-4315-a3d2-5557a41760ba)</a>
+
+ORIG [![Click to go to the Citiwatts-Youtube-Channel](https://github.com/user-attachments/assets/df258a27-7394-4315-a3d2-5557a41760ba)](https://youtu.be/x5CNSsHIig0?si=u8w08OW4D7ARdWAG)
 
 ### Scenario Assessment Spreadsheet
 
