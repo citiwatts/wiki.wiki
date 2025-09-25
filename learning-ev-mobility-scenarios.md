@@ -1,11 +1,11 @@
 # III: Electric Vehicle Scenarios
 
-## Tutorial
+The aim, context and further information about the electric vehicle mobility planning toolchain are briefly presented in a video-tutorial:
 
-Text, slides and link to videos...
+<mark>!!!INSERT TUTORIAL VIDEO FROM YOUTUBE!!!</mark>
 
 
-## Toolchain overview
+## The EV and EV-Charging Toolchain
 
 <img width="605" height="215" alt="EV_scenarios_toolchain_citiwatts" src="https://github.com/user-attachments/assets/0bc7768a-e9f0-4c08-bfe3-3c3fd6c6fa05" />
 
@@ -14,14 +14,27 @@ The toolchain developed in the OpenGIS4ET project involves two electric vehicle 
 * [Electric Vehicle Density CM](https://citiwatts.github.io/wiki/mobility-cm-electric-vehicle-density/)
 * [Electric Vehicles Charging Needs](https://citiwatts.github.io/wiki/mobility-cm-electric-vehicles-charging-needs/)
 
-## Scenario Assessment
+## eLearning Materials for the EV and EV-Charging Toolchain
+
+The Citiwatts-toolbox, incl. this toolchain was developed in the OpenGIS4ET-project. For this project, an eLearning class was conducted, in which this toolchain was applied for a lecture and exercises. The materials from this class are presented in this section.
+
+### Webinar (Recording & Presentation)
+
+Please find a recording of the webinar to this toolchain on our Youtube-Channel:
+<a href="https://youtu.be/x5CNSsHIig0?si=u8w08OW4D7ARdWAG" target="_blank">
+<img width="719" height="403" alt="1 Heat Planning_YT" src="https://github.com/user-attachments/assets/4fc0380c-5929-458d-92b5-7830dc524310" />
+</a>
+
+The presentation from the eLearning class can be downloaded here:
+
+<mark>!!!INSERT PRESENTATION (PDF)!!!</mark>
+
+
+### Scenario Assessment Spreadsheet
 
 We prepared an Excel tool that compiles inputs, outputs, and result diagrams from Electric Vehicle Mobility-related CM runs. It is called "Electric-Vehicle Scenario Assessment". It can be downloaded below and filled out in parallel with the execution of online module calculations.
 
-
-### Download of Electric Vehicle Scenario Assessment Excel Tool
-
-For the documentation, comparison and analysis of input parameters and results of examined scenarios an Excel tool was developed. It also provides some result diagrams and can be downloaded here:
+It can be downloaded here:
 [citiwatts_EV_Mobility_ScenarioAssessment_09_2025.xlsx](https://github.com/user-attachments/files/22336475/citiwatts_EV_Mobility_ScenarioAssessment_09_2025.xlsx)
 
 
