@@ -1,10 +1,10 @@
 # IV: Energy System Analysis and Flexibility (EnergyPLAN CM)
 
-The aim, context and further information about heat planning and the heat planning toolchain are briefly presented in a video-tutorial:
+The aim, context and further information about the Energy System analysis and Flexibility toolchain are briefly presented in a video-tutorial:
 
 <mark>!!!INSERT TUTORIAL VIDEO FROM YOUTUBE!!!</mark>
 
-## The Sector Coupling and Flexibility Toolchain
+## The Energy System Analysis and Flexibility Toolchain
 
 <img width="848" height="536" alt="EnergyPLAN_toolchain_citiwatts" src="https://github.com/user-attachments/assets/7d27cbe9-73a2-49a7-9799-f4de66b1a9a2" />
 
@@ -13,8 +13,8 @@ The toolchain developed in the OpenGIS4ET project involves:
 * [Energy System CM: EnergyPLAN CM](https://citiwatts.github.io/wiki/Energy-System-CM-EnergyPLAN-CM/)
 
 As the figure shows, other calculation modules can be integrated into the toolchain.
-
-## eLearning Materials for the Sector Coupling and Flexibility Planning Toolchain
+***
+## eLearning Materials for the Energy System Analysis and Flexibility Toolchain
 The Citiwatts-toolbox, incl. this toolchain was developed in the OpenGIS4ET-project. For this project, an eLearning class was conducted, in which this toolchain was applied for a lecture and exercises. The materials from this class are presented in this section.
 
 ### Webinar (Recording & Presentation)
@@ -26,8 +26,7 @@ Please find a recording of the webinar to this toolchain on our <a href="https:/
 </a>
 
 The presentation from the eLearning class can be downloaded here:
-
-<mark>!!!INSERT PRESENTATION (PDF)!!!</mark>
+[citiwatts_eLearning_V_EnergyPLAN.pdf](https://github.com/user-attachments/files/22539321/citiwatts_eLearning_V_EnergyPLAN.pdf)
 
 ### Scenario Assessment Spreadsheet
 
@@ -38,7 +37,7 @@ To support users in documenting, comparing and analysing input parameters and re
 [citiwatts_EnergyPLAN_ScenarioAssessment_09_2025.xlsx](https://github.com/user-attachments/files/22336611/citiwatts_EnergyPLAN_ScenarioAssessment_09_2025.xlsx)
 
 **[Go To Top](#top)**
-
+***
 ## Final remarks
 
 ### How To Cite
