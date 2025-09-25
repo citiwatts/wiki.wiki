@@ -1,21 +1,33 @@
 # II: Cool Planning
 
-## Tutorial
+The aim, context and further information about this toolchain are presented in a video-tutorial:
+!!!INSERT TUTORIAL VIDEO FROM YOUTUBE!!!
 
-Text, slides and link to videos...
-
-## Toolchain
+## The Cool Planning Toolchain
 
 For the District Cooling scenario assessment only one calculation module is required:
 
 * [Cooling CM: District Cooling](https://citiwatts.github.io/wiki/cooling-cm-district-cooling/)
 
 
-## Scenario Assessment
+## eLearning Materials for the Cool Planning Toolchain
+The Citiwatts-toolbox, incl. the cool planning components, was developed in the OpenGIS4ET-project. For this project, an eLearning class was conducted, in which this toolchain was applied for a lecture and exercises. The materials from this class are presented in this section.
 
-We prepared an Excel tool that compiles inputs, outputs, and result diagrams from District Cooling-related CM runs. It is called "District Cooling Scenario Assessment". It can be downloaded [here](https://citiwatts.github.io/wiki/cooling-cm-district-cooling-scenario-assessment/) and filled out in parallel with the execution of online module calculations.
+### Webinar Recording
+Please find a recording of the webinar to this toolchain on our Youtube-Channel (Sections on District Cooling CM):
+
+
+https://youtu.be/x5CNSsHIig0?si=zkwCA6nzDSWLBQOs&t=8329
+
+### Presentation
+The presentation form the eLearning class can be downloaded here:
+!!!INSERT PRESENTATION (PDF)!!!
+
+
+
 
 ### Download: District Cooling Scenario Assessment Excel Tool
+We prepared an Excel tool that compiles inputs, outputs, and result diagrams from District Cooling-related CM runs. It is called "District Cooling Scenario Assessment". It can be downloaded [here](https://citiwatts.github.io/wiki/cooling-cm-district-cooling-scenario-assessment/) and filled out in parallel with the execution of online module calculations.
 
 To support users in documenting, comparing and analysing input parameters and results of examined scenarios an Excel tool was developed. It also provides some result diagrams and can be downloaded here:
 [citiwatts_DistrictCooling_ScenarioAssessment_09_2025.xlsx](https://github.com/user-attachments/files/22336681/citiwatts_DistrictCooling_ScenarioAssessment_09_2025.xlsx)
