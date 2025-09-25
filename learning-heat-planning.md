@@ -26,7 +26,7 @@ The Citiwatts-toolbox, incl. this toolchain was developed in the OpenGIS4ET-proj
 Please find a recording of the webinar to this toolchain on our Youtube-Channel (click on the picture):
 
 <a href="https://youtu.be/x5CNSsHIig0?si=u8w08OW4D7ARdWAG" target="_blank">
-![empty alt text](https://github.com/user-attachments/assets/bb0dc53d-10cb-4d9d-a66a-99420473daa0)
+<img width="719" height="403" alt="1 Heat Planning_YT" src="https://github.com/user-attachments/assets/afd39ab7-54d2-4f45-a6f9-0f7c0b798619" />
 </a>
 
 ### Presentation
@@ -34,6 +34,7 @@ Please find a recording of the webinar to this toolchain on our Youtube-Channel 
 The presentation from the eLearning class can be downloaded here:
 
 <mark>!!!INSERT PRESENTATION (PDF)!!!</mark>
+
 
 ### Scenario Assessment Spreadsheet
 
