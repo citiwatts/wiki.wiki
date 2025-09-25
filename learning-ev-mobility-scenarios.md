@@ -13,7 +13,7 @@ The toolchain developed in the OpenGIS4ET project involves two electric vehicle 
 
 * [Electric Vehicle Density CM](https://citiwatts.github.io/wiki/mobility-cm-electric-vehicle-density/)
 * [Electric Vehicles Charging Needs](https://citiwatts.github.io/wiki/mobility-cm-electric-vehicles-charging-needs/)
-
+***
 ## eLearning Materials for the EV and EV-Charging Toolchain
 
 The Citiwatts-toolbox, incl. this toolchain was developed in the OpenGIS4ET-project. For this project, an eLearning class was conducted, in which this toolchain was applied for a lecture and exercises. The materials from this class are presented in this section.
@@ -37,7 +37,7 @@ It can be downloaded here:
 
 
 **[Go To Top](#top)**
-
+***
 ## Final remarks
 
 ### How To Cite
