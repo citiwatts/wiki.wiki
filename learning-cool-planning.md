@@ -22,7 +22,7 @@ Please find a recording of the webinar to this toolchain on our <a href="https:/
 
 ### Presentation
 The presentation form the eLearning class can be downloaded here:
-<mark>!!!INSERT PRESENTATION (PDF)!!!</mark>
+[20250403_citiwatts_eLearning_II Heating and Cooling.pdf](https://github.com/user-attachments/files/22539261/20250403_citiwatts_eLearning_II.Heating.and.Cooling.pdf)
 
 ### Download: District Cooling Scenario Assessment Excel Tool
 We prepared an Excel tool that compiles inputs, outputs, and result diagrams from District Cooling-related CM runs. It is called "District Cooling Scenario Assessment". It can be downloaded [here](https://citiwatts.github.io/wiki/cooling-cm-district-cooling-scenario-assessment/) and filled out in parallel with the execution of online module calculations.
