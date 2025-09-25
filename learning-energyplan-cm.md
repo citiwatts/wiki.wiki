@@ -1,12 +1,12 @@
 # IV: Energy System Analysis and Flexibility (EnergyPLAN CM)
 
-## Tutorial
+The aim, context and further information about heat planning and the heat planning toolchain are briefly presented in a video-tutorial:
 
-Text, slides and link to videos...
+<mark>!!!INSERT TUTORIAL VIDEO FROM YOUTUBE!!!</mark>
 
-## Toolchain overview
+## The Sector Coupling and Flexibility Toolchain
 
-<img width="1272" height="804" alt="EnergyPLAN_toolchain_citiwatts" src="https://github.com/user-attachments/assets/7d27cbe9-73a2-49a7-9799-f4de66b1a9a2" />
+<img width="848" height="536" alt="EnergyPLAN_toolchain_citiwatts" src="https://github.com/user-attachments/assets/7d27cbe9-73a2-49a7-9799-f4de66b1a9a2" />
 
 The toolchain developed in the OpenGIS4ET project involves:
 
@@ -14,16 +14,28 @@ The toolchain developed in the OpenGIS4ET project involves:
 
 As the figure shows, other calculation modules can be integrated into the toolchain.
 
-## Scenario Assessment
+## eLearning Materials for the Sector Coupling and Flexibility Planning Toolchain
+The Citiwatts-toolbox, incl. this toolchain was developed in the OpenGIS4ET-project. For this project, an eLearning class was conducted, in which this toolchain was applied for a lecture and exercises. The materials from this class are presented in this section.
 
-We prepared an Excel tool that compiles inputs, outputs, and result diagrams from  EnergyPLAN CM runs. It is called "EnergyPLAN CM Scenario Assessment". It can be downloaded below and filled out in parallel with the execution of online module calculations.
+### Webinar (Recording & Presentation)
 
-### Download of EnergyPLAN Scenario Assessment Excel Tool
+Please find a recording of the webinar to this toolchain on our Youtube-Channel (see time stamps for heat planning aspects):
 
-To support users in documenting, comparing and analysing input parameters and results of examined scenarios an Excel tool was developed. It also provides some result diagrams and can be downloaded here:
+<a href="https://www.youtube.com/watch?v=34w4YEEgvxw" target="_blank">
+<img width="719" height="403" alt="1 Heat Planning_YT" src="https://github.com/user-attachments/assets/4c8b8c7f-041f-4709-b1e0-065deb790554" />
+</a>
+
+The presentation from the eLearning class can be downloaded here:
+
+<mark>!!!INSERT PRESENTATION (PDF)!!!</mark>
+
+### Scenario Assessment Spreadsheet
+
+We prepared an Excel tool that compiles inputs, outputs, and result diagrams from  EnergyPLAN CM runs. It is called "EnergyPLAN CM Scenario Assessment". It can be filled out in parallel with the execution of online module calculations.
+
+To support users in documenting, comparing and analysing input parameters and results of examined scenarios an Excel tool was developed. It can be downloaded here:
 
 [citiwatts_EnergyPLAN_ScenarioAssessment_09_2025.xlsx](https://github.com/user-attachments/files/22336611/citiwatts_EnergyPLAN_ScenarioAssessment_09_2025.xlsx)
-
 
 **[Go To Top](#top)**
 
