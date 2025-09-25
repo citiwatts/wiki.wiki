@@ -26,9 +26,7 @@ Please find a recording of the webinar to this toolchain on our <a href="https:/
 </a>
 
 The presentation from the eLearning class can be downloaded here:
-
-<mark>!!!INSERT PRESENTATION (PDF)!!!</mark>
-
+[citiwatts_eLearning_IV eMobility.pdf](https://github.com/user-attachments/files/22539304/citiwatts_eLearning_IV.eMobility.pdf)
 
 ### Scenario Assessment Spreadsheet
 
