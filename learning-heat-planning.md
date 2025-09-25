@@ -29,10 +29,8 @@ Please find a recording of the webinar to this toolchain on our <a href="https:/
 <img width="719" height="403" alt="1 Heat Planning_YT" src="https://github.com/user-attachments/assets/afd39ab7-54d2-4f45-a6f9-0f7c0b798619" />
 </a>
 
-The presentation from the eLearning class can be downloaded here:
-
-<mark>!!!INSERT PRESENTATION (PDF)!!!</mark>
-
+The presentation from the eLearning class can be downloaded here: 
+[20250403_citiwatts_eLearning_II Heating and Cooling.pdf](https://github.com/user-attachments/files/22539261/20250403_citiwatts_eLearning_II.Heating.and.Cooling.pdf)
 
 ### Scenario Assessment Spreadsheet
 
