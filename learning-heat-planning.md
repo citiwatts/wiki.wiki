@@ -25,7 +25,10 @@ The Citiwatts-toolbox, incl. this toolchain was developed in the OpenGIS4ET-proj
 
 Please find a recording of the webinar to this toolchain on our Youtube-Channel (click on the picture):
 
-EDIT <a href="https://youtu.be/x5CNSsHIig0?si=u8w08OW4D7ARdWAG" target="_blank">![alt](https://github.com/user-attachments/assets/df258a27-7394-4315-a3d2-5557a41760ba)</a>
+EDIT 
+<a href="https://youtu.be/x5CNSsHIig0?si=u8w08OW4D7ARdWAG" target="_blank">
+![empty alt text](https://github.com/user-attachments/assets/df258a27-7394-4315-a3d2-5557a41760ba)
+</a>
 
 ORIG [![Click to go to the Citiwatts-Youtube-Channel](https://github.com/user-attachments/assets/df258a27-7394-4315-a3d2-5557a41760ba)](https://youtu.be/x5CNSsHIig0?si=u8w08OW4D7ARdWAG)
 
