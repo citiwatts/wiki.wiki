@@ -26,19 +26,20 @@ The Citiwatts-toolbox, incl. this toolchain was developed in the OpenGIS4ET-proj
 Please find a recording of the webinar to this toolchain on our Youtube-Channel (click on the picture):
 
 <a href="https://youtu.be/x5CNSsHIig0?si=u8w08OW4D7ARdWAG" target="_blank">
-![empty alt text](https://github.com/user-attachments/assets/df258a27-7394-4315-a3d2-5557a41760ba)
+![empty alt text](https://github.com/user-attachments/assets/bb0dc53d-10cb-4d9d-a66a-99420473daa0)
 </a>
+
+### Presentation
+
+The presentation from the eLearning class can be downloaded here:
+
+<mark>!!!INSERT PRESENTATION (PDF)!!!</mark>
 
 ### Scenario Assessment Spreadsheet
 
 We prepared an Excel tool that compiles inputs, outputs, and result diagrams from heat-related CM runs. It is called "Scenario Assessment" and also includes calculations for the decentralized heat supply scenarios. It can be downloaded below and filled out in parallel with the execution of online module calculations.
 
-#### **Download: Heat Scenario Assessment Excel Tool**
-
-To support users in documenting, comparing and analysing input parameters and results of examined scenarios an Excel tool was developed. It also provides some result diagrams and can be downloaded here:
-
 [citiwatts_Heat_ScenarioAssessment_09_2025.xlsx](https://github.com/user-attachments/files/22336266/citiwatts_Heat_ScenarioAssessment_09_2025.xlsx)
-
 
 #### Versioning
 
