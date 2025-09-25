@@ -1,12 +1,13 @@
 # I: Heat Planning
 
-## Tutorial
 
-Text, slides and link to videos...
+The aim, context and further information about this toolchain are presented in a video-tutorial:
 
-## Toolchain overview
+<mark>!!!INSERT TUTORIAL VIDEO FROM YOUTUBE!!!</mark>
 
-<img width="1467" height="753" alt="Heat_toolchain_citiwatts" src="https://github.com/user-attachments/assets/f0266857-4989-4299-9ba9-79263ad5fd37" />
+## The Heat Planning Toolchain
+
+<img width="978" height="502" alt="Heat_toolchain_citiwatts" src="https://github.com/user-attachments/assets/f0266857-4989-4299-9ba9-79263ad5fd37" />
 
 The heat planning toolchain developed in the OpenGIS4ET project can involve:
 
@@ -19,25 +20,35 @@ However, the toolchain primary consist of the application of:
 * [Heat CM: District Heating Supply](https://citiwatts.github.io/wiki/heat-cm-district-heating-supply/) and
 * Individual Heat Supply (integrated directly into the Scenario Assessment Excel Tool).
 
-## CSV input generator
+## eLearning Materials for the Heat Planning Toolchain
+The Citiwatts-toolbox, incl. this toolchain was developed in the OpenGIS4ET-project. For this project, an eLearning class was conducted, in which this toolchain was applied for a lecture and exercises. The materials from this class are presented in this section.
 
-In the District Heating Supply CM many input parameters are pre-defined and can be adjusted. To make the scenario definition easier the [CSV input generator Excel tool](https://citiwatts.github.io/wiki/heat-cm-district-heating-supply/#input-generator) was developed and can be used to upload assumptions into the CM.
+### Webinar Recording
 
+Please find a recording of the webinar to this toolchain on our Youtube-Channel (click on the picture):
+[![Click to go to the Citiwatts-Youtube-Channel](https://github.com/user-attachments/assets/df258a27-7394-4315-a3d2-5557a41760ba)](https://www.youtube.com/watch?v=x5CNSsHIig0&t=3047s)
 
-## Scenario Assessment
+### Scenario Assessment Spreadsheet
 
 We prepared an Excel tool that compiles inputs, outputs, and result diagrams from heat-related CM runs. It is called "Scenario Assessment" and also includes calculations for the decentralized heat supply scenarios. It can be downloaded below and filled out in parallel with the execution of online module calculations.
 
-### Download: Heat Scenario Assessment Excel Tool
+#### **Download: Heat Scenario Assessment Excel Tool**
 
 To support users in documenting, comparing and analysing input parameters and results of examined scenarios an Excel tool was developed. It also provides some result diagrams and can be downloaded here:
 
 [citiwatts_Heat_ScenarioAssessment_09_2025.xlsx](https://github.com/user-attachments/files/22336266/citiwatts_Heat_ScenarioAssessment_09_2025.xlsx)
 
 
-### Versioning
+#### Versioning
 
 The Scenario Assessment Excel tool was updated in the OpenGIS4ET project. Please find the wiki page of the Hotmaps version [here](https://wiki.hotmaps.hevs.ch/en/CM-Scenario-assessment) and its github page [here](https://github.com/HotMaps/scenario_assessment).
+
+
+
+### CSV input generator
+
+In the District Heating Supply CM many input parameters are pre-defined and can be adjusted. To make the scenario definition easier the [CSV input generator Excel tool](https://citiwatts.github.io/wiki/heat-cm-district-heating-supply/#input-generator) was developed and can be used to upload assumptions into the CM.
+
 
 
 
