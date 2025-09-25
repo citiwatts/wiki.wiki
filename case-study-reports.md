@@ -12,12 +12,15 @@ In the OpenGIS4ET project three case studies have been undertaken to demonstrate
 
 * Almenland, Styria, Austria
 
+The studies are conducted primarily for demonstration and validation purposes of the Citiwatts tool in the OpenGIS4ET project. Please note the disclaimers regarding assumptions and methodological approaches in each of the case study reports.
+
 
 ### Sønderborg Case Study
 
 * Case Study Report in English language.
 
 * Content: A screening for district heating potentials in Blans-Ullerup-Avnbøl, as well as electric vehicle charging scenarios and simplified flexibility-studying energy system scenarios for the entire municipality of Sønderborg.
+The primary aim of this study was to demonstrate the Citiwatts Toolbox in a Danish context and case and to test and verify calculations. Given the large amount of analyses in the field of energy and heat planning in Sønderborg, the tool is only applicable for inspiration and scoping, as more elaborate tools (on the analysis-side) have been applied in Sønderborg earlier.
 
 * Status: In review process. Report will soon be published here.
 
