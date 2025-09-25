@@ -1,7 +1,7 @@
 # II: Cool Planning
 
 The aim, context and further information about this toolchain are presented in a video-tutorial:
-!!!INSERT TUTORIAL VIDEO FROM YOUTUBE!!!
+<mark>!!!INSERT PRESENTATION (PDF)!!!</mark>
 
 ## The Cool Planning Toolchain
 
@@ -16,15 +16,13 @@ The Citiwatts-toolbox, incl. the cool planning components, was developed in the 
 ### Webinar Recording
 Please find a recording of the webinar to this toolchain on our Youtube-Channel (Sections on District Cooling CM):
 
-
-https://youtu.be/x5CNSsHIig0?si=zkwCA6nzDSWLBQOs&t=8329
+<a href="https://youtu.be/x5CNSsHIig0?si=8I1M3D3i0YebUyLl&t=8329" target="_blank">
+<img width="719" height="403" alt="1 Heat Planning_YT" src="https://github.com/user-attachments/assets/afd39ab7-54d2-4f45-a6f9-0f7c0b798619" />
+</a>
 
 ### Presentation
 The presentation form the eLearning class can be downloaded here:
-!!!INSERT PRESENTATION (PDF)!!!
-
-
-
+<mark>!!!INSERT PRESENTATION (PDF)!!!</mark>
 
 ### Download: District Cooling Scenario Assessment Excel Tool
 We prepared an Excel tool that compiles inputs, outputs, and result diagrams from District Cooling-related CM runs. It is called "District Cooling Scenario Assessment". It can be downloaded [here](https://citiwatts.github.io/wiki/cooling-cm-district-cooling-scenario-assessment/) and filled out in parallel with the execution of online module calculations.
