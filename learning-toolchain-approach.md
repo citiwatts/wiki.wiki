@@ -24,7 +24,7 @@ All these steps are performed in the browser-based platform itself. However to f
 
 There are prepared training materials and demonstrations for four topics of energy planning that are currently possible in the Citiwatts toolbox. Each topic contains:
 
-* A **Tutorial **(intro-video)
+* A **Tutorial** (intro-video)
 * A **Webinar recording** from an eLearning-class (detailed presentation of the corresponding calculation modules)
 * **Presentations and scenario assessment spreadsheets** (application of the datasets and calculation modules incl. exercises)
 
