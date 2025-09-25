@@ -14,7 +14,7 @@ For the District Cooling scenario assessment only one calculation module is requ
 The Citiwatts-toolbox, incl. the cool planning components, was developed in the OpenGIS4ET-project. For this project, an eLearning class was conducted, in which this toolchain was applied for a lecture and exercises. The materials from this class are presented in this section.
 
 ### Webinar Recording
-Please find a recording of the webinar to this toolchain on our Youtube-Channel (Sections on District Cooling CM):
+Please find a recording of the webinar to this toolchain on our <a href="https://www.youtube.com/@citiwatts" target="_blank" rel="noopener noreferrer">Youtube-Channel</a> (Sections on District Cooling CM):
 
 <a href="https://youtu.be/x5CNSsHIig0?si=8I1M3D3i0YebUyLl&t=8329" target="_blank">
 <img width="719" height="403" alt="1 Heat Planning_YT" src="https://github.com/user-attachments/assets/afd39ab7-54d2-4f45-a6f9-0f7c0b798619" />
