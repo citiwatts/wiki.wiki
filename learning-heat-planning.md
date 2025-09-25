@@ -1,5 +1,5 @@
 # I: Heat Planning
-The aim, context and further information about this toolchain are presented in a video-tutorial:
+The aim, context and further information about heat planning and the heat planning toolchain are briefly presented in a video-tutorial:
 
 <mark>!!!INSERT TUTORIAL VIDEO FROM YOUTUBE!!!</mark>
 
