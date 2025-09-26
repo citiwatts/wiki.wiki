@@ -23,7 +23,7 @@ All these steps are performed in the browser-based platform itself. However to f
 
 ***
 
-## Webinars and Training Materials
+## eLearning Center: Webinars and Training Materials
 The Citiwatts-toolbox was developed in the OpenGIS4ET-project. For this project, an eLearning class was conducted, in which four energy planning topics were addressed in a series of four webinars (1 Introduction, 2 Heat and Cold Planning, 3 EV and Charging and 4 Sector Coupling and Flexibility).
 
 There are prepared training materials and demonstrations for four topics of energy planning that are currently possible in the Citiwatts toolbox. Each topic contains:
