@@ -19,8 +19,9 @@ Here you can spot at first glance 3 parts of the user interface:
 
 - **A toolbar on the top of the page**
 - **The interactive map itself**
-- **A radio button for changing the style of the map**
-- **Radio buttons to change the are of selection of the map**
+- **Top right: A radio button for changing the style of the map and radio buttons to change the area of selection of the map**
+
+Please note that from release 3.0 and onwards, the radio buttons in the top right and parts of the tools previously accessible in the bar on the left side are now integrated into a toolbar on the top of the interactive map. The functionalities have not changed in this transition.
 
 ---
 
