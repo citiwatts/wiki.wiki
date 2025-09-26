@@ -29,7 +29,7 @@ The primary aim of this study was to demonstrate the Citiwatts Toolbox in a Dani
 
 * Case Study Report in German language, with summary in English.
 
-* Content: Wärme- und Kälteplanungsbetrachtungen für Bürgel und Elektroauto-Szenarien für den „Regierungsbezirk Darmstadt“ sowie der Untersuchung von Flexibilitäten in Energiesystem für die kreisfreie Stadt Offenbach am Main.
+* Content: Wärme- und Kälteplanungsbetrachtungen für Bürgel und Elektroauto-Szenarien für den „Regierungsbezirk Darmstadt“ sowie der Untersuchung von Flexibilitäten im Energiesystem für die kreisfreie Stadt Offenbach am Main.
 
 * Status: In review process. Report will soon be published here.
 
