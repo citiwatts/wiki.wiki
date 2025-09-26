@@ -43,13 +43,15 @@ The eLearning Class was kicked off with an introductory webinar, which you can f
 **Download** the presentation for this introductory webinar: 
 [20250403_citiwatts_eLearning_I Introduction.pdf](https://github.com/user-attachments/files/22539140/20250403_citiwatts_eLearning_I.Introduction.pdf)
 
-### Toolchains and eLearning-Materials for Four Topics
+### Tutorial-videos, Toolchains and eLearning-Materials
 Please check out the corresponding sub-pages to explore these topics in more details:
 
-1. [Heat Planning](https://citiwatts.github.io/wiki/learning-heat-planning/)
-2. [Cooling Planning](https://citiwatts.github.io/wiki/learning-cool-planning/)
-3. [Electric vehicle mobility](https://citiwatts.github.io/wiki/learning-ev-mobility-scenarios/)
-4. [Flexibilities in the Energy System (EnergyPLAN CM)](https://citiwatts.github.io/wiki/learning-energyplan-cm/)
+1. [About the Project and the Toolbox](https://citiwatts.github.io/wiki/about-the-citiwatts-toolbox/)
+2. [Introduction to the User Interface / Navigating in the Toolbox](https://citiwatts.github.io/wiki/introduction-to-user-interface/)
+3. [The Toolchain Approach; Heat Planning](https://citiwatts.github.io/wiki/learning-heat-planning/)
+4. [Toolchain: Cooling Planning in Citiwatts](https://citiwatts.github.io/wiki/learning-cool-planning/)
+5. [Toolchain: Electric Vehicle Mobility Planning in Citiwatts](https://citiwatts.github.io/wiki/learning-ev-mobility-scenarios/)
+6. [Toolchain: Energy System Analysis and Flexibility in Citiwatts](https://citiwatts.github.io/wiki/learning-energyplan-cm/)
 
 **[Go To Top](#top)**
 ***
