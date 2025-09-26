@@ -57,6 +57,12 @@ You can choose the **territorial scale** that you want to analyze (regional or h
 ---
 
 
+### 🧑🏼‍🏫 Tutorials and eLearning Materials
+
+You can find more detailed information about a selection of functionalities and components in the eLearning Section of this Wiki: 
+* [Go To: Learning Center](https://citiwatts.github.io/wiki/learning-toolchain-approach/#webinars-and-training-materials)
+
+---
 **[Go To Top](#top)**
 
 ---
