@@ -1,7 +1,7 @@
 # II: Cool Planning
 
 The aim, context and further information about this toolchain are presented in a video-tutorial:
-<mark>!!!INSERT PRESENTATION (PDF)!!!</mark>
+<mark>!!!INSERT Tutorial (Youtube)!!!</mark>
 
 ## The Cool Planning Toolchain
 
