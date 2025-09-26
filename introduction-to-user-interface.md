@@ -5,6 +5,9 @@ title: "Introduction To User Interface"
 ## Introduction
 Once the citiwatts platform is opened, the disclaimer page is shown. Besides the disclaimer message, additional information regarding supported browsers, the objectives of the citiwatts project, the link to the Citiwatts project website, and the data repositories is provided.
 
+
+<mark>!!!INSERT TUTORIAL VIDEO FROM YOUTUBE!!!</mark>
+
 📌 **Short introduction to Citiwatts platform**
 
 The citiwatts GUI is a **GIS-based interface**. By closing the disclaimer page, the user sees the map of Europe. Once the disclaimer page is closed, a window prompting to accept cookies is displayed. The cookies are only statistical and do not contain any personal information on the user.
