@@ -2,7 +2,7 @@
 title: "About the Citiwatts Toolbox"
 ---
 
-<img width="1913" height="1039" alt="Screenshot_citiwatts3" src="https://github.com/user-attachments/assets/38b86b70-0962-48a7-95e9-9f3988d66110" />
+<img width="956" height="519" alt="Screenshot_citiwatts3" src="https://github.com/user-attachments/assets/38b86b70-0962-48a7-95e9-9f3988d66110" />
 
 <mark>!!!INSERT TUTORIAL VIDEO FROM YOUTUBE!!! TO REPLACE THE CURRENT PICTURE (CONSIDER A NOTE ON THE PICTURE "Tutorial/Video-introduction")</mark>
 
