@@ -1,14 +1,14 @@
 # The Toolchain Approach: Conducting Scenario Assessments in the citiwatts platform
 
-## What is a Toolchain in Citiwatts?
+## What is a Toolchain in citiwatts?
 
-The Citiwatts toolbox contains a large variety of default datasets and calculation modules (CM). All of these can be used as they are for certain purposes and analyses. However, linking these and using output from one CM as input for another can create added value and extend the applicability of the toolbox for your energy analyses. **We call the chaining of components "toolchains".**
+The citiwatts toolbox contains a large variety of default datasets and calculation modules (CM). All of these can be used as they are for certain purposes and analyses. However, linking these and using output from one CM as input for another can create added value and extend the applicability of the toolbox for your energy analyses. **We call the chaining of components "toolchains".**
 
-The **toolchain-concept in the Citiwatts tool** is our way to give you examples of how to select different elements and components of the tool, including (default) data and calculation modules. For all calculation modules the toolbox provides default datasets for an initial screening.
+The **toolchain concept in the citiwatts tool** is our way to give you examples of how to select different elements and components of the tool, including (default) data and calculation modules. For all calculation modules the toolbox provides default datasets for an initial screening.
 
 <mark>!!!INSERT Tutorial (Youtube)!!!</mark>
 
-We encourage you to explore the different modules and create toolchains that fit your field and needs. If available, feel free to use your own-buttom-up data (e.g. for heat demand or ressources for district heating) in the analyses. The approaches to use uploaded data is demonstrated in our webinar-series.
+We encourage you to explore the different modules and create toolchains that fit your field and needs. If available, feel free to use your own bottom-up data (e.g. for heat demand or resources for district heating) in the analyses. The approaches to use uploaded data is demonstrated in our webinar-series.
 
 ### Example Toolchain: Heat Planning
 
@@ -25,12 +25,12 @@ All these steps are performed in the browser-based platform itself. However to f
 ***
 
 ## 🧑🏼‍🏫 eLearning Center: Webinars and Training Materials
-The Citiwatts-toolbox was developed in the OpenGIS4ET-project. For this project, an eLearning class was conducted, in which four energy planning topics were addressed in a series of four webinars (1 Introduction, 2 Heat and Cold Planning, 3 EV and Charging and 4 Sector Coupling and Flexibility).
+The citiwatts toolbox was developed in the OpenGIS4ET-project. For this project, an eLearning class was conducted, in which four energy planning topics were addressed in a series of four webinars (1 Introduction, 2 Heat and Cold Planning, 3 EV and Charging and 4 Sector Coupling and Flexibility).
 
-There are prepared training materials and demonstrations for four topics of energy planning that are currently possible in the Citiwatts toolbox. Each topic contains:
+There are prepared training materials and demonstrations for four topics of energy planning that are currently possible in the citiwatts toolbox. Each topic contains:
 
 * A **Tutorial** (intro-video)
-* A **Webinar recording** from an eLearning-class (detailed presentation in the webinars for the corresponding calculation modules)
+* A **Webinar recording** from an eLearning class (detailed presentation in the webinars for the corresponding calculation modules)
 * **Presentations and scenario assessment spreadsheets** (application of the datasets and calculation modules incl. exercises)
 
 The eLearning Class was kicked off with an introductory webinar, which you can find on our <a href="https://www.youtube.com/@citiwatts" target="_blank" rel="noopener noreferrer">Youtube-Channel</a> (click on the picture):
