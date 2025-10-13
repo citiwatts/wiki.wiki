@@ -22,7 +22,7 @@ The studies are conducted primarily for demonstration and validation purposes of
 * Content: A screening for district heating potentials in Blans-Ullerup-Avnbøl, as well as electric vehicle charging scenarios and simplified flexibility-studying energy system scenarios for the entire municipality of Sønderborg.
 The primary aim of this study was to demonstrate the Citiwatts Toolbox in a Danish context and case and to test and verify calculations. Given the large amount of analyses in the field of energy and heat planning in Sønderborg, the tool is only applicable for inspiration and scoping, as more elaborate tools (on the analysis-side) have been applied in Sønderborg earlier.
 
-* Status: In review process. The report can be downloaded as preliminary version [here](https://github.com/user-attachments/files/22884450/CaseStudyReport_Sonderborg_draft.pdf). At the same place the final version will be published soon.
+* Status: Under review. The report can be downloaded as preliminary version [here](https://github.com/user-attachments/files/22884450/CaseStudyReport_Sonderborg_draft.pdf). At the same place the final version will be published soon.
 
 
 
@@ -32,7 +32,7 @@ The primary aim of this study was to demonstrate the Citiwatts Toolbox in a Dani
 
 * Content: Wärme- und Kälteplanungsbetrachtungen für Bürgel und Elektroauto-Szenarien für den „Regierungsbezirk Darmstadt“ sowie der Untersuchung von Flexibilitäten im Energiesystem für die kreisfreie Stadt Offenbach am Main.
 
-* Status: In review process. Report will soon be published here.
+* Status: In review process. The report will soon be published here.
 
 
 ### Almenland Fallstudie
@@ -41,7 +41,7 @@ The primary aim of this study was to demonstrate the Citiwatts Toolbox in a Dani
 
 * Content: Untersuchung von zwei Gemeinden.
 
-* Status: In review process. Report will be published here.
+* Status: In review process. The report will be published here.
 
 **[Go To Top](#top)**
 
