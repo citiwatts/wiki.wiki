@@ -1,4 +1,7 @@
+# Introduction To User Interface
+
 ## Introduction
+
 Once the citiwatts platform is opened, the disclaimer page is shown. Besides the disclaimer message, additional information regarding supported browsers, the objectives of the citiwatts project, the link to the Citiwatts project website, and the data repositories is provided.
 
 <a href="https://youtu.be/iHRKT9AIhLE?si=KYOy6Y26L1Vbt0Th" target="_blank">
