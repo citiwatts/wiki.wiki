@@ -1,7 +1,10 @@
 # I: Heat Planning
 The aim, context and further information about heat planning and the heat planning toolchain are briefly presented in a video-tutorial:
 
-<mark>!!!INSERT TUTORIAL VIDEO FROM YOUTUBE!!!</mark>
+<a href="https://www.youtube.com/watch?v=v9WwZun1zyI" target="_blank">
+<img width="719" height="403" alt="1 Heat Planning_YT" src="https://github.com/user-attachments/assets/70477db1-a086-4ffe-a2f0-166bb9071951"/>
+</a>
+
 
 ## The Heat Planning Toolchain
 
