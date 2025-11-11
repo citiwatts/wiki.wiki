@@ -1,4 +1,6 @@
-# Introduction to the User Interface
+---
+title: "Introduction To User Interface"
+---
 
 ## Introduction
 
