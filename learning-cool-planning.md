@@ -1,7 +1,9 @@
 # II: Cool Planning
 
 The aim, context and further information about this toolchain are presented in a video-tutorial:
-<mark>!!!INSERT Tutorial (Youtube)!!!</mark>
+<a href="https://youtu.be/dvDvy76gAts?si=nJPVs7R4WfZdX0_l" target="_blank">
+<img width="719" height="403" alt="4 Cooling" src="https://github.com/user-attachments/assets/2f3b822e-1660-4ef1-a898-f3a807dd4535" />
+</a>
 
 ## The Cool Planning Toolchain
 
