@@ -2,7 +2,9 @@
 
 The aim, context and further information about the Energy System analysis and Flexibility toolchain are briefly presented in a video-tutorial:
 
-<mark>!!!INSERT TUTORIAL VIDEO FROM YOUTUBE!!!</mark>
+<a href="https://youtu.be/SH6vXympAa8?si=ZzoWv8YjA2ZfrQfr" target="_blank">
+<img width="719" height="403" alt="6 Energy System Analysis" src="https://github.com/user-attachments/assets/f6d924a0-a28d-4bff-b337-5201aa34a41a" />
+</a>
 
 ## The Energy System Analysis and Flexibility Toolchain
 
