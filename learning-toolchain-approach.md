@@ -6,7 +6,9 @@ The citiwatts toolbox contains a large variety of default datasets and calculati
 
 The **toolchain concept in the citiwatts tool** is our way to give you examples of how to select different elements and components of the tool, including (default) data and calculation modules. For all calculation modules the toolbox provides default datasets for an initial screening.
 
-<mark>!!!INSERT Tutorial (Youtube)!!!</mark>
+<a href="https://www.youtube.com/watch?v=W1q86o6saFU" target="_blank">
+<img width="719" height="403" alt="1 Heat Planning_YT" src="https://github.com/user-attachments/assets/af453b08-d241-4833-807a-e99e06052787" />
+</a>  
 
 We encourage you to explore the different modules and create toolchains that fit your field and needs. If available, feel free to use your own bottom-up data (e.g. for heat demand or resources for district heating) in the analyses. The approaches to use uploaded data is demonstrated in our webinar-series.
 
