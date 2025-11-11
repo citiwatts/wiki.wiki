@@ -2,8 +2,9 @@
 
 The aim, context and further information about the electric vehicle mobility planning toolchain are briefly presented in a video-tutorial:
 
-<mark>!!!INSERT TUTORIAL VIDEO FROM YOUTUBE!!!</mark>
-
+<a href="https://youtu.be/X0NT1f7unP0?si=KwbeFjgz2ZTihOoe" target="_blank">
+<img width="719" height="403" alt="5 eMob" src="https://github.com/user-attachments/assets/01fc5673-a95a-4b37-9369-1d68a330d5b9" />
+</a>
 
 ## The EV and EV-Charging Toolchain
 
