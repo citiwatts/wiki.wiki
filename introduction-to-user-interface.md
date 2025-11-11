@@ -1,4 +1,4 @@
-# Introduction To User Interface
+# Introduction to the User Interface
 
 ## Introduction
 
