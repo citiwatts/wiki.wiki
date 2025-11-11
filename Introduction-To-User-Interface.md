@@ -1,12 +1,9 @@
----
-title: "Introduction To User Interface"
----
-
 ## Introduction
 Once the citiwatts platform is opened, the disclaimer page is shown. Besides the disclaimer message, additional information regarding supported browsers, the objectives of the citiwatts project, the link to the Citiwatts project website, and the data repositories is provided.
 
-
-<mark>!!!INSERT TUTORIAL VIDEO FROM YOUTUBE!!!</mark>
+<a href="https://youtu.be/iHRKT9AIhLE?si=KYOy6Y26L1Vbt0Th" target="_blank">
+<img width="719" height="403" alt="2 Navigation" src="https://github.com/user-attachments/assets/3067c028-c3d1-46a9-a3a3-b7a0151efcf6" />
+</a>
 
 📌 **Short introduction to Citiwatts platform**
 
