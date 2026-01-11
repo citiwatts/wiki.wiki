@@ -32,6 +32,7 @@ The primary aim of this study was to demonstrate the Citiwatts Toolbox in a Dani
 
 * Content: Wärme- und Kälteplanungsbetrachtungen für Bürgel und Elektroauto-Szenarien für den „Regierungsbezirk Darmstadt“ sowie der Untersuchung von Flexibilitäten im Energiesystem für die kreisfreie Stadt Offenbach am Main.
 
+
 * Status: In review process. The report will soon be published here.
 
 
@@ -39,9 +40,10 @@ The primary aim of this study was to demonstrate the Citiwatts Toolbox in a Dani
 
 * Case Study Report in German language.
 
-* Content: Untersuchung von zwei Gemeinden.
+* Content: Untersuchung, wie citiwatts zusammen mit dem Wärmeatlas Steiermark für die Energieplanung in KEM-Regionen genutzt werden kann – gezeigt am Beispiel KEM Almenland.
 
-* Status: In review process. The report will be published here.
+* Status: The report can be downloaded as preliminary version [here: OpenGIS_Case_Study_Report_Almenland_short.pdf](https://github.com/user-attachments/files/24554911/OpenGIS_Case_Study_Report_Almenland_short.pdf)
+
 
 **[Go To Top](#top)**
 
