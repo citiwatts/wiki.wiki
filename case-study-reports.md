@@ -42,7 +42,7 @@ The primary aim of this study was to demonstrate the Citiwatts Toolbox in a Dani
 
 * Content: Untersuchung, wie citiwatts zusammen mit dem Wärmeatlas Steiermark für die Energieplanung in KEM-Regionen genutzt werden kann – gezeigt am Beispiel KEM Almenland.
 
-* Status: The report can be downloaded as preliminary version [here: OpenGIS_Case_Study_Report_Almenland_short.pdf](https://github.com/user-attachments/files/24554911/OpenGIS_Case_Study_Report_Almenland_short.pdf)
+* Status: The report can be downloaded [here: OpenGIS_Case_Study_Report_Almenland_short.pdf](https://github.com/user-attachments/files/24554911/OpenGIS_Case_Study_Report_Almenland_short.pdf)
 
 
 **[Go To Top](#top)**
