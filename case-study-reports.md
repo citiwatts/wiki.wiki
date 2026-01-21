@@ -22,8 +22,7 @@ The studies are conducted primarily for demonstration and validation purposes of
 * Content: A screening for district heating potentials in Blans-Ullerup-Avnbøl, as well as electric vehicle charging scenarios and simplified flexibility-studying energy system scenarios for the entire municipality of Sønderborg.
 The primary aim of this study was to demonstrate the Citiwatts Toolbox in a Danish context and case and to test and verify calculations. Given the large amount of analyses in the field of energy and heat planning in Sønderborg, the tool is only applicable for inspiration and scoping, as more elaborate tools (on the analysis-side) have been applied in Sønderborg earlier.
 
-* Status: Under review. The report can be downloaded as preliminary version [here](https://github.com/user-attachments/files/22884450/CaseStudyReport_Sonderborg_draft.pdf). At the same place the final version will be published soon.
-
+* Status: The report can be downloaded [here: citiwatts_CaseStudyReport_Sønderborg.pdf](https://github.com/user-attachments/files/24766099/citiwatts_CaseStudyReport_Sonderborg.pdf)
 
 
 ### Offenbach Fallstudie
