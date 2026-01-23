@@ -276,6 +276,9 @@ CM inputs are defined in the INPUTS_CALCULATION_MODULE constant. INPUTS_CALCULAT
     * **datetime-local**: a **calendar and time picker** that allows the user to select both a date and a time using a graphical interface.  
       <img width="498" height="90" alt="image" src="https://github.com/user-attachments/assets/d40c19e6-ff3d-4a99-b0b0-ce196f617f4d" />
 
+    * **file**: a **file upload** that allows the user to upload a file (CSV or JSON) in the CM using a graphical interface. The file must be less than 10 MB and must not be empty. It must comply with the codes of its json/csv format. If you need to accept larger files, please contact the developers (citiwatts@hevs.ch).  
+      <img width="410" height="149" alt="exampleJsonInputFile" src="https://github.com/user-attachments/assets/b45bf95f-e095-4e60-a50f-56ec6aed4f81" />
+
 
     * **layer**: a **layer selector** that lets the user choose a map layer, which will then be processed by the CM for calculation.  
       See more in [Section 4.2: Layer Inputs](#42-layer-inputs).  
@@ -301,6 +304,7 @@ CM inputs are defined in the INPUTS_CALCULATION_MODULE constant. INPUTS_CALCULAT
     * 5 : Layer inputs, open by default  
     <img width="549" height="337" alt="image" src="https://github.com/user-attachments/assets/da183806-5b6c-45c4-a026-46dbacbf0251" />
 
+* **`input_format`**: only for **file**. The input_format must correspond to one of the two file type format accepted by the backend (csv or json) in lowercase.
 
 * **`cm_id`**: do no change this value
 
@@ -373,6 +377,18 @@ INPUTS_CALCULATION_MODULE = [
          'input_min': 0,
          'input_max': 100,
          'cm_id': CM_ID
+      },
+      {
+          "input_name": "Select a file",
+          "input_type": "file",
+          "input_parameter_name": "file_name_json",
+          "input_value": "",
+          "input_priority": 4,
+          "input_unit": "",
+          "input_min": "",
+          "input_max": "",
+          "input_format": "json", # It can be csv or json
+          "cm_id": CM_ID,
       },
 ]
 ```
