@@ -95,7 +95,7 @@ CMs are run in docker containers and they communicate with the Visualisation Too
 
 Most of the files in a CM are there to ensure the auto-registration and the proper interactions between the CM and the rest of the Visualization Tool project. The following sequence is the relevant part for CM development:
 
-1. CM registers to backen and is identified with the SIGNATURE
+1. CM registers to backend and is identified with the SIGNATURE
 1. A CM takes in inputs, mostly georeferenced data (or layers) and more. More details in the [signature and inputs](#4-signature-and-inputs).
 1. Then it performs a calculation based on those data.
 1. And finally, it [outputs](#5-outputs) the new data so that it can be displayed in the frontend of the Visualization Tool.
@@ -103,7 +103,7 @@ Most of the files in a CM are there to ensure the auto-registration and the prop
 ### Important files for CM development:
 
 * **calculation_module.py:**
-  Contains the `calculation()` method. `calculation()` is called when the CM is run. It is in the body of this method that the calculation happens. You have to define the [outputs](#5-outputs) inside.
+  Contains the `calculation()` method. `calculation()` is called when the CM is run. All of the CM logic is happening in this function. The return statement of `calculation()` contains all the [outputs](#5-outputs)of the CM.
    Path: `cm/app/api_v1/calculation_module.py`
 
 * **my_calculation_module_directory:**
