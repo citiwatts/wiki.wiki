@@ -47,8 +47,12 @@ Open Docker Desktop: You should see running containers for the Visualization Too
 
 Open your browser to http://localhost:4200 : The Visualization Tool UI should load.
 
-Navigate to the layer/CM list: Your newly added CM should be visible as an option:  
-![image](https://github.com/user-attachments/assets/34f73e1a-d1ec-4bc0-b08a-da0b302e3d67)
+Navigate to the layer/CM list: Your newly added CM should be visible as an option:
+<img width="1603" height="864" alt="image" src="https://github.com/user-attachments/assets/9f5cfbd5-71f6-4769-a63d-11f6a164545f" />
+
+If the CM does not appear, make sure the docker is not running at 100% CPU. If that is the case, restart the docker in the "container actions" and refresh the webpage:
+<img width="1493" height="92" alt="image" src="https://github.com/user-attachments/assets/5681e995-59ae-4856-bd23-c4108648f2c0" />
+
 
 ### Start working on your CM
 All new CMs are based on the Scale heat and cool density maps, also known as the Base CM. The Base CM has two purpose:
