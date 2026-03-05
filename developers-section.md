@@ -48,11 +48,11 @@ Open Docker Desktop: You should see running containers for the Visualization Too
 Open your browser to http://localhost:4200 : The Visualization Tool UI should load.
 
 Navigate to the layer/CM list: Your newly added CM should be visible as an option:  
-<img width="1916" height="869" alt="image" src="https://github.com/user-attachments/assets/ba2278a9-4a52-4b93-a33d-480549965bcb" />
+![image](https://github.com/user-attachments/assets/ba2278a9-4a52-4b93-a33d-480549965bcb)
 
 
 If the CM does not appear, make sure the docker is not running at 100% CPU. If that is the case, restart the docker in the "container actions" and refresh the webpage:  
-<img width="1493" height="92" alt="image" src="https://github.com/user-attachments/assets/5681e995-59ae-4856-bd23-c4108648f2c0" />
+![image](https://github.com/user-attachments/assets/5681e995-59ae-4856-bd23-c4108648f2c0)
 
 
 ### Start working on your CM
