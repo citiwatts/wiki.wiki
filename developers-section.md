@@ -255,7 +255,12 @@ SIGNATURE = {
 
 ## 4.1 Inputs
 
-CM inputs are defined in the INPUTS_CALCULATION_MODULE constant. INPUTS_CALCULATION_MODULE is an array of `input` objects. Each input object is defined as a python dict and must contain all of the following fields:
+CM inputs are defined in the INPUTS_CALCULATION_MODULE constant.
+
+You can checkout the `demo/cm-inputs-usage` branch of the base CM for examples of all types of inputs: https://vlhtuleap.hevs.ch/plugins/git/git-eranet/base_calculation_module?a=tree&hb=demo%2Fcm-inputs-usage  
+
+To set your CM's input, update INPUTS_CALCULATION_MODULE in `\cm\app\constant.py`.
+INPUTS_CALCULATION_MODULE is an array of `input` objects. Each input object is defined as a python dict and must contain all of the following fields:
 
 #### Input Fields: 
 
@@ -465,7 +470,7 @@ When a user selects a layer, the CM receives the data **clipped to the user’s 
 ## 4.3 Dynamic Inputs (beta)
 Special interactive inputs that have more functionalities than regular inputs. Dynamic Inputs are objects that can be added to the INPUTS_CALCULATION_MODULE constant.
 
-For usage examples of dynamic inputs, checkout the `base_calculation_module` branch `demo/dynamic-inputs`
+For usage examples of dynamic inputs, checkout the `base_calculation_module` branch `demo/cm-inputs-usage` https://vlhtuleap.hevs.ch/plugins/git/git-eranet/base_calculation_module?a=tree&hb=demo%2Fcm-inputs-usage
 
 ### Dynamic Input Array
 Used when a single input can occur multiple times. For example, a CM might ask for multiple coefficients or thresholds, and the user decides how many to provide (within defined min/max).
