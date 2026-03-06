@@ -286,7 +286,7 @@ INPUTS_CALCULATION_MODULE is an array of `input` objects. Each input object is d
     * **datetime-local**: a **calendar and time picker** that allows the user to select both a date and a time using a graphical interface.  
       <img width="498" height="90" alt="image" src="https://github.com/user-attachments/assets/d40c19e6-ff3d-4a99-b0b0-ce196f617f4d" />
 
-    * **file**: a **file upload** that allows the user to upload a file (CSV or JSON) in the CM using a graphical interface. The file must be less than 10 MB and must not be empty. It must comply with the codes of its json/csv format. If you need to accept larger files, please contact the developers (citiwatts@hevs.ch).  
+    * **file**: a **file upload** that allows the user to upload a file (CSV or JSON) in the CM using a graphical interface. The file must be less than 10 MB and must not be empty. Note that the sum of all files used as inputs of the CM should not be over 10~12Mb. If you require larger input files, please contact the developers (citiwatts@hevs.ch).  
       <img width="410" height="149" alt="exampleJsonInputFile" src="https://github.com/user-attachments/assets/b45bf95f-e095-4e60-a50f-56ec6aed4f81" />
 
 
