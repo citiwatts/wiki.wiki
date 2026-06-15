@@ -5,7 +5,7 @@ title: "Develop CMs"
 ## 1. Calculation Modules
 
 A Calculation Module is a plug-in application that expends the Visualization Tool. They are used to perform calculations on georeferenced data.  
-In this documentation, we refer to a Calculation Module as a **CM**. List of existing calculation module can be found on the main [Readme](https://vlhtuleap.hevs.ch/plugins/git/git-eranet/Visualization_tool)
+In this documentation, we refer to a Calculation Module as a **CM**. List of existing calculation module can be found on the main [Readme](https://vlbeltuleapce.hevs.ch/plugins/git/git-eranet/Visualization_tool)
 
 This documentation is meant for the CM developers, who write the calculation logic.
 
@@ -18,12 +18,12 @@ This documentation is meant for the CM developers, who write the calculation log
 CMs have no graphical user interface (GUI). CMs are meant to be used via the Visualization Tool (citiwatts, COOLlife, Openmod4africa).  
 Meaning, to work on the development of a CM, the Visualization Tool is needed for testing.
 
-Follow the steps from the main [Readme](https://vlhtuleap.hevs.ch/plugins/git/git-eranet/Visualization_tool) to run it locally on your machine.
+Follow the steps from the main [Readme](https://vlbeltuleapce.hevs.ch/plugins/git/git-eranet/Visualization_tool) to run it locally on your machine.
 
 To access to the logs, see chapter [logs](#6-logs)
 
 ### Adding a new CM
-1. Contact citiwatts@hevs.ch to create a new git for your CM. Please specify a name, a repo name (no space, lower case) and which [vlhtuleap](https://vlhtuleap.hevs.ch) accounts need access to it.
+1. Contact citiwatts@hevs.ch to create a new git for your CM. Please specify a name, a repo name (no space, lower case) and which [vlbeltuleapce](https://vlbeltuleapce.hevs.ch) accounts need access to it.
 1. HEVS team will duplicate base_calculation module, and adapt configuration to display it on [citiwattsdev.hevs.ch](https://citiwattsdev.hevs.ch/map)
 1. After validation le HEVS team, run in your Visualization_tool folder:
     
@@ -37,7 +37,7 @@ To access to the logs, see chapter [logs](#6-logs)
     (sudo) git clone <git_link_of_your_cm>
     ```
     
-    All link of CM can be found on the main [Readme](https://vlhtuleap.hevs.ch/plugins/git/git-eranet/Visualization_tool)
+    All link of CM can be found on the main [Readme](https://vlbeltuleapce.hevs.ch/plugins/git/git-eranet/Visualization_tool)
 
 ### Visual Checkpoint: What You Should See
 At this point, you should verify that your local development environment is running correctly.
@@ -120,7 +120,7 @@ Most of the files in a CM are there to ensure the auto-registration and the prop
 
 ### File structure
 The `base_calculation_module` is a simple CM, used as the base for all other CMs.  
-Known as the "CM - Scale heat and cool density maps" in the Visualizatin Tool, it takes a layer of type heat and a multiplication factor and returns a new layer with its data multiplied by the multiplication factor. It is available at [Base CM](https://vlhtuleap.hevs.ch/plugins/git/git-eranet/base_calculation_module?a=blob&f=README.md&hb=develop).  
+Known as the "CM - Scale heat and cool density maps" in the Visualizatin Tool, it takes a layer of type heat and a multiplication factor and returns a new layer with its data multiplied by the multiplication factor. It is available at [Base CM](https://vlbeltuleapce.hevs.ch/plugins/git/git-eranet/base_calculation_module?a=blob&f=README.md&hb=develop).  
 Below is the file structure of the `base_calculation_module`:
 
 ```
@@ -257,7 +257,7 @@ SIGNATURE = {
 
 CM inputs are defined in the INPUTS_CALCULATION_MODULE constant.
 
-You can checkout the `demo/cm-inputs-usage` branch of the base CM for examples of all types of inputs: https://vlhtuleap.hevs.ch/plugins/git/git-eranet/base_calculation_module?a=tree&hb=demo%2Fcm-inputs-usage  
+You can checkout the `demo/cm-inputs-usage` branch of the base CM for examples of all types of inputs: https://vlbeltuleapce.hevs.ch/plugins/git/git-eranet/base_calculation_module?a=tree&hb=demo%2Fcm-inputs-usage
 
 To set your CM's input, update INPUTS_CALCULATION_MODULE in `\cm\app\constant.py`.
 INPUTS_CALCULATION_MODULE is an array of `input` objects. Each input object is defined as a python dict and must contain all of the following fields:
@@ -470,7 +470,7 @@ When a user selects a layer, the CM receives the data **clipped to the user’s 
 ## 4.3 Dynamic Inputs (beta)
 Special interactive inputs that have more functionalities than regular inputs. Dynamic Inputs are objects that can be added to the INPUTS_CALCULATION_MODULE constant.
 
-For usage examples of dynamic inputs, checkout the `base_calculation_module` branch `demo/cm-inputs-usage` https://vlhtuleap.hevs.ch/plugins/git/git-eranet/base_calculation_module?a=tree&hb=demo%2Fcm-inputs-usage
+For usage examples of dynamic inputs, checkout the `base_calculation_module` branch `demo/cm-inputs-usage` https://vlbeltuleapce.hevs.ch/plugins/git/git-eranet/base_calculation_module?a=tree&hb=demo%2Fcm-inputs-usage
 
 ### Dynamic Input Array
 Used when a single input can occur multiple times. For example, a CM might ask for multiple coefficients or thresholds, and the user decides how many to provide (within defined min/max).
